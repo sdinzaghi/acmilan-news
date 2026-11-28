@@ -1,13 +1,285 @@
 {
-  "lastUpdated": "2026-11-28T12:42:02.971672+00:00",
+  "lastUpdated": "2026-11-28T20:44:30.351581+00:00",
   "articles": [
     {
-      "id": "2d495721c59e",
-      "title": "Moretto: \"Milan, sondaggi per Kalimuendo. Krosche lo conosce molto bene\"",
-      "url": "https://www.milannews.it/calciomercato-milan/moretto-milan-sondaggi-kalimuendo-krosche-conosce-bene-637687",
+      "id": "0425c6147893",
+      "title": "Leao e Pio Esposito hanno segnato in un anno gli stessi gol fatti da Cisse in tre mesi",
+      "url": "https://www.milannews.it/news/leao-pio-esposito-segnato-gol-fatti-cisse-637655",
       "source": "milannews.it",
-      "date": "2026-11-28T12:36:00+00:00",
-      "summary": "Il Milan nel mercato di gennaio vorrà essere protagonista per dare la possibilità a Ruben Amorim di aggiungere nella sua rosa elementi che la possano elevare dal punto di vista qualitativo e anche quantitat ..."
+      "date": "2026-11-28T20:36:00+00:00",
+      "summary": "Con 10 gol i 15 presenze stagionali, Cisse sta stupendo tutti."
+    },
+    {
+      "id": "b0e3a0ed74da",
+      "title": "Cagliari, Zé Pedro: \"Amorim ha un'identità di gioco molto forte, vuole che la sua squadra faccia quello che chiede\"",
+      "url": "https://www.milannews.it/news/cagliari-ze-pedro-amorim-identita-gioco-forte-vuole-squadra-chiede-637706",
+      "source": "milannews.it",
+      "date": "2026-11-28T20:24:15+00:00",
+      "summary": "In poco più di un anno il portoghese Zé Pedro è diventato uno dei perni della difesa del Cagliari. In vista della sfida di lunedì sera contro il Milan, il centrale è stato intervistato da Diretta."
+    },
+    {
+      "id": "102501038ec6",
+      "title": "È sempre Pulisic il più decisivo: l'americano è tornato a segnare anche in Europa League",
+      "url": "https://www.milannews.it/news/pulisic-decisivo-americano-tornato-segnare-europa-league-637666",
+      "source": "milannews.it",
+      "date": "2026-11-28T20:12:00+00:00",
+      "summary": "Il Milan può contare sul ritorno al gol di Christian Pulisic, uno dei suoi leader più prolifici e importanti degli ultimi anni."
+    },
+    {
+      "id": "11549f2ad2eb",
+      "title": "Moretto: \"Milan-Tresoldi a gennaio lo vedo complicato\"",
+      "url": "https://www.milannews.it/news/moretto-milan-tresoldi-gennaio-vedo-complicato-637704",
+      "source": "milannews.it",
+      "date": "2026-11-28T19:59:13+00:00",
+      "summary": "Non solo la scelta sulla nazionale per cui giocare, ma anche quella sul futuro: le prossime settimane di Nicolò Tresoldi, attaccante del Brugge, saranno sicuramente delicate."
+    },
+    {
+      "id": "53c39cc3282c",
+      "title": "Quote risultato esatto Cagliari Milan",
+      "url": "https://www.milannews.it/scommesse/pronostici/quote-risultato-esatto-cagliari-milan-637452",
+      "source": "milannews.it",
+      "date": "2026-11-28T19:45:18+00:00",
+      "summary": "Archiviata l'Europa League, il Milan si tuffa sul campionato per chiudere la 13ª giornata di Serie A."
+    },
+    {
+      "id": "1562550aefde",
+      "title": "Ceccarini su Ioannidis: \"Milan alla finestra ma la prima scelta resta Tresoldi\"",
+      "url": "https://www.milannews.it/news/ceccarini-ioannidis-milan-finestra-scelta-resta-tresoldi-637665",
+      "source": "milannews.it",
+      "date": "2026-11-28T19:36:49+00:00",
+      "summary": "È molto probabile che il Milan, nella finestra invernale di calciomercato, si muoverà per andare a rinforzare il suo parco attaccanti, di modo che Gonçalo Ramos possa avere sia un supporto che un po' di sana concorr ..."
+    },
+    {
+      "id": "a5692cb59ebf",
+      "title": "Serie A, la classifica aggiornata: Lazio, altro weekend in vetta solitaria",
+      "url": "https://www.milannews.it/news/serie-a-classifica-aggiornata-637699",
+      "source": "milannews.it",
+      "date": "2026-11-28T19:24:45+00:00",
+      "summary": "La Lazio va a vincere anche in casa del Torino: 1-2 grazie alle reti di Provstgaard e Isaksen."
+    },
+    {
+      "id": "88755aada999",
+      "title": "La Lazio non si ferma più: Gattuso continua a sognare e batte Abate",
+      "url": "https://www.milannews.it/news/lazio-ferma-piu-gattuso-continua-sognare-batte-abate-637698",
+      "source": "milannews.it",
+      "date": "2026-11-28T19:12:32+00:00",
+      "summary": "La Lazio non ha intenzione di fermarsi."
+    },
+    {
+      "id": "96ee3424c6c5",
+      "title": "Gasa Moreira, altroché esultanza polemica: finalmente si vede il fuoco negli occhi",
+      "url": "https://www.milannews.it/primo-piano/gasa-moreira-altroche-esultanza-polemica-vede-fuoco-occhi-637691",
+      "source": "milannews.it",
+      "date": "2026-11-28T19:00:00+00:00",
+      "summary": "Polemiche inutili per l'esultanza di Diego Moreira contro l'Olympiacos."
+    },
+    {
+      "id": "ac68bbc65661",
+      "title": "Amorim’s alterations spark rampant response: Tactical analysis of Olympiacos 2-4 AC Milan",
+      "url": "https://sempremilan.com/tactical-analysis-olympiacos-2-4-ac-milan",
+      "source": "sempremilan.com",
+      "date": "2026-11-28T19:00:00+00:00",
+      "summary": "AC Milan produced a second-half comeback against Olympiacos to record their second Europa League win of the campaign. Milan had to battle back from two goals down after Lorenzo Pirola’s header drew what was officially an own-goal from Mike Maignan, before Jota Silva doubled the advantage after a sla"
+    },
+    {
+      "id": "8ba99b57770f",
+      "title": "Disastro Pochettino: altro poker subito. Lo United domani può essere ultimo",
+      "url": "https://www.milannews.it/dall-estero/disastro-pochettino-poker-subito-united-domani-637703",
+      "source": "milannews.it",
+      "date": "2026-11-28T18:47:00+00:00",
+      "summary": "L'arrivo di Mauricio Pochettino, per il momento, non ha cambiato di una virgola la situazione in casa Manchester United. Anzi, se possibile, le cose sono anche peggiorate."
+    },
+    {
+      "id": "0b736e5d57c1",
+      "title": "Pedullà: \"Hutchinson talento non in discussione, ha bisogno di maggior visibilità”",
+      "url": "https://www.milannews.it/news/pedulla-hutchinson-talento-discussione-bisogno-visibilita-637615",
+      "source": "milannews.it",
+      "date": "2026-11-28T18:36:12+00:00",
+      "summary": "Nel suo canale YouTube, l’esperto di mercato di Sportitalia Alfredo Pedullà ha parlato della vittoria in rimonta del Milan sul campo dell’Olympiacos. Di seguito un estratto delle sue parole."
+    },
+    {
+      "id": "585abb28c021",
+      "title": "Qui Cagliari, il report dell'allenamento della squadra di Pisacane",
+      "url": "https://www.milannews.it/l-avversario/cagliari-report-allenamento-squadra-pisacane-637700",
+      "source": "milannews.it",
+      "date": "2026-11-28T18:24:01+00:00",
+      "summary": "Il Milan dovrà aspettare un po' di più questo weekend per scendere in campo, non senza un minimo di sollievo: per la squadra di Ruben Amorim, che scenderà in campo lunedì sera alle ore 20."
+    },
+    {
+      "id": "efb81db757ab",
+      "title": "Injuries and early selection indications: Updates from Milanello ahead of Cagliari game",
+      "url": "https://sempremilan.com/updates-from-milanello-ahead-cagliari-game",
+      "source": "sempremilan.com",
+      "date": "2026-11-28T18:20:00+00:00",
+      "summary": "The AC Milan squad were in training at Milanello ahead of Monday’s trip to face Cagliari, and some updates have arrived. According to Sky (via MilanNews), today’s session was mainly done in the gym, while tomorrow more clues should arrive from the training field regarding the team that will take to "
+    },
+    {
+      "id": "6902b9326e46",
+      "title": "Verso Cagliari-Milan: numeri, precedenti e curiosità",
+      "url": "https://www.milannews.it/news/cagliari-milan-numeri-precedenti-curiosita-637661",
+      "source": "milannews.it",
+      "date": "2026-11-28T18:12:00+00:00",
+      "summary": "Dopo la bella e convincente rimonta di Atene contro l'OIympiacos in Europa League, il Milan di mister Amorim tornerà in campo lunedì sera a Cagliari per per la 13ª giornata di Serie A 2026/27."
+    },
+    {
+      "id": "bfdc9c25d62f",
+      "title": "Cuomo: \"Evidente che nel Milan conti la testa: avete visto che, quando la partita si è messa sui binari, anche le gambe giravano meglio\"",
+      "url": "https://www.milannews.it/news/cuomo-evidente-milan-conti-testa-che-partita-messa-binari-gambe-giravano-meglio-637644",
+      "source": "milannews.it",
+      "date": "2026-11-28T18:00:25+00:00",
+      "summary": "Michael Cuomo, giornalista, si è così espresso sul canale Youtube di Carlos Passerini commentando la partita di Omari Hutchinson: \"Stavo seguendo la partita ovviamente su Sky in telecronaca, Marchegiani dice una cosa che ho pe ..."
+    },
+    {
+      "id": "faad72aa626f",
+      "title": "Daniel Maldini ritrova il Milan: tutti i suoi numeri con la maglia del Cagliari",
+      "url": "https://www.milannews.it/l-avversario/daniel-maldini-ritrova-milan-numeri-maglia-cagliari-637678",
+      "source": "milannews.it",
+      "date": "2026-11-28T17:48:00+00:00",
+      "summary": "Dopo la bella e convincente rimonta di Atene contro l'OIympiacos in Europa League, il Milan di mister Amorim tornerà in campo lunedì sera a Cagliari per per la 13ª giornata di Serie A 2026/27."
+    },
+    {
+      "id": "a8b6ba8df2b9",
+      "title": "Shevchenko discusses next San Siro visit and the ‘good sign’ regarding Cardinale",
+      "url": "https://sempremilan.com/shevchenko-san-siro-good-sign-cardinale",
+      "source": "sempremilan.com",
+      "date": "2026-11-28T17:40:00+00:00",
+      "summary": "AC Milan legend Andriy Shevchenko believes that owner Gerry Cardinale’s increased involvement can only be a good thing. Cardinal ‘s modus operandi has objectively changed this season compared to the previous four. Of course results will still be the ultimate judge of the Milan owner’s performance an"
+    },
+    {
+      "id": "36f7db75a85b",
+      "title": "Shevchenko: \"Amorim sta facendo un grande lavoro perché la squadra lo segue\"",
+      "url": "https://www.milannews.it/news/shevchenko-amorim-lavoro-squadra-segue-637694",
+      "source": "milannews.it",
+      "date": "2026-11-28T17:36:26+00:00",
+      "summary": "Andriy Shevchenko non dimentica il suo Milan, che continua a seguire nonostanze i suoi impegni e la distanza da Milano."
+    },
+    {
+      "id": "8f7840cbdd3a",
+      "title": "Milan, dominio storico nelle sfide contro il Cagliari: nessuno ha fatto meglio",
+      "url": "https://www.milannews.it/news/milan-dominio-storico-sfide-cagliari-637662",
+      "source": "milannews.it",
+      "date": "2026-11-28T17:24:00+00:00",
+      "summary": "Dopo la bella e convincente rimonta di Atene contro l'OIympiacos in Europa League, il Milan di mister Amorim tornerà in campo lunedì sera a Cagliari per per la 13ª giornata di Serie A 2026/27."
+    },
+    {
+      "id": "a14fbd1ea323",
+      "title": "Cisse da paura: alla sua età nel Milan solo Pato ed El Shaarawy hanno fatto meglio",
+      "url": "https://www.milannews.it/news/cisse-paura-eta-milan-pato-el-shaarawy-637682",
+      "source": "milannews.it",
+      "date": "2026-11-28T17:12:00+00:00",
+      "summary": "Alphadjo Cisse è già nella storia del Milan, ma calma: qui nessuno vuole mettere pressioni inutili al ragazzo che, con grande equilibrio sta gestendo benissimo la sua prima stagione con il Milan in prima squadra, nel calcio dei grandi."
+    },
+    {
+      "id": "67a4741f8355",
+      "title": "Milan, difesa da migliorare, l'urgenza non può esser rimandata: un centrale e un terzino mancino grazie",
+      "url": "https://www.milannews.it/primo-piano/difesa-migliorare-urgenza-rimandata-centrale-terzino-mancino-637690",
+      "source": "milannews.it",
+      "date": "2026-11-28T17:00:00+00:00",
+      "summary": "La difesa del Milan è ormai un punto focale della stagione, sin qui molto positiva dei rossoneri di mister Amorim. Così però, non basta."
+    },
+    {
+      "id": "6dc137459d38",
+      "title": "GdS: One goal with, seven without – the intriguing data regarding Ramos and Milan in Europe",
+      "url": "https://sempremilan.com/intriguing-data-ramos-milan-in-europe",
+      "source": "sempremilan.com",
+      "date": "2026-11-28T17:00:00+00:00",
+      "summary": "AC Milan have scored eight goals in the Europa League so far this season, and there is a rather interesting statistic within that. As La Gazzetta dello Sport point out, Gonçalo Ramos wasn’t on the pitch for seven of those eight goals. In Salzburg, he came on in the 60th minute and scored the fourth "
+    },
+    {
+      "id": "c533dc6e37b4",
+      "title": "Ancelotti to be inducted into Milan Hall of Fame on Dec 6",
+      "url": "https://football-italia.net/ancelotti-to-be-inducted-milan-hall-of-fame/",
+      "source": "football-italia.net",
+      "date": "2026-11-28T16:50:04+00:00",
+      "summary": "Brazil coach Carlo Ancelotti will return to San Siro ahead of the Serie A match..."
+    },
+    {
+      "id": "df6b6400a589",
+      "title": "Braglia sulla lotta scudetto: \"L'Inter non lo vince, vedo bene Roma e Milan\"",
+      "url": "https://www.milannews.it/news/braglia-lotta-scudetto-l-inter-vince-vedo-roma-milan-637681",
+      "source": "milannews.it",
+      "date": "2026-11-28T16:48:00+00:00",
+      "summary": "Simone Braglia, ex portiere oggi opinionista sportivo ha parlato così del rendimento del Milan in campionato."
+    },
+    {
+      "id": "ae345c55384b",
+      "title": "Gattuso: ‘Dele-Bashiru different for Lazio, facing Abate means I’m getting old’",
+      "url": "https://football-italia.net/gattuso-dele-bashiru-lazio-abate-getting-old/",
+      "source": "football-italia.net",
+      "date": "2026-11-28T16:35:42+00:00",
+      "summary": "Gennaro Gattuso reveals how he will greet former Milan teammate and current Torino boss Ignazio..."
+    },
+    {
+      "id": "6be6f72fa1ae",
+      "title": "Moretto: ‘Not even considering the idea’ – early Milan return ruled out for Gimenez",
+      "url": "https://sempremilan.com/early-milan-return-ruled-out-gimenez",
+      "source": "sempremilan.com",
+      "date": "2026-11-28T16:20:00+00:00",
+      "summary": "The possibility of Santiago Gimenez returning to AC Milan a few months earlier than planned has been denied by Matteo Moretto. In the summer window, Ruben Amorim made it clear that he did not see a place for Gimenez in his plans moving forward. So, the striker headed on loan to FC Porto with the […]"
+    },
+    {
+      "id": "94838c5cf5de",
+      "title": "Musah: ‘Why I chose USMNT over Italy, Ghana and England’",
+      "url": "https://football-italia.net/musah-why-chose-usmnt-italy-ghana-and-england/",
+      "source": "football-italia.net",
+      "date": "2026-11-28T16:02:07+00:00",
+      "summary": "Yunus Musah reveals why he chose to represent the USMNT rather than Italy, Ghana or..."
+    },
+    {
+      "id": "07593c04fa93",
+      "title": "Carlo Ancelotti to attend Milan-Parma to celebrate Hall of Fame induction",
+      "url": "https://sempremilan.com/ancelotti-milan-parma-celebrate-hall-fame",
+      "source": "sempremilan.com",
+      "date": "2026-11-28T15:40:00+00:00",
+      "summary": "Carlo Ancelotti has been inducted into AC Milan’s Hall of Fame, and he will soon be a guest at San Siro to mark the occasion. As part of the 125th anniversary celebrations, a new Hall of Fame was created and the first inductee became the now-late Franco Baresi. The vice president earned the acclaim "
+    },
+    {
+      "id": "e9b46935217d",
+      "title": "Milan Primavera 0-1 Lecce: Lucky late goal brings end to winning run",
+      "url": "https://sempremilan.com/milan-primavera-0-1-lecce-match-report-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-11-28T15:00:00+00:00",
+      "summary": "Milan Primavera were unable to keep their good recent run going as they were beaten at home by Lecce on Saturday afternoon. The Primavera had begun to build some real momentum, as they recorded a 1-0 win over Lazio in last weekend’s game, their fourth in a row. It moved Giovanni Renna’s side up to ["
+    },
+    {
+      "id": "ae1335039e0f",
+      "title": "Musah praises ‘top player’ Pulisic and Amorim’s impact: “We’re a great group”",
+      "url": "https://sempremilan.com/musah-pulisic-amorim-impact-great-group",
+      "source": "sempremilan.com",
+      "date": "2026-11-28T14:30:00+00:00",
+      "summary": "Yunus Musah has spoken very highly of AC Milan head coach Ruben Amorim, also shedding light on his journey to this point. Musah has been one of the unlikely success stories of the 2026-27 season so far. The idea of him returning from his loan at Atalanta in the summer and remaining at Milan was […]\n"
+    },
+    {
+      "id": "dc95e533b86d",
+      "title": "Hutchinson stars against Forest owner’s Olympiacos, but Milan still face 50m decision",
+      "url": "https://football-italia.net/hutchinson-stars-forest-owner-milan-50m-move/",
+      "source": "football-italia.net",
+      "date": "2026-11-28T14:08:03+00:00",
+      "summary": "Omari Hutchinson scored one goal and provided two assists in Milan’s 4-2 win over Olympiacos..."
+    },
+    {
+      "id": "6a34c8614530",
+      "title": "GdS: From Rafa to Alpha – Cisse matches last season’s Leao before December",
+      "url": "https://sempremilan.com/cisse-matches-leao-before-defence",
+      "source": "sempremilan.com",
+      "date": "2026-11-28T14:00:00+00:00",
+      "summary": "After largely being in the hands of one man for six years, AC Milan’s left wing has a new star shining: Alphadjo Cisse. La Gazzetta dello Sport write how Cisse has hit 10 goals for the season in all competitions, with in the league and four in the Europa League. The Italian has already caught […]\nTh"
+    },
+    {
+      "id": "c55dd1a8ae04",
+      "title": "Moretto: Krösche link key as Nottingham Forest forward Kalimuendo returns to Milan’s list",
+      "url": "https://sempremilan.com/krosche-nottingham-forest-kalimuendo-milan-list",
+      "source": "sempremilan.com",
+      "date": "2026-11-28T13:30:00+00:00",
+      "summary": "Markus Krösche is beginning to evaluate potential targets ahead of January, and Arnaud Kalimuendo’s name is on his list. Some movement is expected in the attacking department in the winter window, with Francesco Camarda potentially heading out on loan. According to Matteo Moretto (via Calciomercato."
+    },
+    {
+      "id": "c920291a353d",
+      "title": "Capello praises Hutchinson and outlines why Milan are Scudetto contenders",
+      "url": "https://sempremilan.com/capello-hutchinson-why-milan-scudetto-contenders",
+      "source": "sempremilan.com",
+      "date": "2026-11-28T13:00:00+00:00",
+      "summary": "Fabio Capello has questioned why Omari Hutchinson does not play more for AC Milan, analysing the comeback win against Olympiacos. Among the leading experts on the subject of Scudetto battles, it’s always worth considering whether Capello considers Milan to be in the title race. The coach won Serie A"
     },
     {
       "id": "3d1e584c0261",
@@ -26,52 +298,12 @@
       "summary": "AC Milan are continuing preparations for Monday’s trip to face Cagliari, with Ruben Amorim hoping to recover some injured players. La Gazzetta dello Sport (seen below) write that yesterday’s training session – following the overnight return trip from Greece – did not provide any definitive updates r"
     },
     {
-      "id": "db4ca7206c02",
-      "title": "Musah: \"Con Amorim rapporto eccellente. Pulisic top player universale\"",
-      "url": "https://www.milannews.it/primo-piano/musah-con-amorim-rapporto-eccellente-pulisic-top-player-universale-637684",
-      "source": "milannews.it",
-      "date": "2026-11-28T12:24:00+00:00",
-      "summary": "Yunus Musah si è ripreso il Milan."
-    },
-    {
-      "id": "6e0b9736bdbd",
-      "title": "Cagliari, pronta una nuova iniziativa per lo stadio verso la sfida contro il Milan",
-      "url": "https://www.milannews.it/l-avversario/cagliari-prepara-offerta-gara-stadio-pronto-raggruppamento-imprese-637674",
-      "source": "milannews.it",
-      "date": "2026-11-28T12:12:03+00:00",
-      "summary": "(ANSA) - CAGLIARI, 28 NOV - Il Cagliari sta preparando l'offerta e si sta organizzando in vista della eventuale aggiudicazione dei lavori per la realizzazione del nuovo stadio: club e Costim Re, attraverso il general contractor del gruppo, Impres ..."
-    },
-    {
-      "id": "2586b8ba801f",
-      "title": "Arteta reposta su Instagram un video di elogio al lavoro di Amorim nel Milan",
-      "url": "https://www.milannews.it/news/arteta-reposta-instagram-video-elogio-lavoro-amorim-milan-637658",
-      "source": "milannews.it",
-      "date": "2026-11-28T12:00:26+00:00",
-      "summary": "Mikel Arteta, allenatore dell'Arsenal campione in carica della Premier League, sembra aver particolarmente apprezzato la crescita del Milan nelle ultime settimane."
-    },
-    {
       "id": "d22c8b5a3818",
       "title": "Sky Switzerland: PSV preparing bid for Milan midfielder Jashari – the details",
       "url": "https://sempremilan.com/psv-preparing-bid-milan-jashari",
       "source": "sempremilan.com",
       "date": "2026-11-28T12:00:00+00:00",
       "summary": "PSV Eindhoven are interested in Ardon Jashari and are planning a January offer for the AC Milan midfielder, a report claims. Jashari signed for over €30m from Club Brugge in the 2025 summer window, and he has had a mixed time so far at San Siro. Due to the presence of the likes of Luka […]\nThe post "
-    },
-    {
-      "id": "5eaf3fc54a83",
-      "title": "Capello: \"Dopo il derby ho pensato: il Milan sta tornando. Ora un altro segnale\"",
-      "url": "https://www.milannews.it/news/capello-dopo-derby-pensato-milan-tornando-segnale-637642",
-      "source": "milannews.it",
-      "date": "2026-11-28T11:48:48+00:00",
-      "summary": "Fabio Capello, ex allenatore e attuale opinionista, si è così espresso su La Gazzetta dello Sport sulla crescita del Milan."
-    },
-    {
-      "id": "836e42513182",
-      "title": "Divieto di sosta: se si perdono punti con le piccole, non li si guadagna più. Vale per il Milan, vale per tutti",
-      "url": "https://www.milannews.it/news/divieto-sosta-perdono-punti-piccole-guadagna-piu-milan-637653",
-      "source": "milannews.it",
-      "date": "2026-11-28T11:36:04+00:00",
-      "summary": "Monica Colombo, giornalista, si è così espressa sul Corriere della Sera analizzando il rendimento delle big del campionato italiano: \"Se le grandi corrono e gli inciampi sono pochi, è perché le squadre di seconda fasc ..."
     },
     {
       "id": "91af6ba088c8",
@@ -82,60 +314,12 @@
       "summary": "Among the many talents currently impressing for Milan Futuro, one seems to have a particularly high ceiling: Fabio Pandolfi. As Calciomercato.com recall, Milan Futuro lost 2-1 to Stoke City on Matchday 2 of Group B of the U21 Premier League International Cup, but applause went to Pandolfi as the sta"
     },
     {
-      "id": "bcc83accf43e",
-      "title": "Ceccarini: \"Endrick, si preannuncia bel duello Roma-Milan\"",
-      "url": "https://www.milannews.it/news/ceccarini-endrick-preannuncia-bel-duello-roma-milan-637660",
-      "source": "milannews.it",
-      "date": "2026-11-28T11:24:06+00:00",
-      "summary": "Nonostante le continue dichiarazioni di José Mourinho che sta allontanando la possibilità di cedere Endrick (o qualsiasi altro giocatore) nella finestra invernale di calciomercato, il calciatore brasiliano rimane nel mirino di Roma ..."
-    },
-    {
-      "id": "abc5f9b0a1b2",
-      "title": "PROBABILE FORMAZIONE - Verso Cagliari-Milan: tre in dubbio, chance Tomori",
-      "url": "https://www.milannews.it/news/probabile-formazione-milan-cagliari-amorim-rabiot-pulisic-moreira-gila-ramos-637656",
-      "source": "milannews.it",
-      "date": "2026-11-28T11:20:00+00:00",
-      "summary": "Dopo la bella vittoria di Atene in Europa League, il Milan di Ruben Amorim vuole continuità di successi anche in campionato in un'altra trasferta ostica."
-    },
-    {
-      "id": "5840d25a4106",
-      "title": "Mancini: \"Scudetto alla Roma. Inter la squadra migliore, credevo nel Napoli, la Lazio non crollerà\"",
-      "url": "https://www.milannews.it/news/mancini-scudetto-roma-inter-squadra-migliore-credevo-napoli-lazio-crollera-637647",
-      "source": "milannews.it",
-      "date": "2026-11-28T11:12:02+00:00",
-      "summary": "Roberto Mancini, ct della Nazionale Italiana, è stato intervistato da Ivan Zazzaroni, direttore del Corriere dello Sport.\n\nDa calciatore la Nazionale non ti è stata amica."
-    },
-    {
-      "id": "c0824d2d1c5c",
-      "title": "Ogni volta era svolta, poi arrivava il Cagliari: Fonseca, Conceicao e Allegri ci sono caduti. Amorim avvisa",
-      "url": "https://www.milannews.it/news/svolta-arrivava-cagliari-fonseca-conceicao-allegri-caduti-amorim-avvisa-637645",
-      "source": "milannews.it",
-      "date": "2026-11-28T11:00:10+00:00",
-      "summary": "Dopo la vittoria ad Atene, il Milan sosterrà oggi il primo allenamento a Milanello verso il Cagliari."
-    },
-    {
       "id": "189cf0592c1d",
       "title": "MN: Milan aiming to repeat Kjaer and Modric effect with Van Dijk move",
       "url": "https://sempremilan.com/milan-kjaer-modric-van-dijk-liverpool",
       "source": "sempremilan.com",
       "date": "2026-11-28T11:00:00+00:00",
       "summary": "AC Milan are pondering a move for Virgil van Dijk, who could leave Liverpool on a free transfer at the end of the season. MilanNews begin a report by recalling the words of Fabio Cannavaro earlier this week: “I saw him [Van Dijk] at the World Cup and he told me he’d like to experience […]\nThe post M"
-    },
-    {
-      "id": "7f44d09ab599",
-      "title": "Liberali racconta: \"La cosa che mi ha fatto molto ridere di Cisse è stata la conferenza...\"",
-      "url": "https://www.milannews.it/news/liberali-racconta-la-ridere-cisse-conferenza-637646",
-      "source": "milannews.it",
-      "date": "2026-11-28T10:47:01+00:00",
-      "summary": "Mattia Liberali, attaccante del Como, è stato intervistato da Sportweek, rivista settimanale de La Gazzetta dello Sport. L'ex rossonero ha parlato anche del suo periodo al Milan."
-    },
-    {
-      "id": "1faae0c1cb9d",
-      "title": "Duello Milan-Juve per Bruno Fernandes: rossoneri con un alleato, Carnevali non molla",
-      "url": "https://www.milannews.it/calciomercato-milan/duello-milan-juve-bruno-fernandes-rossoneri-alleato-carnevali-molla-637641",
-      "source": "milannews.it",
-      "date": "2026-11-28T10:35:19+00:00",
-      "summary": "Paolo Pirisi, giornalista, si è così espresso su Tuttosport commentando la situazione relativa a Bruno Fernandes, accostato a Milan e Juventus: \"Il rinnovo non spegne il mercato, anzi rischia di accendere una sfida tutta italiana."
     },
     {
       "id": "6c90e8e72e2c",
@@ -146,36 +330,12 @@
       "summary": "AC Milan could open negotiations to sign Omari Hutchinson permanently, despite already having a buy-out option. La Gazzetta dello Sport (seen below) recall how Hutchinson sparked the comeback against Olympiacos with a stunning individual effort, before he provided the assists for both the equaliser "
     },
     {
-      "id": "76f455410c86",
-      "title": "Infortunati Milan: il punto verso il Cagliari. Speranza Modric, ok Ramos, Pavlovic lotta",
-      "url": "https://www.milannews.it/news/infortunati-milan-punto-cagliari-speranza-ramos-ok-ramos-pavlovic-lotta-637651",
-      "source": "milannews.it",
-      "date": "2026-11-28T10:23:11+00:00",
-      "summary": "La Gazzetta dello Sport, attraverso il giornalista Andrea Ramazzotti, ha fornito alcuni aggiornamenti sugli infortunati del Milan."
-    },
-    {
-      "id": "0a43dd34e04e",
-      "title": "Bianchin: \"Clamoroso caso di inflazione: qualche ora fa, 50 milioni per Hutchinson sembravano follia. Ora...\"",
-      "url": "https://www.milannews.it/calciomercato-milan/bianchin-clamoroso-inflazione-fa-50-hutchinson-sembravano-follia-ora-637643",
-      "source": "milannews.it",
-      "date": "2026-11-28T10:11:04+00:00",
-      "summary": "Luca Bianchin, giornalista, si è così espresso su La Gazzetta dello Sport sul futuro di Omari Hutchinson, attaccante inglese del Milan: \"Un clamoroso caso di inflazione, degno dei giorni della crisi dell’economia greca."
-    },
-    {
       "id": "08f046aba699",
       "title": "PSV call Jashari and consider January offer for Milan midfielder",
       "url": "https://football-italia.net/psv-call-jashari-consider-offer-milan-midfield/",
       "source": "football-italia.net",
       "date": "2026-11-28T10:05:36+00:00",
       "summary": "Sky Sports Switzerland reports that PSV Eindhoven have contacted Ardon Jashari’s representatives and are considering..."
-    },
-    {
-      "id": "8dd330eaa6b9",
-      "title": "Endrick al Milan: tre assi nella manica di Cardinale. L'affare è possibile",
-      "url": "https://www.milannews.it/primo-piano/endrick-milan-assi-manica-cardinale-affare-possibile-637638",
-      "source": "milannews.it",
-      "date": "2026-11-28T10:00:30+00:00",
-      "summary": "Secondo quanto riportato da La Gazzetta dello Sport, \"il Milan non molla la presa per Endrick perché ha capito che la trattativa per portarlo, subito o a luglio a Milanello, è possibile\"."
     },
     {
       "id": "a09d5dfbc80b",
@@ -186,52 +346,12 @@
       "summary": "Mattia Liberali has once again shed light on his decision to reject the chance to rejoin AC Milan in favour of a move to Como. Liberali was among the most highly-regarded talents within the Milan youth sector when he made his debut for the senior side under Paulo Fonseca in 2024-25. However, he left"
     },
     {
-      "id": "194eec1822e5",
-      "title": "Primavera, le formazioni ufficiali di Milan-Lecce: Ibrahimovic titolare",
-      "url": "https://www.milannews.it/la-primavera/primavera-formazioni-ufficiali-milan-lecce-ibrahimovic-titolare-637649",
-      "source": "milannews.it",
-      "date": "2026-11-28T09:48:31+00:00",
-      "summary": "Si riportano di seguito le formazioni ufficiali di Milan-Lecce, in programma alle ore 11:00 al Puma House of Football, match valido per la12esima giornata del campionnato di Primavera1."
-    },
-    {
-      "id": "2ccf6b082cb8",
-      "title": "Capello crede del Milan: \"Scudetto? Perché no? Ha imboccato la strada che può portare in vetta\"",
-      "url": "https://www.milannews.it/news/capello-crede-milan-scudetto-no-imboccato-strada-portare-vetta-637650",
-      "source": "milannews.it",
-      "date": "2026-11-28T09:36:19+00:00",
-      "summary": "Fabio Capello, ex allenatore e attuale opinionista, si è così espresso su La Gazzetta dello Sport sulla crescita del Milan."
-    },
-    {
       "id": "d4af7879e99d",
       "title": "Romano: Bruno Fernandes could leave Man Utd despite extension – Milan must be ‘closely monitored’",
       "url": "https://sempremilan.com/bruno-fernandes-extension-milan-closely-monitored",
       "source": "sempremilan.com",
       "date": "2026-11-28T09:30:00+00:00",
       "summary": "The contract extension does not mean that Bruno Fernandes will remain at Manchester United beyond this season, with AC Milan watching on. The news broke on Friday that United had activated their unilateral option for a one-year extension on Fernandes’ current contract. This means the Portuguese will"
-    },
-    {
-      "id": "5b1ce71d6c6e",
-      "title": "Offerta di prestito con diritto del PSV per Jashari. Contattati gli agenti, il Milan potrebbe aprire",
-      "url": "https://www.milannews.it/calciomercato-milan/offerta-prestito-diritto-psv-jashari-contattati-agenti-milan-aprire-637648",
-      "source": "milannews.it",
-      "date": "2026-11-28T09:24:11+00:00",
-      "summary": "Sacha Tavolieri, giornalista belga, ha rivelato su SkySportCH una notizia di calciomercato che riguarda anche il Milan sul futuro di Ardon Jashari, centrocampista svizzero classe 2002 arrivato in rossonero due estati fa per 37 milioni di euro: \" ..."
-    },
-    {
-      "id": "1652b4f37ab8",
-      "title": "Alpha come Alcibiade, l'eroe di Atene noto per la sua precocità: solo Yamal meglio di Cisse",
-      "url": "https://www.milannews.it/news/alpha-alcibiade-eroe-atene-noto-precocita-yamal-cisse-cisse-637640",
-      "source": "milannews.it",
-      "date": "2026-11-28T09:12:02+00:00",
-      "summary": "Il Corriere dello Sport, nella pagina dedicata al Milan, utilizza un paragone storico per commentare - e celebrare - il rendimento di Cisse, attaccante classe 2006, giunto, grazie alla rete segnata contro l'Olympiacos, a dieci reti nelle sue prim ..."
-    },
-    {
-      "id": "2e95edf7d6ec",
-      "title": "Gli agenti di Endrick andranno da Florentino per comunicargli la volontà di trasferirsi",
-      "url": "https://www.milannews.it/calciomercato-milan/agenti-endrick-andranno-florentino-comunicargli-volonta-trasferirsi-637639",
-      "source": "milannews.it",
-      "date": "2026-11-28T09:00:40+00:00",
-      "summary": "\"Il Milan non molla la presa per Endrick perché ha capito che la trattativa per portarlo, subito o a luglio a Milanello, è possibile\"."
     },
     {
       "id": "12208bec1d9a",
@@ -274,52 +394,12 @@
       "summary": "AC Milan went into their Europa League fixture against Olympiacos in need of a win to get the ball rolling, and win they did. The eventual 2-4 scoreline only tells part of the story, as Ruben Amorim’s side had to battle back from two goals down. Lorenzo Pirola’s header drew what was officially an ow"
     },
     {
-      "id": "c21f4d6a2556",
-      "title": "Moretto: Krösche ‘will bring a name’ to Milan with him but not Hardung – the situation",
-      "url": "https://sempremilan.com/krosche-name-milan-not-hardung-situation",
-      "source": "sempremilan.com",
-      "date": "2026-11-27T18:20:00+00:00",
-      "summary": "Markus Krösche will soon begin his work as AC Milan’s new Head of Football, but Timmo Hardung will not be joining him. It has not been a well-kept secret that Milan have wanted to welcome Krösche as the new head of the management since the summer. Eintracht Frankfurt put up a wall a few months […]\nT"
-    },
-    {
       "id": "0f941e0cf827",
       "title": "What Bruno Fernandes’ new Manchester United contract means for Milan",
       "url": "https://football-italia.net/bruno-fernandes-manchester-utd-contract-milan/",
       "source": "football-italia.net",
       "date": "2026-11-27T18:04:21+00:00",
       "summary": "Manchester United have triggered a one-year extension on Bruno Fernandes’ contract, ending Milan’s hopes of..."
-    },
-    {
-      "id": "08e5beeadb39",
-      "title": "Three above a 7, two below a 5: Fan player ratings for Olympiacos 2-4 AC Milan",
-      "url": "https://sempremilan.com/fan-player-ratings-olympiacos-2-4-ac-milan",
-      "source": "sempremilan.com",
-      "date": "2026-11-27T17:40:00+00:00",
-      "summary": "AC Milan rose from the canvas floor on the outskirt of Athens on Thursday night, coming from two goals down to beat Olympiacos 4-2. With 50 minutes on the clock, Milan trailed by two goals after a Mike Maignan own-goal and a strike from Jota Silva. However, Omari Hutchinson inspired a comeback, halv"
-    },
-    {
-      "id": "25a414cfe1c5",
-      "title": "CM: Milan ready second attempt to convince Fenerbahce star as €23m clause emerges",
-      "url": "https://sempremilan.com/milan-fenerbahce-brown-23m-clause-liverpool",
-      "source": "sempremilan.com",
-      "date": "2026-11-27T17:00:00+00:00",
-      "summary": "The relationship between AC Milan and Archie Brown could take another unexpected turn, according to a report. Calciomercato.com report that Milan and Archie Brown’s paths could cross after all, following the failed pursuit in the 2025 summer transfer window. Since he joined Fenerbahce, the Englishma"
-    },
-    {
-      "id": "c1b6b2d362a7",
-      "title": "Alguacil reveals conviction regarding how Olympiacos could have beaten Milan",
-      "url": "https://sempremilan.com/alguacil-conviction-how-olympiacos-beaten-milan",
-      "source": "sempremilan.com",
-      "date": "2026-11-27T16:30:00+00:00",
-      "summary": "Olympiacos head coach Imanol Alguacil believes that his side would have beaten AC Milan had they hung on a bit longer before conceding. Everything was going according to plan for the Greek side when Lorenzo Pirola’s header hit the bar then Mike Maignan and nestled in to put them a goal up, before Jo"
-    },
-    {
-      "id": "e66f3b461f0e",
-      "title": "Stoke City 2-1 Milan Futuro: Rossoneri edged in second PL International Cup game",
-      "url": "https://sempremilan.com/stoke-2-1-milan-futuro-report-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-11-27T16:00:00+00:00",
-      "summary": "Milan Futuro fell victim to the old adage as they could not do it on a cold night in Stoke, losing 2-1 in the Premier League International Cup. The Futuro kept up their excellent recent form by sweeping aside Tritium 3-0 on Sunday, continuing their push towards the top. It put Sergio Navarro’s side "
     },
     {
       "id": "d369e1c9910c",
@@ -330,60 +410,12 @@
       "summary": "Alphadjo Cissè already has 10 goals in his first four months at Milan, and on..."
     },
     {
-      "id": "5149568d7712",
-      "title": "GdS: Top-24 quota and direct qualification dream – Milan’s updated Europa League picture",
-      "url": "https://sempremilan.com/milan-updated-europa-league-picture",
-      "source": "sempremilan.com",
-      "date": "2026-11-27T15:30:00+00:00",
-      "summary": "AC Milan needed to win against Olympiacos to keep their heads above water in the Europa League, and also to cultivate a dream. As La Gazzetta dello Sport report, Milan are sadly not in the position that Juventus are in. After four wins from their opening five European games, direct qualification for"
-    },
-    {
-      "id": "bdacd5ca3bd8",
-      "title": "Cardinale, Krösche, Endrick: Sky journalist reveals Milan’s plans ahead of busy period",
-      "url": "https://sempremilan.com/cardinale-krosche-endrick-milan-plans-busy",
-      "source": "sempremilan.com",
-      "date": "2026-11-27T15:00:00+00:00",
-      "summary": "It will be a busy next few days in the offices of Casa Milan with a number of developments expected, according to Sky’s Peppe Di Stefano. While Milan continue to play twice a week on the field, there is a lot going on away from the pitch too. Rumours are still swirling about the arrival […]\nThe post"
-    },
-    {
       "id": "83ff8effa237",
       "title": "Italy cut gap in race for extra Champions League spot",
       "url": "https://football-italia.net/italy-close-gap-extra-champions-league-spot/",
       "source": "football-italia.net",
       "date": "2026-11-27T14:40:49+00:00",
       "summary": "Five wins and two draws for the seven Serie A representatives in Europe helped Italy..."
-    },
-    {
-      "id": "c053c600701b",
-      "title": "Athletic: Man Utd trigger Fernandes option – exit not ruled out amid Milan and Nico Paz links",
-      "url": "https://sempremilan.com/manchester-united-fernandes-option-milan-paz",
-      "source": "sempremilan.com",
-      "date": "2026-11-27T14:30:00+00:00",
-      "summary": "Manchester United have activated an option to extend the contract of captain Bruno Fernandes, but it does not rule out an exit. Fernandes was in the final year of his deal with United and he recently revealed that he had opted to shelve the talks over extending it. However, the club always had a 12-"
-    },
-    {
-      "id": "c646a0f040a3",
-      "title": "The night that several streaks ended: All the key stats from Olympiacos 2-4 AC Milan",
-      "url": "https://sempremilan.com/key-stats-olympiacos-2-4-ac-milan-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-11-27T14:00:00+00:00",
-      "summary": "AC Milan produced a brilliant second-half comeback to overhaul a two-goal deficit and beat Olympiacos 4-2 in the Europa League. Milan trailed 2-0 after 50 minutes, but Omari Hutchinson was not in the mood to taste more European misery. He scored a brilliant individual goal to get the Rossoneri back "
-    },
-    {
-      "id": "0ad7cd1a522e",
-      "title": "GdS: Silva’s anger, Amorim’s apology – Moreira sparks heated end to Olympiacos-Milan",
-      "url": "https://sempremilan.com/moreira-sparks-heated-end-olympiacos-milan",
-      "source": "sempremilan.com",
-      "date": "2026-11-27T13:30:00+00:00",
-      "summary": "There was a flash point towards the end of AC Milan’s win against Olympiacos due to Diego Moreira’s celebration. As La Gazzetta dello Sport recall, Moreira got into an altercation with half of the Olympiacos team in the final seconds of their Europa League match. The reason was his celebration after"
-    },
-    {
-      "id": "c091dc86a079",
-      "title": "CM: Extraordinary Cisse story continues with 10th goal – Milan prepare anti-Arsenal renewal",
-      "url": "https://sempremilan.com/cisse-10th-goal-milan-anti-arsenal-renewal",
-      "source": "sempremilan.com",
-      "date": "2026-11-27T13:00:00+00:00",
-      "summary": "Everything that Alphadjo Cisse touches seems to be turning to goals at the moment, and the same was true last night in Greece. As Calciomercato.com wrote after the game, Cisse’s star continues to shine brightly for Milan. It’s difficult, if not impossible, to contain the superlatives when describing"
     },
     {
       "id": "6d7fa30690c6",
@@ -448,38 +480,6 @@
       "source": "football-italia.net",
       "date": "2026-11-26T16:38:05+00:00",
       "summary": "Milan are decimated by injuries, so Diego Moreira, Omari Hutchinson and Alphadjo Cisse support Goncalo..."
-    },
-    {
-      "id": "113cfaa83bec",
-      "title": "Picture: Leaked Milan 2027-28 home shirt for final year of Puma partnership",
-      "url": "https://football-italia.net/picture-leaked-milan-2027-28-home-shirt/",
-      "source": "football-italia.net",
-      "date": "2026-11-26T13:23:29+00:00",
-      "summary": "Pictures of the rumoured Milan home shirts for the 2027-28 season, which will be the..."
-    },
-    {
-      "id": "21b896507ee6",
-      "title": "Inzaghi: ‘One of the greatest nights of my career in Athens, didn’t sleep for 10 days’",
-      "url": "https://football-italia.net/inzaghi-greatest-nights-of-my-career-athens/",
-      "source": "football-italia.net",
-      "date": "2026-11-26T10:14:31+00:00",
-      "summary": "Milan are in Athens ahead of their crucial Europa League match against Olympiacos on Thursday..."
-    },
-    {
-      "id": "b10cad920897",
-      "title": "Europa League: Olympiacos vs. Milan – Probable line-ups and where to watch on TV",
-      "url": "https://football-italia.net/uel-olympiacos-vs-milan-probable-line-ups/",
-      "source": "football-italia.net",
-      "date": "2026-11-26T09:12:53+00:00",
-      "summary": "Ruben Amorim and Milan find themselves in need of points in the Europa League table..."
-    },
-    {
-      "id": "34204c99b46f",
-      "title": "Amorim: ‘Milan must do well in Europa League and Serie A, only way to be a good team’",
-      "url": "https://football-italia.net/amorim-milan-must-do-well-in-europa-league/",
-      "source": "football-italia.net",
-      "date": "2026-11-25T19:15:49+00:00",
-      "summary": "Ruben Amorim warns Olympiacos are ‘aggressive, especially at home’ in the Europa League, but Milan..."
     }
   ]
 }
