@@ -1,109 +1,373 @@
 {
-  "lastUpdated": "2026-11-30T11:01:37.288359+00:00",
+  "lastUpdated": "2026-12-01T01:01:13.515993+00:00",
   "articles": [
     {
-      "id": "f7c16a6a53f1",
-      "title": "CorSport: Six known targets on Milan’s list as Krösche gets to work",
-      "url": "https://sempremilan.com/six-known-targets-milan-krosche-work",
+      "id": "b2891dbb2080",
+      "title": "Rabiot sincero: \"Siamo stanchi, soprattutto di testa. Però quando vinciamo...\"",
+      "url": "https://www.milannews.it/news/rabiot-sincero-siamo-stanchi-testa-vinciamo-637940",
+      "source": "milannews.it",
+      "date": "2026-12-01T00:00:53+00:00",
+      "summary": "Adrien Rabiot, MVP di Cagliari-Milan, è stato intervistato da DAZN al termine della sfida. Le sue parole:\n\nPotevate fare qualcosa in più per non soffrire?\n\n“Va bene così."
+    },
+    {
+      "id": "c5a4cd674fca",
+      "title": "Scivolate Gila e Moreira, protesta il Cagliari. Marelli spiega: \"Situazioni codificate, tocchi non punibili senza dubbio\"",
+      "url": "https://www.milannews.it/news/scivolate-gila-moreira-protesta-cagliari-marelli-spiega-situazioni-codificate-tocchi-punibili-dubbio-637942",
+      "source": "milannews.it",
+      "date": "2026-11-30T23:50:02+00:00",
+      "summary": "Proteste del Cagliari per due presunti falli di mano in area rossonera, ma sono rimostranze vane: si tratta di situazioni codificate e su cui non c’è nessun tipo di dubbio."
+    },
+    {
+      "id": "1224aac9ff75",
+      "title": "Amorim su Ramos: “Lavora un sacco, sono molto contento di lui. E gli ho dato un consiglio…”",
+      "url": "https://www.milannews.it/news/amorim-ramos-lavora-sacco-contento-lui-dato-consiglio-637935",
+      "source": "milannews.it",
+      "date": "2026-11-30T23:40:04+00:00",
+      "summary": "Mister Ruben Amorim ha parlato a DAZN dopo la vittoria per 1-0 in casa del Cagliari. Queste tutte le dichiarazioni del tecnico portoghese."
+    },
+    {
+      "id": "0c7e53920bd0",
+      "title": "Pagella Hutchinson: Amorim lo premia per Atene, lui si applica bene senza palla",
+      "url": "https://www.milannews.it/news/pagella-hutchinson-amorim-premia-atene-applica-palla-637925",
+      "source": "milannews.it",
+      "date": "2026-11-30T23:34:23+00:00",
+      "summary": "Si riporta di seguito la pagella di MilanNews.it, a cura di Pietro Mazzara, di Omari Hutchinson in Cagliari-Milan, match terminato 0-1 per i rossoneri."
+    },
+    {
+      "id": "200502b59566",
+      "title": "Gonçalo Ramos, pochi gol ma numeri difensivi incredibili: i commenti di Costacurta e Gotti",
+      "url": "https://www.milannews.it/news/goncalo-ramos-pochi-gol-numeri-difensivi-incredibili-commenti-costacurta-gotti-637933",
+      "source": "milannews.it",
+      "date": "2026-11-30T23:30:35+00:00",
+      "summary": "Nel post partita di Sky di Cagliari-Milan, match terminato per 1-0 in favore dei rossoneri, l'ex rossonero Billy Costacurta e l'ex allenatore Gotti hanno commentato la prestazione e i nuneri di Gonçalo Ramos. Questi i loro commenti."
+    },
+    {
+      "id": "b0a0125e227c",
+      "title": "Pagella Amorim: i disponibili sono quelli e lui è bravo a gestirli. La sensazione è che...",
+      "url": "https://www.milannews.it/news/pagella-amorim-disponibili-gestirli-sensazione-che-637924",
+      "source": "milannews.it",
+      "date": "2026-11-30T23:24:23+00:00",
+      "summary": "Si riporta di seguito la pagella di MilanNews.it, a cura di Pietro Mazzara, di Ruben Amorim in Cagliari-Milan, match terminato 0-1 per i rossoneri."
+    },
+    {
+      "id": "0effd6214888",
+      "title": "Pagella Pulisic: battibecco con Amorim, ma roba normale. Comunque sufficiente",
+      "url": "https://www.milannews.it/news/pagella-pulisic-battibecco-amorim-roba-normale-sufficiente-637920",
+      "source": "milannews.it",
+      "date": "2026-11-30T23:14:00+00:00",
+      "summary": "Si riporta di seguito la pagella di MilanNews.it, a cura di Pietro Mazzara, di Christian Pulisic in Cagliari-Milan, match terminato 0-1 per i rossoneri."
+    },
+    {
+      "id": "2652c5902e17",
+      "title": "Il Milan c’è!! Grande risposta e 30 punti. Confermato! Arriva l’annuncio. I tre ruoli su cui lavora Krosche",
+      "url": "https://www.milannews.it/editoriale/milan-c-e-risposta-30-punti-confermato-arriva-l-annuncio-ruoli-lavora-krosche-637945",
+      "source": "milannews.it",
+      "date": "2026-11-30T23:00:05+00:00",
+      "summary": "Amorim l’ha definita una vittoria “smart”, perché il Milan ha saputo gestire i momenti della partita a Cagliari, sacrificandosi quando era necessario e accelerando quando c’era bisogno di farlo."
+    },
+    {
+      "id": "366b535a9615",
+      "title": "Amorim sulla classifica: “Mi sarebbe piaciuto essere in testa, in Serie A non c’è più il catenaccio. Dobbiamo continuare così”",
+      "url": "https://www.milannews.it/news/amorim-classifica-mi-piaciuto-testa-serie-c-e-catenaccio-dobbiamo-continuare-cosi-637938",
+      "source": "milannews.it",
+      "date": "2026-11-30T22:58:53+00:00",
+      "summary": "Mister Ruben Amorim ha parlato a DAZN dopo la vittoria per 1-0 in casa del Cagliari. Queste tutte le dichiarazioni del tecnico portoghese."
+    },
+    {
+      "id": "77640ffee910",
+      "title": "Milan stars Rabiot and Moreira react to narrow win at Cagliari",
+      "url": "https://football-italia.net/milan-stars-rabiot-and-moreira-narrow-win/",
+      "source": "football-italia.net",
+      "date": "2026-11-30T22:55:00+00:00",
+      "summary": "Yunus Musah has admitted Milan are playing to win the Scudetto, while Adrien Rabiot and..."
+    },
+    {
+      "id": "e04a302d0907",
+      "title": "Pagella Rabiot: è il migliore in campo. Leader totale: segna, difende, apparecchia",
+      "url": "https://www.milannews.it/news/pagella-rabiot-migliore-campo-leader-totale-segna-difende-apparecchia-637919",
+      "source": "milannews.it",
+      "date": "2026-11-30T22:54:54+00:00",
+      "summary": "Si riporta di seguito la pagella di MilanNews.it, a cura di Pietro Mazzara, di Adrien Rabiot in Cagliari-Milan, match terminato 0-1 per i rossoneri."
+    },
+    {
+      "id": "cb25f8db71f7",
+      "title": "Amorim soddisfatto: “Energie non al top ma siamo stati intelligenti, sono contento della squadra”",
+      "url": "https://www.milannews.it/news/amorim-soddisfatto-energia-top-intelligenti-contento-squadra-637928",
+      "source": "milannews.it",
+      "date": "2026-11-30T22:50:58+00:00",
+      "summary": "Mister Ruben Amorim ha parlato a DAZN dopo la vittoria per 1-0 in casa del Cagliari. Queste tutte le dichiarazioni del tecnico portoghese."
+    },
+    {
+      "id": "1b535307bfa5",
+      "title": "Musah discusses versatility and Scudetto ambition: “I’d be lying if I said otherwise”",
+      "url": "https://sempremilan.com/musah-versatility-scudetto-ambition-lying-otherwise",
       "source": "sempremilan.com",
-      "date": "2026-11-30T11:00:00+00:00",
-      "summary": "AC Milan are working on the January transfer window ahead of Markus Krösche’s arrival, as well as the summer market too. According to Corriere dello Sport (via MilanNews), the announcement of Krösche’s arrival as Milan’s new Head of Football is imminent. The German director’s priority will be organi"
+      "date": "2026-11-30T22:46:03+00:00",
+      "summary": "Yunus Musah has admitted that he is starting to think about the Scudetto after AC Milan picked up their ninth league win of the season. It was not exactly a pretty performance from Milan, at least compared to the last two games against Olympiacos and Frosinone in which they scored nine goals. Noneth"
     },
     {
-      "id": "9a7ceda54663",
-      "title": "Bucchioni avverte il Milan: \"Non dovrà fare passi falsi a Cagliari e rimanere fra le prime\"",
-      "url": "https://www.milannews.it/news/bucchioni-avverte-milan-non-passi-falsi-cagliari-rimanere-prime-637833",
+      "id": "5fe03d5af637",
+      "title": "Pagella Gila: D. Maldini gli fa un tunnel, ma il primo tempo è gigante. Decisivo",
+      "url": "https://www.milannews.it/news/pagella-gila-d-maldini-tunnel-gigante-decisivo-637916",
       "source": "milannews.it",
-      "date": "2026-11-30T10:48:17+00:00",
-      "summary": "Nel suo editoriale del lunedì su tuttomercatoweb.com, Enzo Bucchioni ha parlato anche del Milan che stasera sarà impegnato in casa del Cagliari e della corsa scudetto."
+      "date": "2026-11-30T22:44:05+00:00",
+      "summary": "Si riporta di seguito la pagella di MilanNews.it, a cura di Pietro Mazzara, di Mario Gila in Cagliari-Milan, match terminato 0-1 per i rossoneri."
     },
     {
-      "id": "d7dcd3b7a8ef",
-      "title": "Matri e le difficoltà di Ramos a fare gol: \"Potrebbe essere più egoista, ma una delle sue caratteristiche migliori è legare il gioco\"",
-      "url": "https://www.milannews.it/gli-ex/matri-difficolta-ramos-gol-potrebbe-egoista-caratteristiche-migliori-legare-gioco-637823",
+      "id": "cdda77d3b0fd",
+      "title": "Obert: \"Partita complicata e lo sapevamo. Caprile? Gli errori succedono a chiunque\"",
+      "url": "https://www.milannews.it/l-avversario/giocatore-cagliari-interverra-conferenza-stampa-partita-milan-637901",
       "source": "milannews.it",
-      "date": "2026-11-30T10:36:17+00:00",
-      "summary": "Nella lunga intervista rilasciata alla Gazzetta dello Sport, l'ex attaccante rossonero Alessandro Matri ha rilasciato queste parole sul Milan di Ruben Amorim: \"Chi mi ha impressionato di più? Moreira è quello che mi piace di pi ..."
+      "date": "2026-11-30T22:42:44+00:00",
+      "summary": "Adam Obert, difensore del Cagliari, è intervenuto in conferenza stampa dopo la sconfitta maturata oggi contro il Milan. Di seguito le sue dichairazioni."
     },
     {
-      "id": "46c0cf429f5b",
-      "title": "GdS: Predicted XIs for Cagliari vs. Milan – Hutchinson rewarded as 3-4-2-1 returns",
-      "url": "https://sempremilan.com/predicted-xis-cagliari-milan-hutchinson-rewarded",
+      "id": "451d1f934ca7",
+      "title": "Moreira praises ‘special’ Rabiot and admits Serie A games are ‘tough’",
+      "url": "https://sempremilan.com/moreira-special-rabiot-serie-a-tough",
       "source": "sempremilan.com",
-      "date": "2026-11-30T10:30:00+00:00",
-      "summary": "AC Milan make the trip to face Cagliari in the final game of round 13 in Serie A, needing a win to get back into the top four. Milan are on a good run at the moment, one which finally extended into Europe on Thursday night as they scored four goals in the second half […]\nThe post GdS: Predicted XIs "
+      "date": "2026-11-30T22:42:34+00:00",
+      "summary": "Diego Moreira heaped praise on Adrien Rabiot after AC Milan’s win against Cagliari, while highlighting that Serie A games are tough.  Milan added another three points to their tally earlier this evening, beating Cagliari by the odd goal. Rabiot opened the scoring early on, making the most of a gift "
     },
     {
-      "id": "dc732db9afd6",
-      "title": "Il Giornale: \"Milan, 5 sfide in 20 giorni e valgono una stagione\"",
-      "url": "https://www.milannews.it/news/giornale-milan-5-sfide-20-valgono-stagione-637831",
+      "id": "53bd200768a9",
+      "title": "Cagliari, Pisacane: \"Non ho bisogno di parlare con Caprile. Siamo qua ancora una volta a prendere complimenti e non fare punti”",
+      "url": "https://www.milannews.it/l-avversario/cagliari-pisacane-non-bisogno-parlare-caprile-prendere-complimenti-punti-637932",
       "source": "milannews.it",
-      "date": "2026-11-30T10:24:58+00:00",
-      "summary": "L'edizione odierna de Il Giornale titola così stamattina: \"Milan, 5 sfide in 20 giorni e valgono una stagione\"."
+      "date": "2026-11-30T22:40:46+00:00",
+      "summary": "Fabio Pisacane ha parlato a DAZN al termine di Cagliari-Milan. Queste le parole degli allenatori dei sardi."
     },
     {
-      "id": "3cbe84f7b432",
-      "title": "Agresti: \"Le prime tre volano, e il Milan che fa? La rimonta di Atene ha rafforzato la fiducia\"",
-      "url": "https://www.milannews.it/news/agresti-le-prime-volano-milan-fa-rimonta-atene-rafforzato-fiducia-637828",
+      "id": "5561d273e68d",
+      "title": "Amorim spiega: “Oggi non dovevamo pressare uomo a uomo, bravi noi a capire i vari momenti della partita”",
+      "url": "https://www.milannews.it/news/amorim-spiega-oggi-dovevamo-pressare-uomo-bravi-capire-momenti-partita-637929",
       "source": "milannews.it",
-      "date": "2026-11-30T10:12:00+00:00",
-      "summary": "Stefano Agresti, sulle pagine odierne della Gazzetta dello Sport, ha parlato così del Milan che stasera sarà impegnato sul campo del Cagliari e che dovrà rispondere alle vittorie delle altre squadre in lotta per i primi posti: &q ..."
+      "date": "2026-11-30T22:38:16+00:00",
+      "summary": "Mister Ruben Amorim ha parlato a DAZN dopo la vittoria per 1-0 in casa del Cagliari. Queste tutte le dichiarazioni del tecnico portoghese."
     },
     {
-      "id": "7a0f029398c6",
-      "title": "Ordine e il mercato di gennaio del Milan: \"Serve rinforzare la difesa\"",
-      "url": "https://www.milannews.it/news/ordine-mercato-gennaio-milan-serve-rinforzare-difesa-637816",
+      "id": "4c86d67f3947",
+      "title": "Amorim: ‘Ramos must keep it simple’ as Milan boss reveals Rabiot fitness concern",
+      "url": "https://football-italia.net/amorim-ramos-must-keep-it-simple-milan-rabiot/",
+      "source": "football-italia.net",
+      "date": "2026-11-30T22:35:00+00:00",
+      "summary": "Ruben Amorim has urged Gonçalo Ramos to go back to basics, and has revealed that..."
+    },
+    {
+      "id": "a9717fb52669",
+      "title": "Pagella Diawara: il peggiore del Milan. Gli scappano tutti, poi entra Tomori",
+      "url": "https://www.milannews.it/news/pagella-diawara-peggiore-milan-scappano-tutti-entra-tomori-637917",
       "source": "milannews.it",
-      "date": "2026-11-30T10:00:39+00:00",
-      "summary": "Sulle colonne del Corriere dello Sport, Franco Ordine ha parlato così del Milan di Ruben Amorim: \"A dispetto dei cinque successi di campionato concentrati nelle ultime sei sfide (l’unica sconfitta è quella infrasettimanale a  ..."
+      "date": "2026-11-30T22:34:40+00:00",
+      "summary": "Si riporta di seguito la pagella di MilanNews.it, a cura di Pietro Mazzara, di Sankhoun Diawara in Cagliari-Milan, match terminato 0-1 per i rossoneri."
     },
     {
-      "id": "befa9f314e52",
-      "title": "Moretto: Jashari to PSV Eindhoven a non-starter ‘for two reasons’ – the situation",
-      "url": "https://sempremilan.com/jashari-psv-non-starter-two-reasons",
+      "id": "04e2f666cb0a",
+      "title": "Matri: \"Milan solido, ma per essere una squadra che lotta per lo scudetto deve chiuderle prima\"",
+      "url": "https://www.milannews.it/news/matri-milan-solido-squadra-lotta-scudetto-chiuderle-prima-637926",
+      "source": "milannews.it",
+      "date": "2026-11-30T22:30:23+00:00",
+      "summary": "Nel post partita di Cagliari-Milan su DAZN c’è anche l’ex centravanti Alessandro Matri."
+    },
+    {
+      "id": "93244947369b",
+      "title": "Four consecutive league wins: Instant reaction to Cagliari 0-1 Milan",
+      "url": "https://sempremilan.com/instant-reaction-cagliari-0-1-milan-2026-27",
       "source": "sempremilan.com",
-      "date": "2026-11-30T10:00:00+00:00",
-      "summary": "AC Milan have no intention of letting Ardon Jashari leave in January despite the strong links with PSV Eindhoven, Matteo Moretto has confirmed. Jashari arrived at Milan from Club Brugge in the 2025 summer window and after a debut campaign in which starts were hard to come by, he has once again found"
+      "date": "2026-11-30T22:28:58+00:00",
+      "summary": "Lorenzo shared his thoughts on AC Milan’s win against Cagliari straight after the full-time whistle, focusing on the result more than the performance. Milan headed into the game in good spirits after the impressive comeback in Greece. However, there was also some pressure as their main rivals won th"
     },
     {
-      "id": "c306d75b9fb4",
-      "title": "Milan-Endrick: trattativa calda, contatti fitti con gli agenti del brasiliano",
-      "url": "https://www.milannews.it/calciomercato-milan/milan-endrick-trattativa-calda-contatti-fitti-agenti-brasiliano-637830",
+      "id": "ececcd0fa7ea",
+      "title": "Pisacane: \"Con questo atteggiamento la squadra tornerà a fare punti. I cambi? Non è facile entrare in una partita del genere e cambiarla del tutto\"",
+      "url": "https://www.milannews.it/l-avversario/dichiarazioni-fabio-pisacane-conferenza-stampa-post-partita-cagliari-milan-637899",
       "source": "milannews.it",
-      "date": "2026-11-30T09:46:35+00:00",
-      "summary": "Nei prossimi giorni, il Milan dovrebbe ufficializzare l'arrivo in società di Markus Krosche come nuovo Head of Football del club di via Aldo Rossi."
+      "date": "2026-11-30T22:26:00+00:00",
+      "summary": "Tra poco le dichiarazioni di Fabio Pisacane in conferenza stampa nel post partita di Cagliari-Milan. \n\nOre 23."
     },
     {
-      "id": "2d0b5110e0e4",
-      "title": "Matri è ottimista sul Milan: \"Il nuovo corso di Cardinale mi sembra promettente\"",
-      "url": "https://www.milannews.it/gli-ex/matri-ottimista-milan-il-corso-cardinale-promettente-637822",
+      "id": "91b4d2ec949c",
+      "title": "Musah felice: \"Siamo riusciti a trovare tre punti. Cagliari è un campo difficile, negli anni scorsi abbiamo fatto fatica\"",
+      "url": "https://www.milannews.it/news/musah-felice-siamo-riusciti-trovare-punti-cagliari-campo-difficile-scorsi-fatica-637937",
       "source": "milannews.it",
-      "date": "2026-11-30T09:34:24+00:00",
-      "summary": "Nell'intervista rilasciata alla Gazzetta dello Sport, Alessandro Matri, ex attaccante rossonero, ha parlato degli obiettivi del Milan e della corsa scudetto: \"L'obiettivo del Milan? Come organico è un po’ sotto all’Int ..."
+      "date": "2026-11-30T22:25:52+00:00",
+      "summary": "“Non vogliamo perdere punti. Cagliari è un campo difficile, negli anni scorsi abbiamo fatto fatica."
     },
     {
-      "id": "5d41abdc16ee",
-      "title": "Tuttosport: Two return, eight out – Milan to face Cagliari with depleted numbers again",
-      "url": "https://sempremilan.com/two-return-eight-out-milan-cagliari",
+      "id": "1c65066cc70e",
+      "title": "Amorim happy with ‘smart’ Milan performance against Cagliari: “All about winning”",
+      "url": "https://sempremilan.com/amorim-happy-smart-performance-cagliari-winning",
       "source": "sempremilan.com",
-      "date": "2026-11-30T09:30:00+00:00",
-      "summary": "AC Milan must secure three points to move back into the top four, but Ruben Amorim has far from a full squad to pick from.  Tuttosport (via MilanNews) write this morning that all three teams above Milan won earlier in the round, while Como’s victory against Juventus saw them jump into fourth place. "
+      "date": "2026-11-30T22:25:28+00:00",
+      "summary": "AC Milan head coach Ruben Amorim echoed the words of the match-winner Adrien Rabiot, who valued the result over the performance in the victory against Cagliari. After Milan had put five goals past Frosinone last weekend and four past Olympiacos in midweek, many hoped for another performance full of "
     },
     {
-      "id": "6c83e283ee8b",
-      "title": "Milan, dopo la super prestazione di Atene Hutchinson partrà titolare anche a Cagliari",
-      "url": "https://www.milannews.it/news/milan-super-prestazione-atene-hutchinson-partra-titolare-cagliari-637821",
+      "id": "73c6fd8ee868",
+      "title": "Pagella Jashari: troppi tocchi e due-tre tempi di gioco in più rispetto a quello che serve",
+      "url": "https://www.milannews.it/news/pagella-jashari-troppi-tocchi-due-tre-tempi-gioco-serve-637915",
       "source": "milannews.it",
-      "date": "2026-11-30T09:22:42+00:00",
-      "summary": "Novità di formazione importante nel Milan che affronterà stasera il Cagliari in trasferta: come riferisce La Gazzetta dello Sport in edicola oggi, ieri Ruben Amorim ha provato in allenamento il 3-4-2-1 con Omari Hutchinson sulla fascia  ..."
+      "date": "2026-11-30T22:24:51+00:00",
+      "summary": "Si riporta di seguito la pagella di MilanNews.it, a cura di Pietro Mazzara, di Ardon Jashari in Cagliari-Milan, match terminato 0-1 per i rossoneri."
     },
     {
-      "id": "42b39e4c7973",
-      "title": "Futuro Cisse: Milan e giocatore puntano al rinnovo. Moretto: \"Club inglesi pronti ad investire cifre importanti, ma le parti vogliono proseguire insieme\"",
-      "url": "https://www.milannews.it/calciomercato-milan/cisse-milan-giocatore-puntano-rinnovo-moretto-club-inglesi-pronti-investire-cifre-importanti-parti-v-637814",
-      "source": "milannews.it",
-      "date": "2026-11-30T09:10:29+00:00",
-      "summary": "Intervenuto sul canale YouTube di Fabrizio Romano, Matteo Moretto ha rilasciato queste parole sul futuro di Alphadjo Cisse: \"Due fattori da tenere in considerazione sul futuro di Cisse: la volontà del ragazzo, che è molto contento  ..."
+      "id": "38b027392e0f",
+      "title": "Rabiot stresses importance of results after ‘tired’ Milan claim ‘very tough’ win",
+      "url": "https://sempremilan.com/rabiot-tired-milan-very-tough-win",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T22:08:01+00:00",
+      "summary": "Adrien Rabiot has insisted that the important thing is for AC Milan to keep winning, given the nature of the schedule and the injury issues. It would probably be fair to remark that Milan were not at their free-flowing best as they had been in the demolition of Frosinone or the rampant second half a"
+    },
+    {
+      "id": "12e8f0d3c5b0",
+      "title": "Player Ratings: Cagliari 0-1 AC Milan – Rabiot decisive; Ramos needs a reboot",
+      "url": "https://sempremilan.com/player-ratings-cagliari-0-1-ac-milan-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T22:02:45+00:00",
+      "summary": "AC Milan clinched three massive points away at Cagliari, courtesy of individual brilliance from Adrien Rabiot early on. Below are the player ratings for the Rossoneri.  Following the impressive mid-week comeback, Milan were eager to add another win to their tally. While it wasn’t a brilliant perform"
+    },
+    {
+      "id": "7daf7d8bee80",
+      "title": "Cagliari 0-1 AC Milan: Rabiot scores only goal in battling victory",
+      "url": "https://sempremilan.com/cagliari-0-1-ac-milan-match-report-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T21:41:32+00:00",
+      "summary": "AC Milan made it four wins on the spin in all competitions as they ground out a 1-0 win away from home against Cagliari on Monday night. It was far from a vintage performance from a side that had scored nine goals in their last two games, and the only goal of the match was […]\nThe post Cagliari 0-1 "
+    },
+    {
+      "id": "40ad1dd0ad44",
+      "title": "Serie A | Cagliari 0-1 Milan: Caprile gift hands Rabiot the points",
+      "url": "https://football-italia.net/serie-a-cagliari-0-1-milan-caprile-rabiot/",
+      "source": "football-italia.net",
+      "date": "2026-11-30T21:37:37+00:00",
+      "summary": "Adrien Rabiot pounced on an early Elia Caprile blunder to give Milan a 1-0 win..."
+    },
+    {
+      "id": "8d1aaad381f1",
+      "title": "Serie A Liveblog: Lecce vs. Atalanta and Cagliari vs. Milan",
+      "url": "https://football-italia.net/serie-a-liveblog-lecce-atalanta-cagliari-milan/",
+      "source": "football-italia.net",
+      "date": "2026-11-30T20:15:16+00:00",
+      "summary": "{rsn-live-v2}"
+    },
+    {
+      "id": "64bfdb2d4233",
+      "title": "Watch: Rabiot takes advantage of Caprile error to put Milan 1-0 up vs. Cagliari",
+      "url": "https://sempremilan.com/watch-rabiot-goal-cagliari-0-1-milan",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T20:03:50+00:00",
+      "summary": "Adrien Rabiot made it eight games in a row with a goal or an assist as he capitalised on a Cagliari error to put AC Milan 1-0 up. The theme of the early exchanges was risky attempts to play out from the back by both teams. Milan got away with it, though Mike Maignan did […]\nThe post Watch: Rabiot ta"
+    },
+    {
+      "id": "9218fdb57340",
+      "title": "Amorim explains decision to field both Moreira and Hutchinson: “If you look at Serie A”",
+      "url": "https://sempremilan.com/amorim-decisions-both-moreira-and-hutchinson",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T19:29:28+00:00",
+      "summary": "AC Milan head coach Ruben Amorim has insisted his side must be at their best to win and keep pace with their rivals at the top of Serie A. Milan head to Sardinia in search of three points not only to make it four wins in a row (and what would be six in seven […]\nThe post Amorim explains decision to "
+    },
+    {
+      "id": "52e81b676135",
+      "title": "Diawara ready to ‘support’ and ‘help’ Moreira defensively in Cagliari-Milan",
+      "url": "https://sempremilan.com/diawara-ready-support-moreira-cagliari-milan",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T19:28:08+00:00",
+      "summary": "Sankhoun Diawara spoke to the media ahead of AC Milan’s game against Cagliari, making his sixth consecutive appearance from start.  After what was a very important comeback win against Olympiacos, Milan are back for some league action this evening. Cagliari are the opponents and considering their re"
+    },
+    {
+      "id": "f665a5c973e9",
+      "title": "Cagliari vs. AC Milan: Live updates and commentary from the Serie A clash",
+      "url": "https://sempremilan.com/cagliari-ac-milan-live-updates-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T19:00:00+00:00",
+      "summary": "{rsn-live-v2}\nThe post Cagliari vs. AC Milan: Live updates and commentary from the Serie A clash appeared first on SempreMilan."
+    },
+    {
+      "id": "d24018aa2c21",
+      "title": "Serie A: Cagliari vs. Milan – Confirmed line-ups",
+      "url": "https://football-italia.net/serie-a-cagliari-milan-confirmed-line-ups/",
+      "source": "football-italia.net",
+      "date": "2026-11-30T18:47:58+00:00",
+      "summary": "Goncalo Ramos is declared fit to start for Milan as they take on Cagliari in..."
+    },
+    {
+      "id": "d04465e358b0",
+      "title": "Official: Starting XIs for Cagliari vs. AC Milan – two changes from Olympiacos win",
+      "url": "https://sempremilan.com/official-starting-xis-cagliari-milan-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T18:26:54+00:00",
+      "summary": "AC Milan head coach Ruben Amorim has named his starting line-up for the game against Cagliari this evening in Sardinia. Wins earlier in the round for Lazio, Inter, Roma and Como have once again put the pressure on Milan to keep their good recent run going. The Rossoneri have won three on the spin ac"
+    },
+    {
+      "id": "e3db36b5fcf0",
+      "title": "CM: RB Leipzig consider bringing forward €28m Nkunku signing – the situation",
+      "url": "https://sempremilan.com/rb-leipzig-bring-forward-nkunku-signing",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T17:40:00+00:00",
+      "summary": "The chances of RB Leipzig buying Christopher Nkunku from AC Milan on a permanent deal are continuing to increase. After Ruben Amorim made it clear in the summer that Nkunku was not part of his plans, the winger chose to return to Leipzig. He is back to the levels he displayed between 2019 and 2023, "
+    },
+    {
+      "id": "b830ea01c147",
+      "title": "Official: Bakker exits as AC Milan Women head coach with Bruzzano the replacement",
+      "url": "https://sempremilan.com/official-bakker-exits-ac-milan-women-bruzzano",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T17:23:09+00:00",
+      "summary": "AC Milan have announced a big change for their Women’s team, with Suzanne Bakker having left as the head coach. There have only been eight rounds so far in Serie A Femminile, but the Rossonere have got off to a stuttering start. They have 10 points from their opening eight games, which puts them in "
+    },
+    {
+      "id": "f95c9df2cc2e",
+      "title": "MN: Cardinale joins Ceferin and Nasser Al-Khelaifi at EFC meeting in Milan – video",
+      "url": "https://sempremilan.com/cardinale-ceferin-al-khelaifi-efc-meeting",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T17:00:00+00:00",
+      "summary": "AC Milan owner Gerry Cardinale arrived for the European Football Clubs meeting in Milano this afternoon. MilanNews published a video outside a well-known hotel in the centre of Milan showing Cardinale arrive to represent AC Milan at the EFC (European Football Clubs, the association of European clubs"
+    },
+    {
+      "id": "96a455caf620",
+      "title": "BeIN Sports: Milan star Modric an ambitious target for Egyptian second division club",
+      "url": "https://sempremilan.com/modric-ambitious-target-ismaily-egypt",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T16:20:00+00:00",
+      "summary": "Luka Modric’s future beyond this season remains up in the air, with the midfielder apparently now wanted in Egypt too. According to a report from beIN SPORTS (via Calciomercato.com), Egypt could be a possible landing spot for Modric, whose deal expires next June. Investor Turki Al-Sheikh is buying I"
+    },
+    {
+      "id": "de1604db3ff2",
+      "title": "Cardinale ‘excited’ about big announcement expected for Milan ‘this week’",
+      "url": "https://sempremilan.com/cardinale-excited-big-announcement-milan",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T16:11:57+00:00",
+      "summary": "Gerry Cardinale has seemingly confirmed that AC Milan will announce the arrival of Markus Krösche as the new Head of Football soon. Virtually every source has reported that Milan have been pushing for the arrival of Krösche since the summer, when it looked as though the German director was all set t"
+    },
+    {
+      "id": "bc6d479732ce",
+      "title": "GdS: Amorim to retain ‘trust’ in Hutchinson vs. Cagliari – how his role changes Moreira’s",
+      "url": "https://sempremilan.com/amorim-trust-hutchinson-role-change-moreira",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T15:40:00+00:00",
+      "summary": "AC Milan head coach Ruben Amorim will put faith in Omari Hutchinson again after his magical night against Olympiacos. According to La Gazzetta dello Sport, Hutchinson was once again trialled on the right in yesterday morning’s training drills. Ruben Amorim needs a win to get back into the top four, "
+    },
+    {
+      "id": "9d1d42cd895c",
+      "title": "Shevchenko advises Goncalo Ramos but warns ‘he still has a lot to prove’",
+      "url": "https://football-italia.net/shevchenko-advises-goncalo-ramos-lot-to-prove/",
+      "source": "football-italia.net",
+      "date": "2026-11-30T15:38:37+00:00",
+      "summary": "Andriy Shevchenko says that Goncalo Ramos needs to start forming a relationship and understanding with..."
+    },
+    {
+      "id": "b5702bbe7141",
+      "title": "CM: Cagliari and Milan managements to hold talks – the names on the table",
+      "url": "https://sempremilan.com/cagliari-milan-talks-names-on-table",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T15:00:00+00:00",
+      "summary": "Cagliari and AC Milan will meet each other this evening and there will reportedly be more than three points at stake. Calciomercato.com report that Francesco Camarda has recovered from the severe ankle bruise that forced him to miss the Europa League away match against Olympiacos and will fly with t"
+    },
+    {
+      "id": "24fc53a8b30b",
+      "title": "Ricci explains why he is ‘glad’ he joined Como despite being ‘happy at Milan’",
+      "url": "https://sempremilan.com/ricci-glad-como-happy-at-milan",
+      "source": "sempremilan.com",
+      "date": "2026-11-30T14:30:00+00:00",
+      "summary": "Samuele Ricci has insisted that he was happy at AC Milan, but also considers joining Como to have been a positive step. In the summer window the decision was made by Ruben Amorim and the Milan management to allow Ricci to head out on loan. There were some eyebrows raised, however, when he headed to "
     },
     {
       "id": "2669220bb19e",
@@ -114,116 +378,12 @@
       "summary": "Gonçalo Ramos is set to start for Milan in an away game at Cagliari, who..."
     },
     {
-      "id": "3457b631d2aa",
-      "title": "Milan al lavoro per il mercato di gennaio, ma anche per quello estivo: occhi su Van Dijk e Bruno Fernades",
-      "url": "https://www.milannews.it/primo-piano/milan-lavoro-mercato-gennaio-estivo-occhi-van-dijk-bruno-fernades-637820",
-      "source": "milannews.it",
-      "date": "2026-11-30T09:00:02+00:00",
-      "summary": "Nelle prossime ore, è previsto l'annuncio dell'arrivo al Milan di Markus Krosche come nuovo Head of Football."
-    },
-    {
-      "id": "0c530932ed1f",
-      "title": "GdS: Why Amorim will rely on Moreira to maintain ‘Champions League pace’ vs. Cagliari",
-      "url": "https://sempremilan.com/why-amorim-rely-moreira-cagliari",
-      "source": "sempremilan.com",
-      "date": "2026-11-30T09:00:00+00:00",
-      "summary": "AC Milan face Cagliari at the Unipol Domus in need of another win, with their rivals giving them no margin for error. La Gazzetta dello Sport (seen below) begin their preview by pointing out the fast pace at which Milan’s competitors are moving. Lazio and Roma are racing at a breakneck speed and rem"
-    },
-    {
-      "id": "4c56142ff763",
-      "title": "Matri \"pazzo\" di Moreira: \"E' il rossonero che mi piace di più, ha fatto la differenza fin dall’inizio\"",
-      "url": "https://www.milannews.it/rassegna-stampa/matri-pazzo-moreira-e-rossonero-piace-piu-differenza-dall-inizio-637819",
-      "source": "milannews.it",
-      "date": "2026-11-30T08:35:21+00:00",
-      "summary": "Intervistato dalla Gazzetta dello Sport, l'ex attaccante rossonero Alessandro Matri ha parlato così del Milan di Ruben Amorim: \"Chi mi ha impressionato di più? Moreira è quello che mi piace di più: è stato  ..."
-    },
-    {
-      "id": "5b66b113c6a2",
-      "title": "Verso Cagliari-Milan: le probabili formazioni delle due squadre",
-      "url": "https://www.milannews.it/rassegna-stampa/cagliari-milan-probabili-formazioni-squadre-637818",
-      "source": "milannews.it",
-      "date": "2026-11-30T08:23:02+00:00",
-      "summary": "Queste, secondo La Gazzetta dello Sport, le probabili formazioni di Cagliari e Milan per la sfida valida per la 13^ giornata di Serie A in programma questa sera alle 20."
-    },
-    {
-      "id": "d3987ece2060",
-      "title": "Milan, questa potrebbe essere la settimana giusta per l'annuncio di Markus Krosche come nuovo Head of Football",
-      "url": "https://www.milannews.it/rassegna-stampa/milan-settimana-giusta-annuncio-markus-krosche-com-head-of-football-637817",
-      "source": "milannews.it",
-      "date": "2026-11-30T08:11:30+00:00",
-      "summary": "Secondo quanto riferisce questa mattina l'edizione odierna di Tuttosport, quella che inizia oggi potrebbe essere la settimana giusta per l'annuncio dell'arrivo al Milan di Markus Krosche come nuovo Head of Football del club rossonero."
-    },
-    {
-      "id": "abc5f9b0a1b2",
-      "title": "PROBABILE FORMAZIONE - Verso Cagliari-Milan: Hutchinson dal 1', davanti c'è Ramos",
-      "url": "https://www.milannews.it/news/probabile-formazione-milan-cagliari-amorim-rabiot-pulisic-moreira-gila-ramos-637656",
-      "source": "milannews.it",
-      "date": "2026-11-30T08:08:00+00:00",
-      "summary": "Dopo la bella vittoria di Atene in Europa League, il Milan di Ruben Amorim vuole continuità di successi anche in campionato in un'altra trasferta ostica."
-    },
-    {
-      "id": "0f60948fcfde",
-      "title": "Ramos segna poco? Ordine: \"Amorim ha risolto il problema realizzando una sorta di cooperativa del gol\"",
-      "url": "https://www.milannews.it/rassegna-stampa/ramos-segna-poco-ordine-amorim-risolto-problema-realizzando-sorta-cooperativa-gol-637815",
-      "source": "milannews.it",
-      "date": "2026-11-30T07:59:45+00:00",
-      "summary": "Sulle pagine del Corriere dello Sport, Franco Ordine ha commentato così il momento del Milan che stasera sarà impegnato sul campo del Cagliari: \"A dispetto dei cinque successi di campionato concentrati nelle ultime sei sfide (l&rsq ..."
-    },
-    {
-      "id": "d7f9d5d21d1d",
-      "title": "Il PSV su Jashari, ma lo svizzero non si muoverà per due motivi",
-      "url": "https://www.milannews.it/calciomercato-milan/psv-jashari-svizzero-muovera-motivi-637813",
-      "source": "milannews.it",
-      "date": "2026-11-30T07:48:07+00:00",
-      "summary": "In un video pubblicato sul canale YouTube di Fabrizio Romano, Matteo Moretto ha commentato così le voci in merito all'interesse del PSV per Ardon Jashari: \"È vero, il PSV ha contattato l'entourage di Jashari, perché  ..."
-    },
-    {
-      "id": "7703f4c65305",
-      "title": "Tuttosport titola: \"Amorim e il Milan: obbligo di vittoria\"",
-      "url": "https://www.milannews.it/rassegna-stampa/tuttosport-titola-amorim-milan-obbligo-vittoria-637812",
-      "source": "milannews.it",
-      "date": "2026-11-30T07:36:38+00:00",
-      "summary": "\"Amorim e il Milan: obbligo di vittoria\": titola così stamattina Tuttosport che spiega che le squadre davanti al Diavolo in classifica hanno vinto tutte in questo weekend e quindi questa sera i rossoneri dovranno uscire a tutti i cos ..."
-    },
-    {
-      "id": "053633f4fd7c",
-      "title": "Mercato Milan, Cardinale guarda anche al futuro. CorSport: \"Nei radar Van Dijk e Bruno Fernandes\"",
-      "url": "https://www.milannews.it/rassegna-stampa/mercato-milan-cardinale-guarda-futuro-corsport-nei-radar-van-dijk-bruno-fernandes-637811",
-      "source": "milannews.it",
-      "date": "2026-11-30T07:24:14+00:00",
-      "summary": "Il Corriere dello Sport titola così stamattina: \"Nei radar Van Dijk e Bruno Fernandes\"."
-    },
-    {
-      "id": "95014e996661",
-      "title": "Gazzetta: \"Milan, ora devi correre. Vincere per tenere il ritmo Champions\"",
-      "url": "https://www.milannews.it/rassegna-stampa/gazzetta-milan-devi-correre-vincere-tenere-ritmo-champions-637810",
-      "source": "milannews.it",
-      "date": "2026-11-30T07:12:47+00:00",
-      "summary": "L'edizione odierna della Gazzetta dello Sport titola così stamattina: \"Milan, ora devi correre. Vincere per tenere il ritmo Champions\"."
-    },
-    {
-      "id": "3180da0ceae9",
-      "title": "Cagliari-Milan, quote marcatore",
-      "url": "https://www.milannews.it/scommesse/pronostici/cagliari-milan-quote-marcatore-637456",
-      "source": "milannews.it",
-      "date": "2026-11-30T07:05:38+00:00",
-      "summary": "Il Milan chiude la 13ª giornata di Serie A in trasferta. C'è il Cagliari, che a maggio a San Siro tolse la qualificazione in Champions ai rossoneri."
-    },
-    {
       "id": "17ab99d7f6f2",
       "title": "Milan confident of Cissè renewal despite Premier League interest",
       "url": "https://football-italia.net/milan-confident-cisse-renewal-premier-league/",
       "source": "football-italia.net",
       "date": "2026-11-29T20:39:11+00:00",
       "summary": "Milan are confident of agreeing a new contract with Alphadjo Cissè, despite growing interest in..."
-    },
-    {
-      "id": "809c141df0e5",
-      "title": "From Bomb Squad to a potential renewal: Discussing Tomori’s future with Milan",
-      "url": "https://sempremilan.com/bomb-squad-renewal-tomoris-future-milan",
-      "source": "sempremilan.com",
-      "date": "2026-11-29T19:32:15+00:00",
-      "summary": "In the latest edition of Pub Chat, Lorenzo and Stefano discussed whether AC Milan should consider keeping Fikayo Tomori beyond the current season.  Tomori seemed destined to leave Milan in the summer as he was placed in the Bomb Squad. As it turns out, he was the only player in that group who didn’t"
     },
     {
       "id": "212a6432dfa3",
@@ -234,54 +394,6 @@
       "summary": "Leonardo Bonucci was among the crowd at the Emirates Stadium to watch Arsenal’s dramatic 2-2..."
     },
     {
-      "id": "91dc6c279c36",
-      "title": "MN: Predicted Milan XI to face Cagliari – Tomori one of three changes",
-      "url": "https://sempremilan.com/predicted-xi-cagliari-milan-tomori-changes",
-      "source": "sempremilan.com",
-      "date": "2026-11-29T19:05:29+00:00",
-      "summary": "Ruben Amorim is expected to make three changes to the starting eleven for Cagliari-Milan, including fielding Fikayo Tomori from start.  Milan have been able to build some good momentum lately, with three wins on the trot in the league. It looked like the good vibes were coming to an end mid-week, bu"
-    },
-    {
-      "id": "35b5fd93c987",
-      "title": "Serie A preview: Cagliari vs. AC Milan – Team news, opposition insight, stats and prediction",
-      "url": "https://sempremilan.com/cagliari-ac-milan-preview-team-news-stats-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-11-29T18:30:16+00:00",
-      "summary": "After a crazy mid-week trip, AC Milan will be back in league action tomorrow evening for a rare Monday clash, taking on Cagliari away from home.  Ruben Amorim and his men are certainly in good spirits after what was a very impressive comeback win against Olympiacos. It means that their Europa League"
-    },
-    {
-      "id": "5e7d29da2ba0",
-      "title": "Black Friday offer: Final day to claim 20% off forever on SempreMilan Insider",
-      "url": "https://sempremilan.com/black-friday-final-day-20-insider",
-      "source": "sempremilan.com",
-      "date": "2026-11-29T17:22:29+00:00",
-      "summary": "You can now get access to our SempreMilan Insider content at a discounted rate, but today is the last day to claim the offer.  As the Black Friday period tends to be flooded with offers and deals, we initially didn’t plan on jumping on the bandwagon ourselves. However, the Red and Black Friday pun ("
-    },
-    {
-      "id": "04e899701047",
-      "title": "Opposition insight for Cagliari-Milan: Form, injuries, predicted XI and more",
-      "url": "https://sempremilan.com/opposition-insight-cagliari-milan-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-11-29T16:40:00+00:00",
-      "summary": "Fabio Pisacane and his Cagliari will be looking to bring AC Milan’s winning run to an end, bouncing back after a somewhat sluggish period.  Milan are flying high after what was an impressive comeback against Olympiacos mid-week. Furthermore, they have done very well in the league lately with three w"
-    },
-    {
-      "id": "367036cb0cc0",
-      "title": "Milan Futuro 1-2 Real Calepina: Two red cards as winning streak ends",
-      "url": "https://sempremilan.com/milan-futuro-1-2-real-calepina-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-11-29T16:00:00+00:00",
-      "summary": "Milan Futuro failed to make it five consecutive wins in the league after a disappointing defeat to Real Calepina, failing to live up to their usual standard.  After the mid-week defeat to Stoke in the Premier League International Cup, Milan at least wanted to get back to business in Serie D. However"
-    },
-    {
-      "id": "b9bc81ce2989",
-      "title": "Cagliari defender Zé Pedro on stopping in-form Milan attack: “Work as a team”",
-      "url": "https://sempremilan.com/cagliari-ze-pedro-stop-in-form-milan",
-      "source": "sempremilan.com",
-      "date": "2026-11-29T15:30:00+00:00",
-      "summary": "Cagliari will be up against an in-form AC Milan attack on Monday evening, something which the defender Zé Pedro is well aware of.  After a confidence-boosting and necessary comeback against Olympiacos mid-week, Milan will be looking to make it four consecutive league wins tomorrow. Considering that "
-    },
-    {
       "id": "f3c5543a36fb",
       "title": "Pisacane warning on Amorim ‘mind games’ ahead of Cagliari vs. Milan",
       "url": "https://football-italia.net/pisacane-warning-on-amorim-mind-games-milan/",
@@ -290,76 +402,12 @@
       "summary": "Cagliari coach Fabio Pisacane accused Ruben Amorim of ‘mind games’ ahead of their clash with..."
     },
     {
-      "id": "57beb5a5a630",
-      "title": "Serginho praises Moreira’s quality, presence and eye for goal: “A big surprise”",
-      "url": "https://sempremilan.com/serginho-praises-moreira-quality-goal-surprise",
-      "source": "sempremilan.com",
-      "date": "2026-11-29T15:00:00+00:00",
-      "summary": "Diego Moreira has become a key player for AC Milan in recent weeks, receiving praise from the former left-back and club legend Serginho.  When Milan decided to pay €50m plus bonuses for Moreira in the summer, many fans raised their eyebrows. Over €70m had already been spent on Goncalo Ramos at that "
-    },
-    {
-      "id": "d018065900c8",
-      "title": "Schira: Brighton and Chelsea named as Premier League teams interested in Cisse",
-      "url": "https://sempremilan.com/brighton-chelsea-interested-cisse-milan",
-      "source": "sempremilan.com",
-      "date": "2026-11-29T14:30:00+00:00",
-      "summary": "Brighton and Chelsea are both keeping tabs on the AC Milan starlet, Alphadjo Cisse, who is expected to renew his contract with the club.  Cisse has been the big breakthrough of the season so far, scoring an impressive ten goals between Serie A and the Europa League at the age of 20. It’s certainly n"
-    },
-    {
-      "id": "545a69bd205d",
-      "title": "GdS: Milan are already at 53% of last season’s tally – Amorim’s attack is thriving",
-      "url": "https://sempremilan.com/milan-53-last-season-amorims-attack",
-      "source": "sempremilan.com",
-      "date": "2026-11-29T14:00:00+00:00",
-      "summary": "It’s only been less than a third of the season and AC Milan have still scored 28 goals in the league, 53% of their total tally last season.  It’s not just the league table that has seen a change since Ruben Amorim’s arrival in the summer. It’s true that Milan have collected two more points […]\nThe p"
-    },
-    {
       "id": "f528b575fc5a",
       "title": "Milan team news: Latest Modric, Ramos and Pavlovic updates ahead of Cagliari",
       "url": "https://football-italia.net/milan-team-news-latest-modric-ramos-updates/",
       "source": "football-italia.net",
       "date": "2026-11-29T13:37:35+00:00",
       "summary": "Goncalo Ramos and Francesco Camarda will be available for selection when Milan take on Cagliari..."
-    },
-    {
-      "id": "f139f91f4155",
-      "title": "Cagliari boss Pisacane says Milan demand ‘maximum attention’ despite Amorim’s words",
-      "url": "https://sempremilan.com/cagliari-pisacane-milan-attention-amorims-words",
-      "source": "sempremilan.com",
-      "date": "2026-11-29T13:30:00+00:00",
-      "summary": "Fabio Pisacane spoke to the media at his usual pre-match presser today, stating that Cagliari cannot afford to let their guard down against AC Milan. After three consecutive wins in the league, four if you count the Europa League, Milan will be looking to build on their positive momentum against Cag"
-    },
-    {
-      "id": "3c6d78267234",
-      "title": "MN: Modric and Pavlovic ruled out for Cagliari-Milan but two strikers make it",
-      "url": "https://sempremilan.com/modric-pavlovic-ruled-out-cagliari-milan",
-      "source": "sempremilan.com",
-      "date": "2026-11-29T13:00:03+00:00",
-      "summary": "It has been confirmed that Luka Modric and Strahinja Pavlovic won’t be risked for Cagliari-Milan, meaning they won’t travel to Sardinia later today.  Milan will fly to Cagliari this afternoon ahead of their game against Fabio Pisacane’s men tomorrow evening. Yesterday, and this morning, it was highl"
-    },
-    {
-      "id": "35806b2f6d1a",
-      "title": "Positive precedent and record: Di Bello will officiate Milan’s encounter with Cagliari",
-      "url": "https://sempremilan.com/positive-precedent-di-bello-officiate-cagliari-milan",
-      "source": "sempremilan.com",
-      "date": "2026-11-29T12:30:00+00:00",
-      "summary": "Marco Di Bello has been named the referee for AC Milan’s game against Cagliari on Monday evening, and it’s certainly not his first run-in with the Rossoneri.  Milan are flying high after their impressive second-half comeback against Olympiacos in Greece, keeping their Europa League campaign alive. F"
-    },
-    {
-      "id": "934a4f2269cc",
-      "title": "CorSport: Milan will not entertain January move for Jashari amid PSV approach",
-      "url": "https://sempremilan.com/milan-not-entertain-move-jashari-psv",
-      "source": "sempremilan.com",
-      "date": "2026-11-29T12:00:00+00:00",
-      "summary": "Despite interest from PSV Eindhoven, AC Milan will not entertain the idea of parting ways with Ardon Jashari in January.  Jashari is yet to cement his spot in the Milan starting eleven, mostly playing second fiddle to Luka Modric so far, but there have been some promising signs. The goal against Fro"
-    },
-    {
-      "id": "17bd590ffc62",
-      "title": "GdS: From Leao to Okafor to Reijnders – how Milan’s former key figures are doing",
-      "url": "https://sempremilan.com/okafor-reijnders-leao-milans-former-doing",
-      "source": "sempremilan.com",
-      "date": "2026-11-29T11:30:00+00:00",
-      "summary": "In the summer, and the summer before that, Milan parted ways with several key figures. It’s a new Rossoneri project, as such, but how are the former players doing? The transfer window this past summer marked the end of a cycle, as Milan started their overhaul with Ruben Amorim. Several key players l"
     },
     {
       "id": "c533dc6e37b4",
@@ -432,54 +480,6 @@
       "source": "football-italia.net",
       "date": "2026-11-27T19:48:00+00:00",
       "summary": "Franco Ordine has launched a stinging attack on Pervis Estupiñán, claiming the Milan full-back is..."
-    },
-    {
-      "id": "0f941e0cf827",
-      "title": "What Bruno Fernandes’ new Manchester United contract means for Milan",
-      "url": "https://football-italia.net/bruno-fernandes-manchester-utd-contract-milan/",
-      "source": "football-italia.net",
-      "date": "2026-11-27T18:04:21+00:00",
-      "summary": "Manchester United have triggered a one-year extension on Bruno Fernandes’ contract, ending Milan’s hopes of..."
-    },
-    {
-      "id": "d369e1c9910c",
-      "title": "Cissè’s goal rate beats Mbappé and Haaland: how Milan’s breakout star compares",
-      "url": "https://football-italia.net/cisses-goal-rate-beats-mbappe-and-haaland/",
-      "source": "football-italia.net",
-      "date": "2026-11-27T15:59:07+00:00",
-      "summary": "Alphadjo Cissè already has 10 goals in his first four months at Milan, and on..."
-    },
-    {
-      "id": "83ff8effa237",
-      "title": "Italy cut gap in race for extra Champions League spot",
-      "url": "https://football-italia.net/italy-close-gap-extra-champions-league-spot/",
-      "source": "football-italia.net",
-      "date": "2026-11-27T14:40:49+00:00",
-      "summary": "Five wins and two draws for the seven Serie A representatives in Europe helped Italy..."
-    },
-    {
-      "id": "6d7fa30690c6",
-      "title": "How Milan winger Moreira infuriated Olympiacos fans and players after Europa League goal",
-      "url": "https://football-italia.net/moreira-infuriated-olympiacos-milan-4-2-win/",
-      "source": "football-italia.net",
-      "date": "2026-11-27T10:39:38+00:00",
-      "summary": "Milan winger Diego Moreira infuriated Olympiacos fans and players with his goal celebration in a..."
-    },
-    {
-      "id": "4aee27eb7870",
-      "title": "Today’s Papers – Milan’s comeback, new Juventus goals",
-      "url": "https://football-italia.net/today-papers-milan-comeback-new-juventus-goals/",
-      "source": "football-italia.net",
-      "date": "2026-11-27T08:28:16+00:00",
-      "summary": "La Gazzetta dello Sport Euroleague: Milan come back from behind and return to the race..."
-    },
-    {
-      "id": "22832175d9a7",
-      "title": "Hutchinson, Pulisic and Cissè react to Milan’s comeback win over Olympiacos",
-      "url": "https://football-italia.net/hutchinson-pulisic-cisse-react-to-milan-oly/",
-      "source": "football-italia.net",
-      "date": "2026-11-26T21:01:28+00:00",
-      "summary": "Omari Hutchinson, Christian Pulisic and Alphadjo Cissè have all reacted to Milan’s comeback win over..."
     }
   ]
 }
