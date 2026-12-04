@@ -1,13 +1,229 @@
 {
-  "lastUpdated": "2026-12-03T17:48:26.512012+00:00",
+  "lastUpdated": "2026-12-04T09:28:17.127543+00:00",
   "articles": [
     {
-      "id": "830780c15896",
-      "title": "Costacurta oggi a Milanello per un evento: c'è stato un incontro con Moreira",
-      "url": "https://www.milannews.it/news/costacurta-milanello-evento-incontro-moreira-638274",
+      "id": "a16155ecd24a",
+      "title": "Endrick chooses Milan but Real Madrid stand in the way",
+      "url": "https://football-italia.net/endrick-chooses-milan-but-real-madrid-block/",
+      "source": "football-italia.net",
+      "date": "2026-12-04T09:25:00+00:00",
+      "summary": "Endrick has made it clear he wants to join Milan in January, but the Rossoneri..."
+    },
+    {
+      "id": "b74d3b7e9f30",
+      "title": "Gila: \"Mi voleva l'Inter, ma era meglio venire al Milan. Bruno Fernandes mi piace tantissimo, Nesta un esempio\"",
+      "url": "https://www.milannews.it/primo-piano/gila-mi-voleva-inter-venire-milan-bruno-fernandes-piace-tantissimo-nesta-esempio-638320",
       "source": "milannews.it",
-      "date": "2026-12-03T17:40:00+00:00",
-      "summary": "Ha fatto il giro del web il siparietto in diretta a Sky Sport 24 dopo Cagliari-Milan tra l'ex difensore rossonero Alessandro Costacurta e l'attuale calciatore milanista Diego Moreira, uno dei leader tec ..."
+      "date": "2026-12-04T09:20:00+00:00",
+      "summary": "Mario Gila, difensore del Milan, è stato protagonista del format 'Inedito' di Dazn, a cura di Alessio De Giuseppe; l'intervista comincia con lo spagnolo che rivela di aver ascoltato il 'Nessun dorma', cantato da Luciano Pav ..."
+    },
+    {
+      "id": "8f8288972c2a",
+      "title": "Neville: \"Bruno Fernandes non resterà con questa aria infelice. È in una forma pessima\"",
+      "url": "https://www.milannews.it/news/neville-bruno-fernande-restera-aria-infelice-forma-pessima-638305",
+      "source": "milannews.it",
+      "date": "2026-12-04T09:10:00+00:00",
+      "summary": "Gary Neville, ex calciatore del Manchester United e opinionista per Sky Sports UK, è intervenuto dopo l'ennesima sconfitta del Manchester United e ha parlato di Bruno Fernandes: \"È in una forma pessima e ha giocato male, &egrav ..."
+    },
+    {
+      "id": "0c3265a716ac",
+      "title": "Today’s Papers – Kolo Muani’s redemption, Endrick closes in on Milan",
+      "url": "https://football-italia.net/todays-papers-kolo-muanis-redemption-endrick/",
+      "source": "football-italia.net",
+      "date": "2026-12-04T09:05:09+00:00",
+      "summary": "La Gazzetta dello Sport Juve into the quarters, but the problems remain: The Old Lady..."
+    },
+    {
+      "id": "a119dafb334f",
+      "title": "CorSport: Mourinho the final hurdle as Milan prepare €80m Endrick swoop – the situation",
+      "url": "https://sempremilan.com/mourinho-final-hurdle-milan-endrick-swoop",
+      "source": "sempremilan.com",
+      "date": "2026-12-04T09:00:00+00:00",
+      "summary": "With Endrick now wanting to move to AC Milan, there is only one figure in the way of an exit from Real Madrid, it seems. With the interest in Endrick, it’s always felt a little one-sided from Milan. The Brazilian has been open to a move away from Real Madrid, but he’s hardly been pleading […]\nThe po"
+    },
+    {
+      "id": "e88f2abee3c9",
+      "title": "Tuttosport: \"Sorrentino sta girando un docufilm su Ancelotti\"",
+      "url": "https://www.milannews.it/news/tuttosport-sorrentino-girando-docufilm-ancelotti-638315",
+      "source": "milannews.it",
+      "date": "2026-12-04T08:50:18+00:00",
+      "summary": "Carlo Ancelotti è in Italia. Ritorno a casa per il CT del Brasile che approfitta di questo periodo piuttosto lungo di inattività con la Seleçao per tornare nei luoghi della sua origine."
+    },
+    {
+      "id": "0ee474120c93",
+      "title": "Ramazzotti: \"Moreira rendimento da top player. Piance anche la sua duttilità\"",
+      "url": "https://www.milannews.it/news/ramazzotti-moreira-rendimento-top-player-piance-duttilita-638314",
+      "source": "milannews.it",
+      "date": "2026-12-04T08:40:16+00:00",
+      "summary": "Il Milan sogna di creare la coppia Moreira-Endrick."
+    },
+    {
+      "id": "2d4a57ce208c",
+      "title": "PROBABILE FORMAZIONE - Verso Milan-Parma: recuperati due titolarissimi. Amorim li mette subito?",
+      "url": "https://www.milannews.it/news/probabile-formazione-milan-parma-amorim-modric-pavlovic-pulisic-rabiot-ramos-gila-638258",
+      "source": "milannews.it",
+      "date": "2026-12-04T08:30:37+00:00",
+      "summary": "Dopo la delicata vittoria di Cagliari, il Milan di Ruben Amorim resta entro i confini italiani per cercare la quinta vittoria consecutiva in campionato."
+    },
+    {
+      "id": "ab75347e1766",
+      "title": "Il quotidiano Sport scrive: \"Endrick chiede di lasciare il Real Madrid\"",
+      "url": "https://www.milannews.it/rassegna-stampa/quotidiano-sport-scrive-endrick-chiede-lasciare-real-madrid-638313",
+      "source": "milannews.it",
+      "date": "2026-12-04T08:30:00+00:00",
+      "summary": "Il tema Endrick-Milan è un tema caldissimo. La giornata di ieri ha scaldato i cuori di quei tifosi rossoneri che stanno sognando l'arrivo del talento brasiliano classe 2006 alla corte di Ruben Amorim a Milanello."
+    },
+    {
+      "id": "9d21215c8332",
+      "title": "Il QS conferma: \"Il Milan ritrova Modric e Pavlovic\"",
+      "url": "https://www.milannews.it/rassegna-stampa/qs-conferma-il-milan-ritrova-modric-pavlovic-638312",
+      "source": "milannews.it",
+      "date": "2026-12-04T08:20:14+00:00",
+      "summary": "Domenica sera a San Siro, alle ore 20."
+    },
+    {
+      "id": "16f1e6cc8002",
+      "title": "La Gazzetta dello Sport racconta: \"Il metodo Krosche\"",
+      "url": "https://www.milannews.it/rassegna-stampa/gazzetta-sport-racconta-il-metodo-krosche-638302",
+      "source": "milannews.it",
+      "date": "2026-12-04T08:10:16+00:00",
+      "summary": "Il dirigente tedesco Markus Krosche sta prendendo le misure con Milanello e tutto l'universo del Milan, come nuovo CEO of Football del club rossonero."
+    },
+    {
+      "id": "471ec6027b40",
+      "title": "Calcio in tv: le partite di oggi. In campo Psg e Bayern, gioca il Galatasaray di Leao",
+      "url": "https://www.milannews.it/news/calcio-tv-partite-oggi-campo-psg-bayern-gioca-galatasaray-leao-638301",
+      "source": "milannews.it",
+      "date": "2026-12-04T08:00:35+00:00",
+      "summary": "Si riporta di seguito il programma odierno, venerdì 4 dicembre 2026, delle partite dei migliori Paesi europei con data, ora e emittente televisiva su cui guardarle:\n\nCALCIO IN TV OGGI: SERIE A\n\nVenerdì 4 dicembre 2026, ore 20:45 &md ..."
+    },
+    {
+      "id": "72aedd54ecc2",
+      "title": "Dalla Spagna, AS: \"Endrick preferisce una cessione con recompra\"",
+      "url": "https://www.milannews.it/rassegna-stampa/spagna-as-endrick-preferisce-cessione-recompra-638300",
+      "source": "milannews.it",
+      "date": "2026-12-04T07:50:00+00:00",
+      "summary": "I rumours su Endrick al Milan stanno facendo sognare i tifosi rossoneri. A riportare e confermare le diverse indiscrezioni che sono uscite ieri in merito a questa questione, anche la stampa spagnola."
+    },
+    {
+      "id": "f2e7cad03abf",
+      "title": "Il CorSport scrive: \"Ritorna Modric, Pavlovic sta bene\"",
+      "url": "https://www.milannews.it/rassegna-stampa/corsport-scrive-ritorna-modric-pavlovic-bene-638299",
+      "source": "milannews.it",
+      "date": "2026-12-04T07:40:00+00:00",
+      "summary": "Il Milan domenica sera scenderà in campo a San Siro contro il Parma, in occasione della quattordicesima giornata del campionato di Serie A Enilive."
+    },
+    {
+      "id": "eb93c033251f",
+      "title": "Endrick, sì al Milan. Tuttosport: \"Ma il muro resta alto\"",
+      "url": "https://www.milannews.it/rassegna-stampa/endrick-si-milan-tuttosport-ma-muro-resta-alto-638298",
+      "source": "milannews.it",
+      "date": "2026-12-04T07:30:11+00:00",
+      "summary": "Endrick ha aperto la porta al Milan."
+    },
+    {
+      "id": "0cb7cab9de10",
+      "title": "La Gazzetta sogna già la coppia Endrick-Moreira: \"Sarà un Diavolo super\"",
+      "url": "https://www.milannews.it/rassegna-stampa/gazzetta-sogna-coppia-endrick-moreira-sara-diavolo-super-638297",
+      "source": "milannews.it",
+      "date": "2026-12-04T07:20:27+00:00",
+      "summary": "In cima alla lista dei desideri per il calciomercato di gennaio del Milan, rimane ancora Endrick."
+    },
+    {
+      "id": "0498849e0ba2",
+      "title": "Il MIlan su Endrick monopolizza le prime pagine dei principali quotidiani sportivi",
+      "url": "https://www.milannews.it/rassegna-stampa/milan-endrick-monopolizza-prime-pagine-principali-quotidiani-sportivi-638296",
+      "source": "milannews.it",
+      "date": "2026-12-04T07:10:00+00:00",
+      "summary": "Endrick al Milan è già la telenovela di questa sessione di calciomercato, nonostante all'apertura delle trattative manchi ancora poco meno di un mese."
+    },
+    {
+      "id": "1c134402ba37",
+      "title": "Endrick-Milan: Cardinale spinge ma Mourinho si mette di traverso",
+      "url": "https://www.milannews.it/primo-piano/endrick-milan-cardinale-spinge-mourinho-mette-traverso-638295",
+      "source": "milannews.it",
+      "date": "2026-12-04T07:00:00+00:00",
+      "summary": "Gerry Cardinale ha individuato il super colpo di gennaio che gli piacerebbe fare per il suo Milan: si stratta del talento brasiliano Endrick, attaccante classe 2006 del Real Madrid."
+    },
+    {
+      "id": "bf6b068c2196",
+      "title": "Pavlovic e Stokic oggi al Flagship Store di via Dante: tutti i dettagli!",
+      "url": "https://www.milannews.it/news/pavlovic-stokic-flagship-store-via-dante-dettagli-638286",
+      "source": "milannews.it",
+      "date": "2026-12-04T06:50:56+00:00",
+      "summary": "Nel pomeriggio di oggi torna l'appuntamento con il meet&greet dei tifosi con i calciatori del Milan."
+    },
+    {
+      "id": "65d5e291f972",
+      "title": "Due giorni a Milan-Parma, i rossoneri tornano a San Siro: dove seguire il match in tv e sul web",
+      "url": "https://www.milannews.it/news/antivigilia-milan-parma-rossoneri-tornano-san-siro-seguire-match-tv-web-638291",
+      "source": "milannews.it",
+      "date": "2026-12-04T06:40:00+00:00",
+      "summary": "Domenica sera i rossoneri troneranno in campo dopo la trasferta di luendi sera contro il Cagliari che ha visto un Milan non brillantissimo, viste le fatiche europee contro l'Olympiacos, ma comunque vincente."
+    },
+    {
+      "id": "5ccc36d77675",
+      "title": "Oggi al via la 14ª giornata di Serie A: il Milan in campo domenica sera",
+      "url": "https://www.milannews.it/news/via-14a-giornata-serie-a-milan-campo-domenica-sera-638275",
+      "source": "milannews.it",
+      "date": "2026-12-04T06:30:21+00:00",
+      "summary": "Ieri sera si è conclusa la tre giorni di Coppa Italia, il primo spezzone dedicato agli ottavi di finale che si concluderanno in altri due tronconi tra la settimana prima di Natale e metà gennaio; oggi invece riprende la Serie A."
+    },
+    {
+      "id": "ee60a958bd06",
+      "title": "Milan, antivigilia della sfida al Parma: le ultime da Milanello",
+      "url": "https://www.milannews.it/news/milan-antivigilia-sfida-parma-ultime-milanello-638287",
+      "source": "milannews.it",
+      "date": "2026-12-04T06:20:00+00:00",
+      "summary": "Il Milan scenderà in campo solamente domenica sera, alle 20."
+    },
+    {
+      "id": "bac9a36c52f7",
+      "title": "Coppa Italia, continuano gli ottavi di finale: il tabellone aggiornato",
+      "url": "https://www.milannews.it/news/coppa-italia-continuano-ottavi-finale-tabellone-aggiornato-638290",
+      "source": "milannews.it",
+      "date": "2026-12-04T06:10:00+00:00",
+      "summary": "Continuano gli ottavi di finale della Coppa Italia che nei giorni scorsi hanno visto l'Inter battere il Genoa a San Siro per 1-0 e qualificarsi così al turno successivo."
+    },
+    {
+      "id": "bb6ff48a5c22",
+      "title": "Moreira gets to meet Costacurta after embarrassing live TV incident",
+      "url": "https://football-italia.net/moreira-meet-costacurta-embarrassing-live-tv/",
+      "source": "football-italia.net",
+      "date": "2026-12-03T19:17:38+00:00",
+      "summary": "Diego Moreira caused consternation when revealing during a live television interview he had no idea..."
+    },
+    {
+      "id": "41b6d674fecf",
+      "title": "Culture, cohesion, clarity and Milanismo: Krösche and Cardinale outline ‘rebuild Milan’ blueprint",
+      "url": "https://sempremilan.com/krosche-cardinale-outline-rebuild-milan-blueprint",
+      "source": "sempremilan.com",
+      "date": "2026-12-03T19:00:00+00:00",
+      "summary": "The latest and potentially final piece of AC Milan’s ‘new era’ jigsaw puzzle slotted into place earlier this week with Markus Krösche’s arrival. We as fans were originally allowed to get giddy about the prospect of Krösche joining Milan back in June, shortly after Gerry Cardinale had hit the big red"
+    },
+    {
+      "id": "2af83314b27d",
+      "title": "Report Mazraoui would prefer Milan, but Fenerbahce in advanced Man Utd talks",
+      "url": "https://football-italia.net/report-mazraoui-milan-fenerbahce-man-utd-talks/",
+      "source": "football-italia.net",
+      "date": "2026-12-03T18:51:16+00:00",
+      "summary": "French reports claim that Milan and Fenerbahce are interested in Manchester United defender Noussair Mazraoui,..."
+    },
+    {
+      "id": "63267f7d66c3",
+      "title": "Van Dijk does ‘not remember’ Cannavaro conversation about Serie A",
+      "url": "https://football-italia.net/van-dijk-not-remember-cannavaro-conversation/",
+      "source": "football-italia.net",
+      "date": "2026-12-03T18:25:27+00:00",
+      "summary": "Liverpool defender Virgil van Dijk said he ‘can’t even remember’ telling Fabio Cannavaro about a..."
+    },
+    {
+      "id": "cc43f5bc0ab0",
+      "title": "CM: Milan eyeing double swoop as Fonseca’s revolution causes friction at Sporting CP",
+      "url": "https://sempremilan.com/fonseca-revolution-sporting-milan-inacio-araujo",
+      "source": "sempremilan.com",
+      "date": "2026-12-03T18:20:00+00:00",
+      "summary": "Paulo Fonseca is ready to spark a revolution at Sporting CP, something that has caught AC Milan’s eye ahead of January. Almost a month has passed since the former Lyon coach took over at the helm at Sporting CP, and after the latest defeat against Porto, the first serious measures have arrived to tr"
     },
     {
       "id": "31a906e0811f",
@@ -26,44 +242,12 @@
       "summary": "Lorenzo Bettoni sits down with SempreMilan writer Ben Dixon to analyse the key themes that..."
     },
     {
-      "id": "0241a362c6f6",
-      "title": "F. Galli dubbioso su Endrick: \"Non so se è esattamente ciò di cui ha bisogno la squadra, ma è forte e mi fido\"",
-      "url": "https://www.milannews.it/news/f-galli-dubbioso-endrick-non-so-esattamente-bisogno-squadra-forte-fido-638253",
-      "source": "milannews.it",
-      "date": "2026-12-03T17:30:37+00:00",
-      "summary": "Filippo Galli, opinionista, si è così espresso a SportMediaset commentando le voci di un trasferimento di Endrick al Milan: \"Di sicuro è un giocatore che ha qualità e che può alzare il valore tecnico della ..."
-    },
-    {
       "id": "838afb47165d",
       "title": "Capello explains why it will be difficult for Lazio and Roma to continue at current pace",
       "url": "https://football-italia.net/capello-difficult-for-lazio-roma-current-pace/",
       "source": "football-italia.net",
       "date": "2026-12-03T17:24:25+00:00",
       "summary": "Fabio Capello is impressed with the benchmark that Lazio, Roma and Inter have set at..."
-    },
-    {
-      "id": "8134fbfae1b5",
-      "title": "Il Milan rinnova la partnership con Banco BPM, sponsor di maglia del Milan Femminile",
-      "url": "https://www.milannews.it/news/milan-rinnova-partnership-banco-bpm-sponsor-maglia-milan-femminile-638229",
-      "source": "milannews.it",
-      "date": "2026-12-03T17:20:35+00:00",
-      "summary": "Attraverso una nota su X, il Milan ha comunicato il rinnovo della partnership con Banco BPM: \"Insieme da oltre dieci anni. E la storia continua."
-    },
-    {
-      "id": "2d4a57ce208c",
-      "title": "PROBABILE FORMAZIONE - Verso Milan-Parma: recuperati due titolarissimi. Amorim li mette subito?",
-      "url": "https://www.milannews.it/news/probabile-formazione-milan-parma-amorim-modric-pavlovic-pulisic-rabiot-ramos-gila-638258",
-      "source": "milannews.it",
-      "date": "2026-12-03T17:15:37+00:00",
-      "summary": "Dopo la delicata vittoria di Cagliari, il Milan di Ruben Amorim resta entro i confini italiani per cercare la quinta vittoria consecutiva in campionato."
-    },
-    {
-      "id": "cc367beb500e",
-      "title": "Endrick vuole il Milan: ora bisogna trattare con Real e Mourinho",
-      "url": "https://www.milannews.it/primo-piano/endrick-vuole-milan-bisogna-trattare-real-mourinho-638271",
-      "source": "milannews.it",
-      "date": "2026-12-03T17:10:00+00:00",
-      "summary": "Il Milan si avvicina a Endrick."
     },
     {
       "id": "390cd50d0a3e",
@@ -74,52 +258,12 @@
       "summary": "There are reports Milan have set up a meeting with the entourage of Real Madrid..."
     },
     {
-      "id": "ad308123e2ba",
-      "title": "Visnadi: \"Cardinale ai tifosi deve rendere conto delle vittorie, ma a chi gli ha i soldi deve rendere il bilancio\"",
-      "url": "https://www.milannews.it/news/visnadi-cardinale-tifosi-rendere-conto-vittorie-soldi-rendere-bilancio-638217",
-      "source": "milannews.it",
-      "date": "2026-12-03T17:00:30+00:00",
-      "summary": "Gianni Visnadi, giornalista, si è così espresso a Radio Sportiva facendo un paragone tra questo Milan e quello dei tempi di Berlusconi: \"Fare calcio è sempre costato, ma allora costava molto di meno di oggi."
-    },
-    {
       "id": "5f6561071b04",
       "title": "Van Dijk ‘can’t even remember’ Cannavaro chat about Italy move amid Milan links",
       "url": "https://sempremilan.com/van-dijk-liverpool-cant-remember-cannavaro",
       "source": "sempremilan.com",
       "date": "2026-12-03T17:00:00+00:00",
       "summary": "Virgil van Dijk has claimed that he does not remember speaking to Fabio Cannavaro about a potential move to Italy. A few days ago, the legendary former defender Cannavaro told La Gazzetto dello Sport that Van Dijk had revealed his desire to play in Serie A during a conversation that they supposedly "
-    },
-    {
-      "id": "509a46d43938",
-      "title": "Pasotto: \"Amorim ha spiegato chiaramente che la sua squadra non è ancora sufficientemente presente negli ultimi trenta metri\"",
-      "url": "https://www.milannews.it/news/pasotto-amorim-spiegato-chiaramente-squadra-sufficientemente-presente-ultimi-metri-638212",
-      "source": "milannews.it",
-      "date": "2026-12-03T16:50:06+00:00",
-      "summary": "Marco Pasotto, giornalista, si è così espresso su La Gazzetta dello Sport commentando il rendimento di Goncalo Ramos, attaccante del Milan: \"Il tempo in questi casi non è un alleato, ma un nemico."
-    },
-    {
-      "id": "bcd2a84d92ff",
-      "title": "Ex Milan, Colombo operato al ginocchio a Lione da Sonnery-Cottet",
-      "url": "https://www.milannews.it/news/calcio-genoa-colombo-operato-ginocchio-lione-sonnery-cottet-638263",
-      "source": "milannews.it",
-      "date": "2026-12-03T16:40:35+00:00",
-      "summary": "(ANSA) - GENOVA, 03 DIC - Operazione riuscita per Lorenzo Colombo. L'attaccante del Genoa che si era infortunato nel finale della gara con il Sassuolo subendo la rottura del legamento crociato anteriore del ginocchio destro."
-    },
-    {
-      "id": "9f0817b2e343",
-      "title": "Milan, oggi incontro a Milanello tra Moreira e Costacurta: cos’è successo",
-      "url": "https://www.milannews.it/da-milanello/milan-incontro-milanello-moreira-costacurta-cos-e-successo-638268",
-      "source": "milannews.it",
-      "date": "2026-12-03T16:35:46+00:00",
-      "summary": "Dopo la querelle in diretta tv su Sky Sport, oggi a Milanello si sono incontrati e conosciuti di persona Diego Moreira e Billy Costacurta."
-    },
-    {
-      "id": "4b84ba4d1465",
-      "title": "Pedullà sul mercato del Milan: \"Il desiderio è quello di prendere gente da Milan a 15 milioni. Ma anche i campioni\"",
-      "url": "https://www.milannews.it/calciomercato-milan/pedulla-mercato-milan-il-desiderio-prendere-milan-15-milioni-campioni-638214",
-      "source": "milannews.it",
-      "date": "2026-12-03T16:30:45+00:00",
-      "summary": "Alfredo Pedullà, giornalista, si è così espresso su Sportitalia commentando le strategie del Milan per il calciomercato con Krosche: \"Markus Krosche è una bella mossa perché parla di “gioco di squadra Mil ..."
     },
     {
       "id": "7e315fedf20a",
@@ -130,30 +274,6 @@
       "summary": "Markus Krösche’s start to life at AC Milan has certainly not been a quiet one so far, and there were more meetings on Thursday. Tuesday was a very busy day for Milan and for Krösche. Just hours after the team arrived back from the win over Cagliari, the new CEO of Football was announced and […]\nThe "
     },
     {
-      "id": "528439746e4c",
-      "title": "Verso Milan-Parma con una novità: cambia il prezzo dei biglietti per il settore ospiti",
-      "url": "https://www.milannews.it/news/milan-parma-novita-cambia-prezzo-biglietti-settore-ospiti-638160",
-      "source": "milannews.it",
-      "date": "2026-12-03T16:20:00+00:00",
-      "summary": "Il sito ufficiale del Parma, prossimo avversario del Milan domenica sera in campionato, riporta tutta le informazioni sulla vendita dei biglietti per il settore ospiti di San Siro."
-    },
-    {
-      "id": "df7a2a6bbeaa",
-      "title": "Viviano: \"Pure con Allegri il Milan segnava sempre al primo tiro. Ma quello che mi fa essere molto positivo è che...\"",
-      "url": "https://www.milannews.it/news/viviano-pure-allegri-milan-segnava-tiro-positivo-che-638204",
-      "source": "milannews.it",
-      "date": "2026-12-03T16:10:00+00:00",
-      "summary": "Emiliano Viviano, opinionista, si è così espresso a Cronache di Spogliatoio commentando alcune statistiche delle prime cinque in classifica: \"La Lazio non ha un grande dato di recuperi alti, però magari fai una pressione fat ..."
-    },
-    {
-      "id": "559938ee0f56",
-      "title": "Krosche subito al lavoro: oggi incontro con il settore femminile e i tecnici delle giovanili",
-      "url": "https://www.milannews.it/news/krosche-lavoro-incontro-settore-femminile-tecnici-giovanili-638262",
-      "source": "milannews.it",
-      "date": "2026-12-03T16:00:00+00:00",
-      "summary": "Manca ancora qualche giorno al 15 dicembre, data in cui Markus Krosche sarà ufficialmente operativo come CEO of Football del Milan."
-    },
-    {
       "id": "4af29bab2d06",
       "title": "Romano: Endrick decides he ‘wants to join Milan’ in January – Real Madrid seek €70-80m",
       "url": "https://sempremilan.com/endrick-wants-milan-real-madrid-70-80m",
@@ -162,36 +282,12 @@
       "summary": "Endrick has chosen to join AC Milan if he is to change clubs during the January transfer window, Fabrizio Romano reports. After attempting to prise him away in the summer, reports have not relented regarding Milan’s burning desire to sign Endrick. In the past few days there has been talk of Kaka and"
     },
     {
-      "id": "7952b57b8367",
-      "title": "Conferme dal Brasile: Endrick vuole lasciare il Real. Benestare di Ancelotti",
-      "url": "https://www.milannews.it/calciomercato-milan/conferme-brasile-endrick-vuole-lasciare-real-benestare-ancelotti-638261",
-      "source": "milannews.it",
-      "date": "2026-12-03T15:48:00+00:00",
-      "summary": "La notizia del giorno, sia per quanto riguarda il Milan che per quanto riguarda il panorama del calcio mondiale, è senza dubbio il fatto che Endrick abbia comunicato al Real Madrid di voler partire nel mercato di gennaio 20 ..."
-    },
-    {
       "id": "6d6845c5d5f7",
       "title": "Endrick already has iconic shirt number waiting for him in Milan",
       "url": "https://football-italia.net/endrick-has-iconic-shirt-no-waiting-milan/",
       "source": "football-italia.net",
       "date": "2026-12-03T15:41:10+00:00",
       "summary": "Thursday’s reports claim that Endrick has informed Jose Mourinho and Real Madrid that he wishes..."
-    },
-    {
-      "id": "ce7558812807",
-      "title": "Vi ricordate Abraham? Emery ha parlato malissimo di lui all'Aston Villa",
-      "url": "https://www.milannews.it/news/ricordate-abraham-emery-parlato-aston-villa-638184",
-      "source": "milannews.it",
-      "date": "2026-12-03T15:40:01+00:00",
-      "summary": "Tammy Abraham, ex centravanti del Milan, nel corso dell'ultima stagione è tornato in Premier League ed è tornato in particolare all'Aston Villa, squadra di cui aveva già difeso i colori da giovanissimo in prestito da ..."
-    },
-    {
-      "id": "70aa0e9b4814",
-      "title": "De Laurentiis attacca: \"La politica ci mette lacci e lacciuoli, il motore va stimolato\"",
-      "url": "https://www.milannews.it/news/de-laurentiis-politica-lacci-lacciuoli-club-cerchiamo-strada-comune-638180",
-      "source": "milannews.it",
-      "date": "2026-12-03T15:30:59+00:00",
-      "summary": "(ANSA) - ROMA, 01 DIC - \"Dobbiamo metterci attorno ad un tavolo con i politici e trovare una strada comune."
     },
     {
       "id": "dc38021747c8",
@@ -210,44 +306,12 @@
       "summary": "Encouraging news is filtering through for Milan, as both Strahinja Pavlovic and Davide Bartesaghi were..."
     },
     {
-      "id": "7e40d7661061",
-      "title": "Sembra blasfemo, ma i numeri questo dicono: Amorim fa come Liedholm e Sacchi",
-      "url": "https://www.milannews.it/news/blasfemo-numeri-dicono-amorim-liedholm-sacchi-638183",
-      "source": "milannews.it",
-      "date": "2026-12-03T15:20:25+00:00",
-      "summary": "Ruben Amorim (4V, 3N) è diventato solo il terzo allenatore nella storia a restare imbattuto in ciascuna delle sue prime sette gare esterne in Serie A alla guida del Milan, dopo Nils Liedholm (6V, 1N) e Arrigo Sacchi (4V, 3N). Lo riporta Opta."
-    },
-    {
-      "id": "a66a52841ee3",
-      "title": "Trevisani: \"74 milioni per Ramos cifra spropositata: ne sente la pressione. Deve essere più sereno\"",
-      "url": "https://www.milannews.it/news/trevisani-74-ramos-cifra-spropositata-sente-pressione-sereno-638205",
-      "source": "milannews.it",
-      "date": "2026-12-03T15:10:02+00:00",
-      "summary": "Riccardo Trevisani, giornalista, si è così espresso a Cronache di Spogliatoio commentando il rendimento di Goncalo Ramos, attaccante del Milan: \"Può essere un problema? Vedendo il Milan a 30 punti in 13 partite, ti direi di  ..."
-    },
-    {
       "id": "999307047c20",
       "title": "MN: Milan dealt triple injury boost ahead of Parma’s visit – the latest",
       "url": "https://sempremilan.com/milan-dealt-triple-injury-boost-parma",
       "source": "sempremilan.com",
       "date": "2026-12-03T15:00:00+00:00",
       "summary": "The AC Milan squad were back in training at Milanello this afternoon and some updates on injury players have arrived. Ruben Amorim chose to give the squad a day off on Wednesday following the rather demanding recent schedule, which saw Milan from Cagliari in the early hours of Tuesday morning before"
-    },
-    {
-      "id": "2e13a1b35bad",
-      "title": "Endrick ha scelto il Milan: base di accordo con il calciatore, adesso c'è da trattare con il Real",
-      "url": "https://www.milannews.it/primo-piano/endrick-scelto-milan-base-accordo-calciatore-trattare-real-638260",
-      "source": "milannews.it",
-      "date": "2026-12-03T14:55:00+00:00",
-      "summary": "Nel corso del consueto apputamento con il video aggiornamento sul suo canale YouTube, Fabrizio Romano e Matteo Moretto hanno fatto il punto sul futuro di Endrick, che ha preso una decisione importante in merito al suo futuro."
-    },
-    {
-      "id": "f8a39d0aa023",
-      "title": "Ramazzotti: \"Endrick ha fatto la sua scelta e l’ha comunicata anche a Mourinho\"",
-      "url": "https://www.milannews.it/calciomercato-milan/ramazzotti-endrick-scelta-l-ha-comunicata-mourinho-638208",
-      "source": "milannews.it",
-      "date": "2026-12-03T14:50:46+00:00",
-      "summary": "Andrea Ramazzotti, giornalista, si è così espresso su La Gazzetta dello Sport commentando le ultime voci di mercato su Endrick al Milan: \"Endrick ha fatto la sua scelta e l’ha comunicata anche a José Mourinho: vuole la ..."
     },
     {
       "id": "7086e4005c70",
@@ -346,14 +410,6 @@
       "summary": "AC Milan were one of many clubs who had a scout present to watch Ilyes Hamache in action for Cambuur, a report claims. A new era has begun at Milan. On Tuesday, the club officially announced and presented Markus Krösche as their new CEO of Football. He sat alongside Gerry Cardinale and coach Ruben A"
     },
     {
-      "id": "fb1abcd460a7",
-      "title": "GdS: Endrick ‘makes his move’ – why Milan believe in €60m deal after Mourinho discussion",
-      "url": "https://sempremilan.com/endrick-milan-believe-60m-mourinho-discussion",
-      "source": "sempremilan.com",
-      "date": "2026-12-03T09:00:00+00:00",
-      "summary": "Endrick has made his choice and has also communicated it to José Mourinho: he wants to leave Real Madrid in January. La Gazzetta dello Sport write that Endrick has told his coach that he thinks a move next month would be best, to join a team that believes in him so he can play more […]\nThe post GdS:"
-    },
-    {
       "id": "2efe63d59013",
       "title": "Today’s Papers – Endrick pushes for Milan move, Spalletti still trusts Kolo Muani",
       "url": "https://football-italia.net/todays-papers-endrick-milan-kolo-muani-spalle/",
@@ -376,22 +432,6 @@
       "source": "football-italia.net",
       "date": "2026-12-02T21:23:45+00:00",
       "summary": "There is a reason Luka Modric is still playing regularly at the age of 41,..."
-    },
-    {
-      "id": "473becf9db0e",
-      "title": "Musah, the press and some interesting data: Tactical analysis of Cagliari 0-1 AC Milan",
-      "url": "https://sempremilan.com/tactical-analysis-cagliari-0-1-ac-milan-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-12-02T19:00:00+00:00",
-      "summary": "AC Milan made it six league wins in their last seven against Cagliari, though they were made to work very hard for the three points. Milan went into the match at the Unipol Domus having scored nine goals in their last two games. Yet, they were far from their free-flowing best on Monday night, and […"
-    },
-    {
-      "id": "89ab75919c1d",
-      "title": "CM: ‘Krösche era’ begins with sales too – who could leave Milan in January",
-      "url": "https://sempremilan.com/krosche-era-begins-with-sales",
-      "source": "sempremilan.com",
-      "date": "2026-12-02T18:30:00+00:00",
-      "summary": "Ahead of the January mercato, AC Milan are beginning to finalise their plans for the incomings and outgoings, with Markus Krösche through the door. Of course, the big focus – even in yesterday’s press conference – was signings. However, Krösche offered little about who would be joining the club, let"
     },
     {
       "id": "1c367d41b0c7",
@@ -440,46 +480,6 @@
       "source": "football-italia.net",
       "date": "2026-12-01T17:49:10+00:00",
       "summary": "Gerry Cardinale wants to not just revitalise Milan, but bring ‘Serie A back to its..."
-    },
-    {
-      "id": "ffb96d4d9338",
-      "title": "Krosche: ‘Milan different to Eintracht, Amorim one of the best in the world’",
-      "url": "https://football-italia.net/krosche-milan-different-eintracht-amorim-best/",
-      "source": "football-italia.net",
-      "date": "2026-12-01T17:23:51+00:00",
-      "summary": "New Milan Chief Executive Officer of Football Markus Krösche calls Ruben Amorim ‘one of the..."
-    },
-    {
-      "id": "2de33a8a2782",
-      "title": "Cardinale: ‘Milan can absolutely win Scudetto, I love Rabiot and Maignan’",
-      "url": "https://football-italia.net/cardinale-milan-win-scudetto-rabiot-maignan/",
-      "source": "football-italia.net",
-      "date": "2026-12-01T16:57:12+00:00",
-      "summary": "Gerry Cardinale insists Milan ‘can absolutely’ win the Scudetto this season, but while they are..."
-    },
-    {
-      "id": "a9a7ec2925ca",
-      "title": "Amorim jokes with journalist during Krosche unveiling: ‘More pressure’",
-      "url": "https://football-italia.net/amorim-jokes-journalist-krosche-more-pressure/",
-      "source": "football-italia.net",
-      "date": "2026-12-01T15:40:06+00:00",
-      "summary": "Ruben Amorim welcomes Markus Krosche to Milan, saying the club is now ‘stronger’ but insisting..."
-    },
-    {
-      "id": "440bd07e498f",
-      "title": "Report: Kaka calls Endrick to push Milan move from Real Madrid",
-      "url": "https://football-italia.net/report-kaka-calls-endrick-milan-real-madrid/",
-      "source": "football-italia.net",
-      "date": "2026-12-01T14:18:47+00:00",
-      "summary": "According to transfer expert Matteo Moretto, Milan icon Kaká spoke directly with Endrick, outlining what..."
-    },
-    {
-      "id": "157557bc8be8",
-      "title": "Krosche: ‘Struck by Cardinale’s clarity and vision for Milan’",
-      "url": "https://football-italia.net/krosche-struck-cardinale-clarity-vision-milan/",
-      "source": "football-italia.net",
-      "date": "2026-12-01T11:18:51+00:00",
-      "summary": "Milan’s new Chief Executive Officer of Football Markus Krösche says he was ‘struck by Gerry..."
     }
   ]
 }
