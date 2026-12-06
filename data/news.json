@@ -1,6 +1,310 @@
 {
-  "lastUpdated": "2026-12-06T09:52:51.876986+00:00",
+  "lastUpdated": "2026-12-06T18:31:03.893420+00:00",
   "articles": [
+    {
+      "id": "71f94b65dee8",
+      "title": "La Premier pubblica gli atti contro il Man City, Mancini citato 325 volte",
+      "url": "https://www.milannews.it/news/premier-pubblica-atti-man-city-mancini-citato-325-638573",
+      "source": "milannews.it",
+      "date": "2026-12-06T18:23:32+00:00",
+      "summary": "(di Lorenzo Amuso) (ANSA) - LONDRA, 06 DIC - La Premier League pubblica i documenti sul caso 'Manchester City', per il quale il club è stato ritenuto colpevole di violazione delle regole economiche, ma a destare scalpore sono le 325 vo ..."
+    },
+    {
+      "id": "c85e1b5f3edf",
+      "title": "VIDEO - Il pullman del Milan è arrivato a San Siro",
+      "url": "https://www.milannews.it/news/video-pullman-milan-arrivato-san-siro-638576",
+      "source": "milannews.it",
+      "date": "2026-12-06T18:17:53+00:00",
+      "summary": "Tutto pronto per l'ultimo match della 14esima giornata di Serie A: il pullman del Milan è arrivato a San Siro, dove stasera affronterà il Parma di Gilardino."
+    },
+    {
+      "id": "e8e292d18870",
+      "title": "Italia, definito il girone per le qualificazioni ad Euro 2028. Riecco la Bosnia",
+      "url": "https://www.milannews.it/news/italia-definito-girone-qualificazioni-euro-2028-bosnia-638574",
+      "source": "milannews.it",
+      "date": "2026-12-06T18:11:13+00:00",
+      "summary": "Comincia ufficialmente il percorso dell’Italia verso Euro 2028 con la composizione dei gironi."
+    },
+    {
+      "id": "a80752389564",
+      "title": "Oggi più che mai bisogna ascoltare Amorim: \"Al Milan non esistono giorni liberi\"",
+      "url": "https://www.milannews.it/news/bisogna-ascoltare-amorim-al-milan-esistono-liberi-638572",
+      "source": "milannews.it",
+      "date": "2026-12-06T18:00:25+00:00",
+      "summary": "Roma e Como hanno perso, Inter e Lazio hanno pareggiato. La bagarre in testa alla Serie A si fa super interessante, soprattutto se questa sera a San Siro il Milan entra in campo per essere competitivo."
+    },
+    {
+      "id": "5c1268b56da3",
+      "title": "Milan-Parma, squadra oggi in campo con la maglia rossonera",
+      "url": "https://www.milannews.it/news/milan-parma-squadra-campo-maglia-rossonera-638570",
+      "source": "milannews.it",
+      "date": "2026-12-06T17:48:20+00:00",
+      "summary": "Il Milan torna a San Siro e torna a vestire la maglia rossonera. Contro il Parma la squadra di Amorim indosserà l'home kit PUMA così come fatto nell'ultima sfida casalinga giocata contro il Frosinone a fine novembre."
+    },
+    {
+      "id": "3903bf4c07b9",
+      "title": "GdS: Cardinale convinced he can win €60m Endrick ‘arm wrestle’ – the reasons",
+      "url": "https://sempremilan.com/cardinale-convinced-endrick-arm-wrestle-60m",
+      "source": "sempremilan.com",
+      "date": "2026-12-06T17:40:00+00:00",
+      "summary": "AC Milan have no intentions of giving up on the idea of signing Endrick, with Gerry Cardinale continuing his pressure. La Gazzetta dello Sport report that the league table and the transfer market are moving hand in hand. Translated: if the points column allows for title dreams, Cardinale would be ev"
+    },
+    {
+      "id": "4560d514b673",
+      "title": "Mourinho, dov'è la coerenza? Anche oggi Endrick 90 minuti in panchina",
+      "url": "https://www.milannews.it/news/mourinho-coerenza-endrick-90-minuti-panchina-638571",
+      "source": "milannews.it",
+      "date": "2026-12-06T17:35:04+00:00",
+      "summary": "Endrick è incedibile per José Mourinho, ma anche oggi l'attaccante brasiliano è rimasto in panchina per tutti i 90 minuti della difficile sfida contro l'Athletic Club."
+    },
+    {
+      "id": "08e147ddfcc2",
+      "title": "Verso Napoli-Milan, Allegri recupera Kevin De Bruyne",
+      "url": "https://www.milannews.it/l-avversario/napoli-milan-allegri-recupera-kevin-de-bruyne-638568",
+      "source": "milannews.it",
+      "date": "2026-12-06T17:23:50+00:00",
+      "summary": "Il Milan ha innanzitutto il Parma stasera, poi il Sunderland giovedì. Il Napoli, dopo la brutta sconfitta di ieri col Lecce, ha l'importante sfida di Champions League contro il Club Brugge questo martedì sera."
+    },
+    {
+      "id": "4f62478869c6",
+      "title": "Gonçalo Ramos deve tornare a fare cose semplici. Il consiglio di Amorim",
+      "url": "https://www.milannews.it/news/goncalo-ramos-tornare-cose-semplici-amorim-638567",
+      "source": "milannews.it",
+      "date": "2026-12-06T17:11:30+00:00",
+      "summary": "Tre gol in Serie A finora sono pochi, ma l'apporto alla squadra è importante: Gonçalo Ramos divide un po' le opinioni dopo i suoi primi mesi in rossonero."
+    },
+    {
+      "id": "f2ee3e1d12e9",
+      "title": "Lontani: dal settore giovanile del Milan a San Siro, ma da avversario",
+      "url": "https://www.milannews.it/gli-ex/lontani-san-siro-contrario-talento-cresciuto-milan-avversario-638547",
+      "source": "milannews.it",
+      "date": "2026-12-06T17:00:00+00:00",
+      "summary": "Quella di stasera non sarà una partita come le altre per Simone Lontani, talentuoso classe 2008 del Parma tornato in Emilia la scorsa esatte dopo essere cresciuto, calcisticamente parlando, proprio al Milan."
+    },
+    {
+      "id": "9c9febc66ca5",
+      "title": "Davide Ancelotti open to following father Carlo’s footsteps by coaching Milan: “Why not”",
+      "url": "https://sempremilan.com/davide-ancelotti-open-coaching-milan",
+      "source": "sempremilan.com",
+      "date": "2026-12-06T17:00:00+00:00",
+      "summary": "Davide Ancelotti has admitted that he would consider following the footsteps of his father Carlo and become AC Milan manager one day. Ancelotti is one of the most legendary figures associated with Milan, given that he won 17 major trophies with the club. Nine of them came when he was a player (1987–"
+    },
+    {
+      "id": "3a34795bb051",
+      "title": "Serie A Liveblog: Lazio-Atalanta, Juventus-Udinese, Milan-Parma",
+      "url": "https://football-italia.net/serie-a-liveblog-lazio-juventus-milan-parma-14/",
+      "source": "football-italia.net",
+      "date": "2026-12-06T16:57:09+00:00",
+      "summary": "{rsn-live-v2}"
+    },
+    {
+      "id": "9e53fca0d967",
+      "title": "Napoli in crisi, furia De Laurentiis e ora Allegri è in bilico",
+      "url": "https://www.milannews.it/l-avversario/napoli-crisi-furia-de-laurentiis-allegri-bilico-638566",
+      "source": "milannews.it",
+      "date": "2026-12-06T16:48:04+00:00",
+      "summary": "(ANSA) - NAPOLI, 06 DIC - La crisi del Napoli si fa sempre più profonda."
+    },
+    {
+      "id": "16e6c43a6b3d",
+      "title": "Milan-Parma è anche il blocco di Valenti su Maignan ritenuto regolare solo per una notte",
+      "url": "https://www.milannews.it/news/milan-parma-blocco-valeri-maignan-ritenuto-regolare-notte-638565",
+      "source": "milannews.it",
+      "date": "2026-12-06T16:35:55+00:00",
+      "summary": "L'anno scorso Milan-Parma ha fatto giurisprudenza arbitrale."
+    },
+    {
+      "id": "6f250df88bbe",
+      "title": "Il Sunderland, prossimo avversario del Milan, espugna Newcastle e si rilancia in classifica",
+      "url": "https://www.milannews.it/news/newcastle-sunderland-0-1-risultato-premier-league-milan-europa-league-638564",
+      "source": "milannews.it",
+      "date": "2026-12-06T16:23:39+00:00",
+      "summary": "Il Sunderland, prossimo avversario del Milan in Europa League, espugna St James' Park vincendo 0-1 l'accesissimo derby contro il Newcastle grazie a un calcio di rigore trasformato da Hume al quinto minuto di recupero del primo tempo."
+    },
+    {
+      "id": "a7ec7a07ffc0",
+      "title": "Verso Milan-Parma: tre recuperi importanti, Pavlovic parte dalla panchina",
+      "url": "https://www.milannews.it/primo-piano/milan-parma-recuperi-importanti-pavlovic-panchina-638550",
+      "source": "milannews.it",
+      "date": "2026-12-06T16:20:00+00:00",
+      "summary": "MILAN (3-4-2-1): Maignan; Tomori, De Winter, Diawara; Moreira, Musah, Modric, Bartesaghi; Pulisic, Rabiot, Ramos\n\n17.20 - Questi i convocati del Parma per la sfida di San Siro di questa sera."
+    },
+    {
+      "id": "246fc4940dbf",
+      "title": "Nibbiano & Valtidone 3-1 Milan Futuro: Early goals costly again in second consecutive loss",
+      "url": "https://sempremilan.com/nibbiano-valtidone-3-1-milan-futuro-report-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-12-06T16:20:00+00:00",
+      "summary": "Milan Futuro fell to their second straight defeat in Serie D on Sunday afternoon, losing to Nibbiano & Valtidone. The Futuro lost 2-1 to Real Calepina last weekend after conceding two very early goals. Cheveyo Balentien pulled one back before a couple of late red cards made it a 10v10 game, but Serg"
+    },
+    {
+      "id": "84f41e5fc9c4",
+      "title": "Serie A, che bagarre in testa! Anche la Lazio si ferma. La classifica aggiornata",
+      "url": "https://www.milannews.it/news/serie-a-bagarre-testa-lazio-ferma-classifica-aggiornata-638563",
+      "source": "milannews.it",
+      "date": "2026-12-06T16:11:43+00:00",
+      "summary": "Un turno di Serie A davvero particolare: per ora nessuna squadra al vertice ha vinto. Si sono fermate Roma, Como, Inter e ora Lazio, che ha pareggiato 2-2 contro l'Atalanta all'Olimpico."
+    },
+    {
+      "id": "8d11d67ecd5c",
+      "title": "I tifosi tornano all'Olimpico e la Lazio non vince: 2-2 contro l'Atalanta",
+      "url": "https://www.milannews.it/news/tifosi-tornano-olimpico-lazio-vince-2-2-atalanta-638562",
+      "source": "milannews.it",
+      "date": "2026-12-06T15:59:25+00:00",
+      "summary": "Il popolo laziale torna all'Olimpico per stare vicino alla Lazio capolista, ma la squadra di Gattuso non vince: contro l'Atalanta dell'ex Sarri termina 2-2 tra qualche polemica."
+    },
+    {
+      "id": "0aca2626b038",
+      "title": "Elezioni Figc, Abodi: \"Spero emergano novità di pensieri e sentimenti\"",
+      "url": "https://www.milannews.it/news/elezioni-figc-abodi-spero-emergano-novita-pensieri-sentimenti-638560",
+      "source": "milannews.it",
+      "date": "2026-12-06T15:48:53+00:00",
+      "summary": "(ANSA) - ROMA, 06 DIC - \"Il 14 dicembre ci sono le elezioni, questo sistema si darà un aspetto nuovo. Io spero emerga una novità di pensieri e sentimenti\"."
+    },
+    {
+      "id": "87ec05701326",
+      "title": "MilanVibes: Krösche steps up pursuit of RB Leipzig star and eyes €10m January deal",
+      "url": "https://sempremilan.com/milan-rb-leipzig-raum-10m-deal",
+      "source": "sempremilan.com",
+      "date": "2026-12-06T15:40:00+00:00",
+      "summary": "AC Milan’s interest in signing David Raum has been reported by another source, with a January deal not to be ruled out. As MilanVibes report, Raum has made a good start to the season with RB Leipzig but his contract expires at the end of the season. This has attracted the interest of several clubs ["
+    },
+    {
+      "id": "6878d0cb5c80",
+      "title": "Wesley costretto allo stop, lesione dell'adduttore per l'esterno della Roma",
+      "url": "https://www.milannews.it/l-avversario/wesley-costretto-stop-lesione-adduttore-esterno-roma-638558",
+      "source": "milannews.it",
+      "date": "2026-12-06T15:36:53+00:00",
+      "summary": "(ANSA) - ROMA, 06 DIC - La Roma perde Wesley."
+    },
+    {
+      "id": "d1735430969c",
+      "title": "Primavera, Catalano: \"Bravi a restare in partita. Playoff? Ci crediamo\"",
+      "url": "https://www.milannews.it/la-primavera/primavera-catalano-bravi-restare-partita-playoff-crediamo-638555",
+      "source": "milannews.it",
+      "date": "2026-12-06T15:24:05+00:00",
+      "summary": "Il commento post partita di Alessio Catalano, protagonista nella vittoria del Milan Primavera sui pari età del Genoa con diverse belle parate che hanno permesso alla squadra di rimanere in partita \n\nChe parata è stata la tua ..."
+    },
+    {
+      "id": "786081ebe777",
+      "title": "Gilardino non dimentica: \"Al Milan ho vissuto anni bellissimi\"",
+      "url": "https://www.milannews.it/l-avversario/gilardino-dimentica-al-milan-vissuto-bellissimi-638485",
+      "source": "milannews.it",
+      "date": "2026-12-06T15:12:21+00:00",
+      "summary": "Alberto Gilardino, allenatore del Parma ma anche ex attaccante del Milan dal 2005/2006 al 2007/2008 ha parlato così ieri in conferenza stampa, andando anche a commentare gli anni vissuti in rossonero."
+    },
+    {
+      "id": "86eb3f03aba8",
+      "title": "Ancelotti to enter Milan Hall of Fame tonight, as Sorrentino films documentary",
+      "url": "https://football-italia.net/ancelotti-milan-hall-of-fame-sorrentino-film/",
+      "source": "football-italia.net",
+      "date": "2026-12-06T15:07:47+00:00",
+      "summary": "Carlo Ancelotti will be honoured today at San Siro with his induction into the Milan..."
+    },
+    {
+      "id": "9d9b582f2acb",
+      "title": "Geroli dopo la vittoria sul Genoa: \"Risultato che meritiamo. Contento per il gol, lo cercavo da tempo\"",
+      "url": "https://www.milannews.it/la-primavera/geroli-vittoria-genoa-risultato-meritiamo-contento-gol-cercavo-tempo-638554",
+      "source": "milannews.it",
+      "date": "2026-12-06T15:00:26+00:00",
+      "summary": "Il commento post partita di Matteo Geroli, protagonista nella vittoria del Milan Primavera sui pari età del Genoa con un gol che ha difatti innescato la rimonta rossonera completata nel finale."
+    },
+    {
+      "id": "757bdde26300",
+      "title": "Milan Primavera 2-1 Genoa: Geroli and Samb score in second-half comeback",
+      "url": "https://sempremilan.com/milan-primavera-2-1-genoa-report-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-12-06T15:00:00+00:00",
+      "summary": "Milan Primavera got themselves back to winning ways on Sunday lunchtime as they came from behind to beat Genoa. The Primavera were unable to keep their good recent run going as they were beaten 1-0 at home by Lecce last weekend. The only goal of the game came 13 minutes from the end as captain […]\nT"
+    },
+    {
+      "id": "3e24e0822e86",
+      "title": "GdS: 360 minutes of truth – what Milan’s final four games of 2026 will reveal",
+      "url": "https://sempremilan.com/360-minutes-of-truth-milan",
+      "source": "sempremilan.com",
+      "date": "2026-12-06T14:30:00+00:00",
+      "summary": "Something that was hard to imagine until a month ago could become reality, as AC Milan dream of being top of the tree at Christmas. As La Gazzetta dello Sport write, it’s not because Milan were performing poorly before the last international break, but there’s no doubt they’ve recently improved thei"
+    },
+    {
+      "id": "25a911cea1b8",
+      "title": "Contrasting runs on the line: All the key stats ahead of Milan vs. Parma",
+      "url": "https://sempremilan.com/all-key-stats-milan-parma-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-12-06T14:00:00+00:00",
+      "summary": "AC Milan and Parma will face each other for the 75th time at San Siro in Sunday night’s Serie A contest. It is a fixture that has been dominated by Milan to this point, who are currently on 38 wins to Parma’s 18, while 18 games ended all square. Despite this, the recent run of […]\nThe post Contrasti"
+    },
+    {
+      "id": "fd361e7409d4",
+      "title": "Spending €60m+ elsewhere: Who AC Milan could buy if Endrick move is blocked",
+      "url": "https://sempremilan.com/who-milan-sign-if-endrick-blocked",
+      "source": "sempremilan.com",
+      "date": "2026-12-06T13:30:00+00:00",
+      "summary": "AC Milan have set their sights on Endrick, but it does not look like Real Madrid are going to make it an easy pursuit. Speculation has never gone away since the summer regarding a potential move to Milan for the Brazilian, who seems convinced by the move. Not only that, but there are even suggestion"
+    },
+    {
+      "id": "ba665a05013a",
+      "title": "CorSera: Why Milan’s confidence is growing in pursuit of Man Utd captain Bruno Fernandes",
+      "url": "https://sempremilan.com/milan-confidence-growing-bruno-manchester-united",
+      "source": "sempremilan.com",
+      "date": "2026-12-06T13:00:00+00:00",
+      "summary": "AC Milan’s plan is to boost the level of their squad with signings that will make a big difference, and Bruno Fernandes remains a strong candidate. As Calciomercato.com recall, Milan’s recruitment vision was affirmed by Markus Krösche in his presentation as the new CEO of Football: to build a squad "
+    },
+    {
+      "id": "bd416a74a48a",
+      "title": "GdS: Parma’s top scorer who left Milan for free – the reasons for Lontani’s summer exit",
+      "url": "https://sempremilan.com/reasons-milan-milan-exit-free-parma",
+      "source": "sempremilan.com",
+      "date": "2026-12-06T12:30:00+00:00",
+      "summary": "Simone Lontani will return to face his former club AC Milan tonight, and he does so as the top scorer for Parma. As La Gazzetta dello Sport write, even though he’s happy now, it’s natural to imagine that Lontani had dreams of running out onto the San Siro pitch wearing a red and black shirt. […]\nThe"
+    },
+    {
+      "id": "91564a3757fb",
+      "title": "Italians Tracker: How many Azzurri played and scored in Serie A Round 14",
+      "url": "https://football-italia.net/italians-tracker-azzurri-play-score-round-14/",
+      "source": "football-italia.net",
+      "date": "2026-12-06T12:23:39+00:00",
+      "summary": "Check out the Football Italia tracker for all Italian players involved and goal-scorers in Serie..."
+    },
+    {
+      "id": "18a7bdc04311",
+      "title": "Man in form and the return of the ex: The five key battles in Milan vs. Parma",
+      "url": "https://sempremilan.com/five-key-battles-milan-parma-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-12-06T12:00:00+00:00",
+      "summary": "AC Milan host Parma at San Siro in the Sunday night game with the opportunity to get some real momentum building. Milan have won six of their last seven games in the league and four on the spin across all competitions. They host a Parma side that are second-bottom and seem destined for a relegation "
+    },
+    {
+      "id": "4fa0b613fba4",
+      "title": "CM: Why the ‘long-awaited peace’ between Maldini and Cardinale could soon arrive",
+      "url": "https://sempremilan.com/why-peace-cardinale-maldini-soon-arrive",
+      "source": "sempremilan.com",
+      "date": "2026-12-06T11:30:00+00:00",
+      "summary": "Yet another report has suggested that AC Milan legend Paolo Maldini could make a return to San Siro next month. Calciomercato.com report that the final word between Milan and Paolo Maldini may not have been written. Although the last parting of ways was rather abrupt back in June 2023, something new"
+    },
+    {
+      "id": "1441e6ad430f",
+      "title": "GdS: Predicted XIs for Milan vs. Parma – Amorim settles on attacking formula",
+      "url": "https://sempremilan.com/predicted-xis-milan-parma-attacking-formula",
+      "source": "sempremilan.com",
+      "date": "2026-12-06T11:00:00+00:00",
+      "summary": "AC Milan welcome Parma to San Siro tonight with a chance to further cement their place in the Scudetto picture.  The round could hardly have gone better for Milan so far, with Como losing to Monza, Roma being beaten by Bologna and Inter having to stage a late fightback to get a draw against Frosinon"
+    },
+    {
+      "id": "6524aab1be98",
+      "title": "Mourinho reiterates Endrick wish but admits he may not have ‘control’ as Milan talk continues",
+      "url": "https://sempremilan.com/mourinho-endrick-control-milan-talk",
+      "source": "sempremilan.com",
+      "date": "2026-12-06T10:30:00+00:00",
+      "summary": "Real Madrid coach José Mourinho has once again tried to close to door on the possibility of Endrick leaving in January. In the past few days, speculation has multiplied suggesting that Milan are ready to make a big offer for Endrick when the winter transfer window reopens. Not only that, but there a"
+    },
+    {
+      "id": "391839f3ee30",
+      "title": "CorSport: Working on Ramos, waiting for Endrick – Amorim seeking centre-forward cure",
+      "url": "https://sempremilan.com/amorim-working-ramos-waiting-endrick-cure",
+      "source": "sempremilan.com",
+      "date": "2026-12-06T10:00:00+00:00",
+      "summary": "Despite the fact AC Milan are having no problems scoring as a team, the striker position is one that concerns Ruben Amorim. This morning’s edition of Corriere dello Sport (via MilanNews) writes that the head coach is continuing to work on the club-record signing Goncalo Ramos, whose last goal came a"
+    },
     {
       "id": "c8be436c5146",
       "title": "Serie A: Milan vs. Parma – probable line-ups, where to watch on TV",
@@ -8,22 +312,6 @@
       "source": "football-italia.net",
       "date": "2026-12-06T09:51:00+00:00",
       "summary": "Fikayo Tomori returns to Milan’s XI to replace the injured Mario Gila in a home..."
-    },
-    {
-      "id": "e3cfa9496a62",
-      "title": "Contro il Parma Amorim ritrova tre pedine chiave: Modric guida i rientri rossoneri",
-      "url": "https://www.milannews.it/news/parma-amorim-ritrova-pedine-chiave-modric-guida-rientri-rossoneri-638537",
-      "source": "milannews.it",
-      "date": "2026-12-06T09:48:00+00:00",
-      "summary": "Per la sfida di questa sera contro il Parma il Milan perde una delle sue pedine più importanti, Mario Gila, ma ne ritrova tre."
-    },
-    {
-      "id": "82b8ff2ffd29",
-      "title": "Le formazioni ufficiali di Milan-Genoa, sfida valida per la 13esima giornata di campionato",
-      "url": "https://www.milannews.it/la-primavera/formazioni-ufficiali-milan-genoa-sfida-valida-13esima-giornata-campionato-638546",
-      "source": "milannews.it",
-      "date": "2026-12-06T09:36:59+00:00",
-      "summary": "Le formazioni ufficiali di Milan-Genoa, sfida valida per la 13esima giornata del campionato di Primavera 1. Di seguito le scelte dei due allenatori per la sfida che si disputerà al PUMA House of Football."
     },
     {
       "id": "ea525bea5040",
@@ -34,156 +322,12 @@
       "summary": "AC Milan will hope to make Carlo Ancelotti’s San Siro return a joyous one as they host Parma tonight with a chance to go second. As La Gazzetta dello Sport (seen below) write this morning, Milan could end the evening level with Roma and Inter on points, while pulling away from fifth-placed Como. Eac"
     },
     {
-      "id": "e59d025c3e72",
-      "title": "Ancelotti nella Hall of Fame del Milan: San Siro pronto all'ovazione",
-      "url": "https://www.milannews.it/news/ancelotti-hall-of-fame-milan-san-siro-pronto-ovazione-638536",
-      "source": "milannews.it",
-      "date": "2026-12-06T09:24:52+00:00",
-      "summary": "Serata speciale quella di oggi a San Siro prima di Milan-Parma."
-    },
-    {
-      "id": "81504ef73292",
-      "title": "Oggi il Milan può agganciare Inter e Roma. Archetti: \"Ruben Amorim passerà la giornata a lavorare sulla testa dei suoi\"",
-      "url": "https://www.milannews.it/news/milan-agganciare-inter-roma-archetti-ruben-amorim-passera-giornata-lavorare-testa-suoi-638531",
-      "source": "milannews.it",
-      "date": "2026-12-06T09:12:52+00:00",
-      "summary": "Sulle colonne de La Gazzetta dello Sport Pierfrancesco Archetti ha commentato gli ultimi, incredibili, risultati del weekend di Serie A, inserendo in questo discorso anche il Milan di Ruben Amorim che questa sera contro il Parma ha una ghiotta occasi ..."
-    },
-    {
-      "id": "149f15133661",
-      "title": "Amorim lavora su Ramos in attesa di Endrick: semplicità oggi, rinforzi domani",
-      "url": "https://www.milannews.it/primo-piano/amorim-lavora-ramos-endrick-semplicita-oggi-rinforzi-domani-638541",
-      "source": "milannews.it",
-      "date": "2026-12-06T09:00:00+00:00",
-      "summary": "Continua il lavoro dentro e fuori dal campo di Ruben Amorim su Gonçalo Ramos, chiamato a Parma a ritrovare una rete che comunque manca dalla sfida casalinga contro il Frosinone di due settimane fa."
-    },
-    {
       "id": "077610d3378f",
       "title": "Gallery: ‘A chance to catch up’, ‘Ancelotti in the stands’ – Today’s headlines in Italy",
       "url": "https://sempremilan.com/front-pages-6-december-milan-parma",
       "source": "sempremilan.com",
       "date": "2026-12-06T09:00:00+00:00",
       "summary": "AC Milan are in Serie A action on Sunday night as they welcome Parma to San Siro, hoping to keep a good run going. Milan have won six of their last seven games in the league, and four on the spin across all competitions. Parma meanwhile sit second-bottom, and the fact Roma, Inter and Como […]\nThe po"
-    },
-    {
-      "id": "8b27d6911f11",
-      "title": "Oggi la sfida a San Siro contro il Milan. La Gazzetta: \"Gilardino ci crede\"",
-      "url": "https://www.milannews.it/rassegna-stampa/sfida-san-siro-milan-gazzetta-gilardino-crede-638526",
-      "source": "milannews.it",
-      "date": "2026-12-06T08:48:01+00:00",
-      "summary": "Quella di oggi sarà una partita importante non solo per il Milan, ma anche per il Parma, che dovrà dare un segnale al suo campionato fino a questo momento molto deludente."
-    },
-    {
-      "id": "ddad5315e718",
-      "title": "Obiettivo aggancio. Il QS: \"Amorim lancia un Milan d'attacco contro il Parma di Gilardino\"",
-      "url": "https://www.milannews.it/rassegna-stampa/obiettivo-aggancio-qs-amorim-lancia-milan-attacco-parma-gilardino-638521",
-      "source": "milannews.it",
-      "date": "2026-12-06T08:36:51+00:00",
-      "summary": "Dopo lo scivolone di Roma e Como e il pareggio dell'Inter a Frosinone il Milan ha un solo obiettivo: vincere contro il Parma per agganciare al secondo posto in classifica giallorossi e nerazzurri."
-    },
-    {
-      "id": "2d4a57ce208c",
-      "title": "PROBABILE FORMAZIONE - Verso Milan-Parma: out Gila, pure Pavlovic che va in panchina. Gioca Modric",
-      "url": "https://www.milannews.it/news/probabile-formazione-milan-parma-amorim-modric-pavlovic-pulisic-rabiot-ramos-gila-638258",
-      "source": "milannews.it",
-      "date": "2026-12-06T08:30:00+00:00",
-      "summary": "Dopo la delicata vittoria di Cagliari, il Milan di Ruben Amorim resta entro i confini italiani per cercare la quinta vittoria consecutiva in campionato."
-    },
-    {
-      "id": "700c9aac00ab",
-      "title": "Entra nella Hall of Fame. Tuttosport: \"Dopo Kakà, pure Ancelotti tifa per Endrick rossonero\"",
-      "url": "https://www.milannews.it/rassegna-stampa/entra-hall-of-fame-tuttosport-dopo-kaka-ancelotti-tifa-endrick-rossonero-638509",
-      "source": "milannews.it",
-      "date": "2026-12-06T08:24:17+00:00",
-      "summary": "Oggi sarà una giornata di grande emozione per Carlo Ancelotti, che nel pre partita di Milan-Parma verrò ufficialmente inserito nella Hall of Fame del Milan."
-    },
-    {
-      "id": "5a73af4232c6",
-      "title": "Cerimonia a San Siro. Il CorSport: \"L'Hall of Fame per Ancelotti\"",
-      "url": "https://www.milannews.it/rassegna-stampa/cerimonia-san-siro-corsport-l-hall-of-fame-ancelotti-638507",
-      "source": "milannews.it",
-      "date": "2026-12-06T08:12:00+00:00",
-      "summary": "Come in occasione del pre partita del derby, anche oggi contro il Parma San Siro verrà addobbato a festa per l'inserimento nella Hall of Fame del Milan di un'altra grande leggenda rossonera: Carlo Ancelotti."
-    },
-    {
-      "id": "b4ab9d2683f3",
-      "title": "Endrick braccio di ferro. La Gazzetta: \"Muro di Mou e del Real. Ma il Milan insisterà\"",
-      "url": "https://www.milannews.it/rassegna-stampa/endrick-braccio-ferro-gazzetta-muro-mou-real-milan-insistera-638525",
-      "source": "milannews.it",
-      "date": "2026-12-06T08:00:00+00:00",
-      "summary": "Endrick è l'obiettivo numero uno del Milan in vista del prossimo calciomercato invernale."
-    },
-    {
-      "id": "19179b2ad979",
-      "title": "Assist dal Frosinone. Tuttosport: \"Amorim: Inter, ti prendo!\"",
-      "url": "https://www.milannews.it/rassegna-stampa/assist-frosinone-tuttosport-amorim-inter-prendo-638506",
-      "source": "milannews.it",
-      "date": "2026-12-06T07:48:00+00:00",
-      "summary": "Ieri al Benito Stirpe il Frosinone di Massimiliano Alvini ha servito un bell'assist al Milan di Ruben Amorim, fermando l'Inter con un clamoroso e rocambolesco 4-4."
-    },
-    {
-      "id": "8ff7e2347aab",
-      "title": "Deve tornare a fare gol. Il CorSport: \"Ramos, l'essenziale è la cura\"",
-      "url": "https://www.milannews.it/rassegna-stampa/tornare-gol-corsport-ramos-essenziale-cura-638505",
-      "source": "milannews.it",
-      "date": "2026-12-06T07:36:43+00:00",
-      "summary": "Gonçalo Ramos è sicuramente l'unica nota stonata di questo inizio di stagione del Milan."
-    },
-    {
-      "id": "bab716a3cd58",
-      "title": "Amorim secondo se batte il Parma. La Gazzetta: \"Milan, anche Carletto per l'aggancio\"",
-      "url": "https://www.milannews.it/rassegna-stampa/amorim-batte-parma-gazzetta-milan-carletto-aggancio-638504",
-      "source": "milannews.it",
-      "date": "2026-12-06T07:24:38+00:00",
-      "summary": "Il Milan di Ruben Amorim ha oggi una duplica, ghiotta, occasione: quella di agganciare al secondo posto in classifica Roma e Inter e distaccare il Como di 4 punti dopo gli scivoloni improvvisi di questre tre rivali nel corso di questo weekend di camp ..."
-    },
-    {
-      "id": "3d279fe1e3a8",
-      "title": "Milan-Parma, quote marcatore",
-      "url": "https://www.milannews.it/scommesse/pronostici/milan-parma-quote-marcatore-638243",
-      "source": "milannews.it",
-      "date": "2026-12-06T07:05:50+00:00",
-      "summary": "Nella 14esima giornata di Serie A, il Milan ospita il Parma di Gilardino."
-    },
-    {
-      "id": "024925b2e701",
-      "title": "Contro il Parma il Milan di Amorim ha un'occasione d'oro",
-      "url": "https://www.milannews.it/primo-piano/parma-milan-amorim-occasione-oro-638501",
-      "source": "milannews.it",
-      "date": "2026-12-06T07:00:00+00:00",
-      "summary": "I risultati maturati nel corso del weekend sono un vero e proprio assist che il Milan deve sfruttare."
-    },
-    {
-      "id": "1fc8c1fd3532",
-      "title": "Partite in tv oggi, domenica 6 dicembre: il Real di Endrick, derby di Londra. Orari e dirette",
-      "url": "https://www.milannews.it/news/partite-in-tv-oggi-domenica-6-dicembre-2026-orari-dirette-638472",
-      "source": "milannews.it",
-      "date": "2026-12-06T06:48:30+00:00",
-      "summary": "PARTITE IN TV OGGI: SERIE A\n\n12:30 GENOA - TORINO (DAZN, anche Sky/NOW per i match in co-esclusiva)\n\n15:00 LAZIO - ATALANTA (DAZN, anche Sky/NOW per i match in co-esclusiva)\n\n18:00 JUVENTUS - UDINESE (DAZN, Sky Sport, NOW)\n\n20:45 MILAN - PARM ..."
-    },
-    {
-      "id": "c42aaada0569",
-      "title": "Prima del Milan, il Sunderland gioca oggi la partita più importante della stagione",
-      "url": "https://www.milannews.it/news/sunderland-newcastle-tyne-wear-derby-prima-milan-europa-league-638473",
-      "source": "milannews.it",
-      "date": "2026-12-06T06:36:34+00:00",
-      "summary": "Prima di affrontare il Milan giovedì in Europa League a San Siro, il Sunderland giocherà oggi alle 15:00 la partita - a livello ambientale - più importante della stagione: allo Stadium of Light, infatti, arriverà il N ..."
-    },
-    {
-      "id": "68af08ad33ea",
-      "title": "Dove vedere Milan-Parma in TV e streaming: orario, DAZN o Sky",
-      "url": "https://www.milannews.it/news/dove-vedere-milan-parma-tv-streaming-dazn-orario-san-siro-638474",
-      "source": "milannews.it",
-      "date": "2026-12-06T06:24:34+00:00",
-      "summary": "Dopo la vittoria contro il Cagliari, il Milan resta concentrato sul campionato tornando in campo a San Siro per il posticipo della 14esima giornata di Serie A contro il Parma, in programma domenica 6 dicembre 2026 alle ore 20:45."
-    },
-    {
-      "id": "5f58752f1d8c",
-      "title": "Partite Serie A: occhio alle 15, poi due big. Programma, Dazn o Sky",
-      "url": "https://www.milannews.it/news/serie-a-oggi-domenica-6-dicembre-2026-risultati-programma-dazn-sky-638488",
-      "source": "milannews.it",
-      "date": "2026-12-06T06:12:00+00:00",
-      "summary": "Si riporta di seguito il programma completo della 14ª giornata di Serie A di domenica 6 dicembre 2026: orari, dirette TV su DAZN e Sky di Lazio-Atalanta, Juventus-Udinese e Milan-Parma."
     },
     {
       "id": "fec874465aeb",
@@ -218,44 +362,12 @@
       "summary": "Nazzarena Grilli has been announced as the new head coach of the Women’s Primavera side, following the promotion of Marco Bruzzano.  After collecting a mere ten points in the first eight games, Milan decided to relieve Suzanne Bakker of her duties as the Women’s first team head coach. It was announc"
     },
     {
-      "id": "f92a4ba748d9",
-      "title": "Moretto: Milan ‘working hard’ to secure Leipzig left-back on a free transfer",
-      "url": "https://sempremilan.com/milan-working-hard-left-back-free-transfer",
-      "source": "sempremilan.com",
-      "date": "2026-12-05T17:22:28+00:00",
-      "summary": "David Raum has emerged as a key target for AC Milan, who are looking to bolster their left-back position in January or in the summer.  Ever since Theo Hernandez left the club, the left-back position has been a bit of a question mark for Milan. Pervis Estupinan was signed from Brighton to replace the"
-    },
-    {
-      "id": "5efd4db8c879",
-      "title": "Opposition insight for Milan-Parma: Form, injuries, predicted XI and more",
-      "url": "https://sempremilan.com/opposition-insight-milan-parma-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-12-05T16:40:00+00:00",
-      "summary": "Parma are looking to reverse their negative trend, coming off three consecutive defeats, but it could prove difficult against Milan on Sunday evening.  While Milan are flying high, having won their last four league games, Parma are the complete opposite. Alberto Gilardino hasn’t been able to turn th"
-    },
-    {
-      "id": "1e776a336ac9",
-      "title": "Sky: Gila’s injury not serious as Milan opted for precaution amid tough schedule",
-      "url": "https://sempremilan.com/gilas-injury-not-serious-milan-precaution",
-      "source": "sempremilan.com",
-      "date": "2026-12-05T16:00:00+00:00",
-      "summary": "Mario Gila will miss Milan’s game against Parma due to knee pain, but it’s not believed to be anything serious for the Spaniard, according to a report.  Earlier this afternoon, it was reported by Sky Italia that Gila is suffering from a knee injury and thus hasn’t been called up for Milan-Parma tomo"
-    },
-    {
       "id": "e776cf46b3d3",
       "title": "Milan hope Bruno Fernandes shaken by vicious Manchester United fan protest",
       "url": "https://football-italia.net/milan-brunofernandes-manchester-united-protest/",
       "source": "football-italia.net",
       "date": "2026-12-05T15:30:37+00:00",
       "summary": "Milan’s hopes of securing Bruno Fernandes received a boost, because he witnessed an extraordinary Manchester..."
-    },
-    {
-      "id": "e390b1e95539",
-      "title": "CM: Milan schedule meeting with Ricci’s agent to get clarity on January move",
-      "url": "https://sempremilan.com/milan-meeting-ricci-clarity-january",
-      "source": "sempremilan.com",
-      "date": "2026-12-05T15:30:00+00:00",
-      "summary": "AC Milan have scheduled a meeting with Samuele Ricci’s agent, amid reports that he’s working on a January move for his client.  Ricci waved goodbye to Milan in the summer, albeit not on a permanent basis, as Como secured him on a paid loan with an option to buy. So far, however, it hasn’t been […]\nT"
     },
     {
       "id": "ddd6fc4805a8",
@@ -266,14 +378,6 @@
       "summary": "Jose Mourinho has outright denied reports Endrick requested a transfer to Milan in January. ‘Nobody..."
     },
     {
-      "id": "b7217c6d1516",
-      "title": "GdS: Why Moreira is a prime example of the players Krösche will prioritise",
-      "url": "https://sempremilan.com/why-moreira-prime-example-krosche-prioritise",
-      "source": "sempremilan.com",
-      "date": "2026-12-05T15:00:00+00:00",
-      "summary": "Diego Moreira is the perfect example of the type of player that Markus Körsche will prioritise for AC Milan’s project, as highlighted by a report. Earlier this week, Milan (finally) announced Krösche as their new CEO of football. A press conference was then hosted by him, Ruben Amorim, and the owner"
-    },
-    {
       "id": "441d6c1c131e",
       "title": "Report André targeted by official €15m Napoli offer",
       "url": "https://football-italia.net/report-andre-targeted-by-15m-napoli-offer/",
@@ -282,52 +386,12 @@
       "summary": "According to reports in Brazil and Italy, Napoli have put forward a €15m offer for..."
     },
     {
-      "id": "d73e95a10bd0",
-      "title": "Report: Cardinale preparing invitation for Maldini as Hall of Fame ceremony approaches",
-      "url": "https://sempremilan.com/cardinale-invitation-maldini-hall-of-fame-ceremony",
-      "source": "sempremilan.com",
-      "date": "2026-12-05T14:30:00+00:00",
-      "summary": "Gerry Cardinale is preparing an invitation for Paolo Maldini, as the club legend is expected to be inducted into the Hall of Fame.  Since 2024, Milan have upped their efforts to highlight the history of the club with the new Hall of Fame initiative, partnering with their main sponsor Emirates. A tot"
-    },
-    {
-      "id": "822e18447baa",
-      "title": "Watch: “We could absolutely hammer them” – Score predictions for Milan-Parma",
-      "url": "https://sempremilan.com/hammer-them-score-predictions-milan-parma",
-      "source": "sempremilan.com",
-      "date": "2026-12-05T14:00:00+00:00",
-      "summary": "AC Milan should have no issues coming away with all three points against Parma tomorrow, at least based on the predictions on the podcast.  Ruben Amorim and his men have been in great form lately, winning their last four games in the league. As such, they are the big favourites in tomorrow’s game ag"
-    },
-    {
-      "id": "52f5c1b8c520",
-      "title": "CorSport: Bruno Fernandes would ‘happily return’ to Italy as Milan and Amorim hope",
-      "url": "https://sempremilan.com/bruno-fernandes-happy-return-italy-milan-amorim",
-      "source": "sempremilan.com",
-      "date": "2026-12-05T13:30:00+00:00",
-      "summary": "The Ruben Amorim connection could be crucial as AC Milan remains interested in Bruno Fernandes, despite the recent renewal with Manchester United, according to a report. After some ups and downs performance-wise at the start of the season, Amorim’s Milan has been taking shape in the last few weeks. "
-    },
-    {
       "id": "297c8312cd37",
       "title": "Mario Gila adds to Milan injury problems and at risk for Sunderland",
       "url": "https://football-italia.net/mario-gila-milan-injury-problems-sunderland/",
       "source": "football-italia.net",
       "date": "2026-12-05T13:19:43+00:00",
       "summary": "Mario Gila is out of the Milan squad to face Parma and could miss Sunderland..."
-    },
-    {
-      "id": "f5885067fb98",
-      "title": "Official: Milan handed blow as Gila will miss Parma clash due to knee injury",
-      "url": "https://sempremilan.com/milan-blow-gila-miss-parma-injury",
-      "source": "sempremilan.com",
-      "date": "2026-12-05T12:58:01+00:00",
-      "summary": "Mario Gila has suffered a knee injury and will miss AC Milan’s game against Parma tomorrow, as confirmed by the club to the media this afternoon.  Milan kept their first clean sheet in quite some time against Cagliari last time out, regaining some stability at the back with Gila, Koni De Winter and "
-    },
-    {
-      "id": "3ecfc216a0d8",
-      "title": "Gilardino insists struggling Parma are ready to face Milan: “We will prove it”",
-      "url": "https://sempremilan.com/gilardino-parma-ready-milan-prove-it",
-      "source": "sempremilan.com",
-      "date": "2026-12-05T12:30:00+00:00",
-      "summary": "On the eve of Milan-Parma, the Gialloblu boss Alberto Gilardino spoke to the media and shared his thoughts on the difficult task ahead.  It has been a stormy season for Parma so far. After just five games, they parted ways with the head coach Carlos Cuesta by mutual agreement, as the two parties cou"
     },
     {
       "id": "0b303cab6d7d",
@@ -346,52 +410,12 @@
       "summary": "Milan believe they have a real chance of signing Bruno Fernandes, and a reunion with..."
     },
     {
-      "id": "7f0b843ad68e",
-      "title": "Amorim opts against press conference for Milan-Parma amid Europa League must",
-      "url": "https://sempremilan.com/amorim-no-presser-milan-parma-europa-league",
-      "source": "sempremilan.com",
-      "date": "2026-12-05T12:00:00+00:00",
-      "summary": "Ruben Amorim won’t be talking to the media at his usual pre-match press conference today, having decided that it’s not necessary.  Milan are in a very good moment, with four consecutive wins in the league and five if you count the Europa League too. Just four games remain before the Christmas break "
-    },
-    {
-      "id": "b8c0848d9dd5",
-      "title": "Only one defeat so far: Daniele Chiffi will officiate Milan’s encounter with Parma",
-      "url": "https://sempremilan.com/one-defeat-chiffi-officiate-milan-parma",
-      "source": "sempremilan.com",
-      "date": "2026-12-05T11:30:00+00:00",
-      "summary": "Daniele Chiffi has been assigned to AC Milan’s game against Parma on Sunday, with the Rossoneri hoping to build on their positive record with him.  Four very important games remain for Milan ahead of what is a much-needed Christmas break. Three of those games are considered tough, but the Rossoneri "
-    },
-    {
       "id": "f5b66e159367",
       "title": "Modrić plans Milan farewell as contract ticks down",
       "url": "https://football-italia.net/modric-plans-milan-farewell-as-contract/",
       "source": "football-italia.net",
       "date": "2026-12-05T11:20:00+00:00",
       "summary": "Luka Modrić is set to leave Milan when his contract ends next summer, and the..."
-    },
-    {
-      "id": "2c038bceb1c7",
-      "title": "Negotiation tactics or door closed: Front page of AS shuts down Milan’s pursuit of Endrick",
-      "url": "https://sempremilan.com/tactics-door-closed-milan-pursuit-endrick",
-      "source": "sempremilan.com",
-      "date": "2026-12-05T11:00:00+00:00",
-      "summary": "Real Madrid have stressed that they don’t want to part ways with Endrick in January, which the Spanish newspaper AS used up the entire front page to highlight. However, is the door actually fully closed? Milan have been evaluating various profiles for the attack in recent months, seeing as their big"
-    },
-    {
-      "id": "0c309f37fc4a",
-      "title": "Sky: Terracciano forced to pick up hefty dinner bill as punishment for red card",
-      "url": "https://sempremilan.com/terracciano-hefty-dinner-bill-red-card",
-      "source": "sempremilan.com",
-      "date": "2026-12-05T10:30:00+00:00",
-      "summary": "Due to his red card against RB Salzburg, Filippo Terracciano was forced to pick up the dinner bill for the entire AC Milan squad, including Ruben Amorim’s staff.  The Europa League has been a struggle for Milan this season, with just two wins in the first five games. The scorelines speak for themsel"
-    },
-    {
-      "id": "147928581dc4",
-      "title": "GdS: Predicted XIs for Milan vs. Parma – Amorim handed boost as key duo return",
-      "url": "https://sempremilan.com/xis-milan-parma-amorim-boost-key-duo",
-      "source": "sempremilan.com",
-      "date": "2026-12-05T10:00:00+00:00",
-      "summary": "Ruben Amorim will be able to count on the return of two key players for Milan-Parma, one of whom should play the game from start.  It has been a good few weeks for Milan, extending their winning run in Serie A to four games while giving themselves a chance in the Europa League. Just four […]\nThe pos"
     },
     {
       "id": "cd81112bc83e",
@@ -456,30 +480,6 @@
       "source": "football-italia.net",
       "date": "2026-12-03T18:51:16+00:00",
       "summary": "French reports claim that Milan and Fenerbahce are interested in Manchester United defender Noussair Mazraoui,..."
-    },
-    {
-      "id": "63267f7d66c3",
-      "title": "Van Dijk does ‘not remember’ Cannavaro conversation about Serie A",
-      "url": "https://football-italia.net/van-dijk-not-remember-cannavaro-conversation/",
-      "source": "football-italia.net",
-      "date": "2026-12-03T18:25:27+00:00",
-      "summary": "Liverpool defender Virgil van Dijk said he ‘can’t even remember’ telling Fabio Cannavaro about a..."
-    },
-    {
-      "id": "3e281426a88d",
-      "title": "Football Italia Show: What Krosche’s first Milan press conference really told us",
-      "url": "https://football-italia.net/football-italia-what-krosche-presser-1st-milan/",
-      "source": "football-italia.net",
-      "date": "2026-12-03T17:36:56+00:00",
-      "summary": "Lorenzo Bettoni sits down with SempreMilan writer Ben Dixon to analyse the key themes that..."
-    },
-    {
-      "id": "838afb47165d",
-      "title": "Capello explains why it will be difficult for Lazio and Roma to continue at current pace",
-      "url": "https://football-italia.net/capello-difficult-for-lazio-roma-current-pace/",
-      "source": "football-italia.net",
-      "date": "2026-12-03T17:24:25+00:00",
-      "summary": "Fabio Capello is impressed with the benchmark that Lazio, Roma and Inter have set at..."
     }
   ]
 }
