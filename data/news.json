@@ -1,93 +1,421 @@
 {
-  "lastUpdated": "2026-12-10T11:01:44.495656+00:00",
+  "lastUpdated": "2026-12-11T05:16:49.446466+00:00",
   "articles": [
     {
-      "id": "783e72ad055e",
-      "title": "GdS: Predicted XIs for Milan vs. Sunderland – Pavlovic returns and Terracciano starts",
-      "url": "https://sempremilan.com/predicted-xis-milan-sunderland-2026-27",
+      "id": "da3adc316d48",
+      "title": "MN - Pavlovic esce dalla mix zone sorridendo: \"Si ora sto bene\"",
+      "url": "https://www.milannews.it/news/mn-pavlovic-esce-mix-zone-sorridendo-si-bene-639122",
+      "source": "milannews.it",
+      "date": "2026-12-11T00:25:49+00:00",
+      "summary": "Strahinja Pavlovic ieri sera è tornato a disputare una partita da titolare dopo quaranta giorni."
+    },
+    {
+      "id": "1d7d908f6b75",
+      "title": "\"Ieri sera ho pensato a...\". Amorim rivela: \"Sto già studiando delle soluzioni per sostituire Rabiot\"",
+      "url": "https://www.milannews.it/news/milan-amorim-sostituire-rabiot-napoli-jashari-dichiarazioni-post-sunderland-639121",
+      "source": "milannews.it",
+      "date": "2026-12-11T00:10:42+00:00",
+      "summary": "Ruben Amorim, allenatore del Milan, si è così espresso a SkySport parlando di come poter sostituire Rabiot contro il Napoli: \"Sto già studiando delle soluzioni per sostituire Rabiot."
+    },
+    {
+      "id": "880fb91c132e",
+      "title": "Pagella Camarda: si toglie definitivamente la scimmia dalla spalla",
+      "url": "https://www.milannews.it/news/pagella-francesco-camarda-milan-sunderland-europa-league-voto-giudizio-639003",
+      "source": "milannews.it",
+      "date": "2026-12-11T00:04:05+00:00",
+      "summary": "Si riporta di seguito la pagella di Francesco Camarda, calciatore rossonero, in Milan-Sunderland, sfida valida per la sesta giornata della League Phase di Europa League, a cura di Pietro Mazzara per MilanNews.it."
+    },
+    {
+      "id": "5327dc56a1e3",
+      "title": "Calciomercato Milan, Cardinale parla dell’acquisto di Endrick: “Se devo…”",
+      "url": "https://www.milannews.it/calciomercato-milan/calciomercato-milan-gerry-cardinale-endrick-real-madrid-dichiarazioni-gennaio-639112",
+      "source": "milannews.it",
+      "date": "2026-12-11T00:00:58+00:00",
+      "summary": "Gerry Cardinale, proprietario del Milan, si è così espresso a MilanNews."
+    },
+    {
+      "id": "b56c7f64a0f6",
+      "title": "Pagella Amorim: il Milan ha trovato identità grazie al suo lavoro",
+      "url": "https://www.milannews.it/news/pagella-ruben-amorim-milan-sunderland-europa-league-voto-giudizio-639014",
+      "source": "milannews.it",
+      "date": "2026-12-10T23:54:49+00:00",
+      "summary": "Si riporta di seguito la pagella di Ruben Amorim, allenatore rossonero, in Milan-Sunderland, sfida valida per la sesta giornata della League Phase di Europa League, a cura di Pietro Mazzara per MilanNews.it."
+    },
+    {
+      "id": "fff916be3314",
+      "title": "Jashari magic moment, lui risponde: \"Non sono ancora al mio massimo potenziale\"",
+      "url": "https://www.milannews.it/news/jashari-magic-moment-risponde-639108",
+      "source": "milannews.it",
+      "date": "2026-12-10T23:52:00+00:00",
+      "summary": "E' sin qui un grandisssimo momento di forma per Ardon Jashari, decisivo nelle ultime due partite prima con il gol in rovesciata contro il Parma e poi con il tap-in vincente in Europa League contro il Sunderland:\n\nJASHARI CON FIDUCIA\n\n &q ..."
+    },
+    {
+      "id": "f7e8ee1cb56f",
+      "title": "Camarda cuore rossonero: \"In Champions me l'avevano annullato, ma questo primo gol me lo ricorderò per sempre\"",
+      "url": "https://www.milannews.it/news/camarda-cuore-rossonero-in-champions-annullato-gol-ricordero-sempre-639109",
+      "source": "milannews.it",
+      "date": "2026-12-10T23:50:00+00:00",
+      "summary": "Che notte per Francesco Camarda! Alla prima da titolare a San Siro segna il gol del definitivo 3-0 sotto la Curva Sud. Un'emozione incredibile per un rossonero dal cuore d'oro."
+    },
+    {
+      "id": "537e079132b5",
+      "title": "Pagella Ramos: se non sapete chi sia Marco Galiazzo, basta fare una ricerca su Google",
+      "url": "https://www.milannews.it/news/pagella-goncalo-ramos-milan-sunderland-europa-league-voto-giudizio-639013",
+      "source": "milannews.it",
+      "date": "2026-12-10T23:44:08+00:00",
+      "summary": "Si riporta di seguito la pagella di Goncalo Ramos, calciatore rossonero, in Milan-Sunderland, sfida valida per la sesta giornata della League Phase di Europa League, a cura di Pietro Mazzara per MilanNews.it."
+    },
+    {
+      "id": "4f12e788d010",
+      "title": "\"Ho detto in spogliatoio che abbiamo giocato  contro una squadra di primissimo livello\": Le Bris elogia il Milan",
+      "url": "https://www.milannews.it/news/sunderland-le-bris-elogio-milan-squadra-primissimo-livello-europa-league-639120",
+      "source": "milannews.it",
+      "date": "2026-12-10T23:40:37+00:00",
+      "summary": "Regis Le Bris, allenatore del Sunderland, è presente in conferenza stampa al termine di Milan-Sunderland, sfida valida per la sesta giornata della League Phase di Europa League."
+    },
+    {
+      "id": "0de4bb97f415",
+      "title": "Pagella Cisse: si diverte tanto, il Sunderland non sa mai come prenderlo",
+      "url": "https://www.milannews.it/news/pagella-alphadjo-cisse-milan-sunderland-europa-league-voto-giudizio-639012",
+      "source": "milannews.it",
+      "date": "2026-12-10T23:34:53+00:00",
+      "summary": "Si riporta di seguito la pagella di Alphadjo Cisse, calciatore rossonero, in Milan-Sunderland, sfida valida per la sesta giornata della League Phase di Europa League, a cura di Pietro Mazzara per MilanNews.it."
+    },
+    {
+      "id": "6c2ab7f011d2",
+      "title": "Amorim come Allegri? Il mister rivela: \"Anche a me piace difendere e a volte ci abbassiamo in un blocco basso\"",
+      "url": "https://www.milannews.it/news/milan-amorim-conferenza-stampa-allegri-napoli-blocco-basso-europa-league-639119",
+      "source": "milannews.it",
+      "date": "2026-12-10T23:29:17+00:00",
+      "summary": "Ruben Amorim, allenatore del Milan, è presente in conferenza stampa al termine di Milan-Sunderland, sfida valida per la sesta giornata della League Phase di Europa League."
+    },
+    {
+      "id": "9ed9ae54e830",
+      "title": "Pagella Jashari: al terzo tentativo trova il gol. Conferma il buon momento",
+      "url": "https://www.milannews.it/news/pagella-ardon-jashari-milan-sunderland-europa-league-voto-giudizio-639011",
+      "source": "milannews.it",
+      "date": "2026-12-10T23:24:25+00:00",
+      "summary": "Si riporta di seguito la pagella di Ardon Jashari, calciatore rossonero, in Milan-Sunderland, sfida valida per la sesta giornata della League Phase di Europa League, a cura di Pietro Mazzara per MilanNews.it."
+    },
+    {
+      "id": "7eeb53724193",
+      "title": "Pagella Musah: in mezzo al campo fa letteralmente quello che vuole",
+      "url": "https://www.milannews.it/news/pagella-yunus-musah-milan-sunderland-europa-league-voto-giudizio-639010",
+      "source": "milannews.it",
+      "date": "2026-12-10T23:14:53+00:00",
+      "summary": "Si riporta di seguito la pagella di Yunus Musah, calciatore rossonero, in Milan-Sunderland, sfida valida per la sesta giornata della League Phase di Europa League, a cura di Pietro Mazzara per MilanNews.it."
+    },
+    {
+      "id": "e500adb15540",
+      "title": "Camarda: \"Segnare a San Siro sotto la Curva Sud era il sogno più grande che avevo. Questo è un punto di partenza\"",
+      "url": "https://www.milannews.it/news/camarda-segnare-san-siro-curva-sud-sogno-avevo-punto-partenza-639118",
+      "source": "milannews.it",
+      "date": "2026-12-10T23:14:01+00:00",
+      "summary": "Intervenuto in zona mista dopo Milan-Sunderland, Francesco Camarda ha parlato così ai microfoni di Milannews.it: \n\nSul gol: \"Sono veramente felice."
+    },
+    {
+      "id": "b1cc95538936",
+      "title": "Cardinale addresses European ambitions, injuries, Camarda’s goal, Endrick rumours and facing Allegri",
+      "url": "https://sempremilan.com/cardinale-europa-injuries-camarda-endrick-allegri",
       "source": "sempremilan.com",
-      "date": "2026-12-10T11:00:00+00:00",
-      "summary": "AC Milan head coach Ruben Amorim has settled on the starting line-up that he will field against Sunderland, and it is an attacking one. Milan come into this game on a great run, having won five on the spin across all competitions and seven of their last eight league fixtures. However, they have just"
+      "date": "2026-12-10T23:07:22+00:00",
+      "summary": "AC Milan owner Gerry Cardinale spoke after the win against Sunderland, touching on various topics in a mixed zone interview. The headline of the night was without a doubt the fact that Francesco Camarda scored his first goal in an official match for his boyhood club Milan, and on a night when the Ro"
     },
     {
-      "id": "97b76b59a172",
-      "title": "Offese al ds della Roma D'Amico, ammenda di 10.000 euro a Luca Percassi",
-      "url": "https://www.milannews.it/news/offese-ds-roma-amico-ammenda-10-000-euro-luca-percassi-639026",
+      "id": "fe8a11a5f0b8",
+      "title": "Pagella Hutchinson: quando Amorim diceva che aveva delle qualità inespresse...",
+      "url": "https://www.milannews.it/news/pagella-omari-hutchinson-milan-sunderland-europa-league-voto-giudizio-639009",
       "source": "milannews.it",
-      "date": "2026-12-10T10:50:43+00:00",
-      "summary": "(ANSA) - ROMA, 10 DIC - A seguito di accordo di patteggiamento raggiunto dalle parti, l'amministratore delegato dell'Atalanta, Luca Percassi, è stato sanzionato con un'ammenda di 10."
+      "date": "2026-12-10T23:04:30+00:00",
+      "summary": "Si riporta di seguito la pagella di Omari Hutchinson, calciatore rossonero, in Milan-Sunderland, sfida valida per la sesta giornata della League Phase di Europa League, a cura di Pietro Mazzara per MilanNews.it."
     },
     {
-      "id": "59c36eceeaf0",
-      "title": "I tifosi del Sunderland si godono la città: \"Cartoline da Milano\"",
-      "url": "https://www.milannews.it/news/tifosi-sunderland-godono-citta-cartoline-milano-639023",
+      "id": "5d945f3f34f6",
+      "title": "Cardinale sul mercato del Milan: \"Lavoro ogni giorno per questo, Endrick? Grande giocatore\"",
+      "url": "https://www.milannews.it/news/cardinale-mercato-milan-lavoro-questo-endrick-giocatore-639116",
       "source": "milannews.it",
-      "date": "2026-12-10T10:40:46+00:00",
-      "summary": "Per il Sunderland la trasferta di oggi a Milano per la partita di Europa League è un evento più che storico: nel capoluogo lombardo sono previsti circa 20mila tifosi inglesi, di cui più di 4mila con un biglietto per stasera."
+      "date": "2026-12-10T23:03:00+00:00",
+      "summary": "Questo un breve estratto delle considerazioni e idee di Gerry Cardinale dopo la bella vittoria del Milan in Europa League contro il Sunderland."
     },
     {
-      "id": "8b30a1db48db",
-      "title": "Sabatini e Cruciani alzano le percentuali scudetto del Milan. Zazzaroni tiene ancora fuori i rossoneri",
-      "url": "https://www.milannews.it/news/sabatini-cruciani-alzano-percentuali-scudetto-milan-zazzaroni-tiene-rossoneri-639024",
+      "id": "8eaeb3111a7f",
+      "title": "Cardinale: \"Questo Milan affronta ogni competizione con l'obiettivo di vincerla\"",
+      "url": "https://www.milannews.it/news/cardinale-questo-milan-affronta-competizione-obiettivo-vincerla-639115",
       "source": "milannews.it",
-      "date": "2026-12-10T10:30:34+00:00",
-      "summary": "Dopo l'ultlima giornata di Serie A, durante il podcast Numer1, Ivan Zazzaroni, Sandro Sabatini e Giuseppe Cruciani modificano le loro percentuali scudetto per quest'anno, mettendo anche il Milan nella mischia."
+      "date": "2026-12-10T23:01:00+00:00",
+      "summary": "Le parole di Gerry Cardinale al termine di Milan-Sunderland."
     },
     {
-      "id": "284393cb5caa",
-      "title": "AC Milan and Maignan pay tribute after tragic passing of former youth player",
-      "url": "https://sempremilan.com/milan-maignan-tribute-tragic-passing-agrint",
+      "id": "935998b101b8",
+      "title": "Camarda, finalmente! Adesso i rossoneri sanno quanto valgono",
+      "url": "https://www.milannews.it/editoriale/camarda-finalmente-rossoneri-sanno-valgono-639117",
+      "source": "milannews.it",
+      "date": "2026-12-10T23:00:01+00:00",
+      "summary": "Autostima, fiducia, convinzione e libertà di testa fanno volare i rossoneri, finalmente convinti e in partita dal primo all’ultimo minuto come già con il Parma."
+    },
+    {
+      "id": "c4f5a3ef3ec2",
+      "title": "Cardinale sul prossimo incontro con Allegri: \"Max è il migliore, non vedo l'ora di domenica...\"",
+      "url": "https://www.milannews.it/news/cardinale-prossimo-incontro-allegri-max-migliore-vedo-domenica-639114",
+      "source": "milannews.it",
+      "date": "2026-12-10T22:58:00+00:00",
+      "summary": "Gerry Cardinale ha commentato così la bella vittoria del Milan sul Sunderland per 3-0."
+    },
+    {
+      "id": "93d5fb5f9bb6",
+      "title": "Cardinale felice per Camarda: \"E' stato meraviglioso, avete visto l'esultanza della squadra al suo gol?\"",
+      "url": "https://www.milannews.it/news/cardinale-felice-camarda-e-meraviglioso-esultanza-squadra-gol-639111",
+      "source": "milannews.it",
+      "date": "2026-12-10T22:56:00+00:00",
+      "summary": "E' un Gerry Cardinale soddisfatto quello che ha parlato così, ai giornalisti presenti in Mix zone al termine della partita vinta contro il Sunderland. Un estratto delle sue parole:\n\n\"La prestazione dei ragazzi è stata ottima."
+    },
+    {
+      "id": "f09a7fb12dde",
+      "title": "“I can play further forward” – Jashari discusses role, scoring touch and Amorim’s faith",
+      "url": "https://sempremilan.com/jashari-role-scoring-touch-amorim-confidence",
       "source": "sempremilan.com",
-      "date": "2026-12-10T10:30:00+00:00",
-      "summary": "The passing of Riccardo Argint has shaken AC Milan, and the captain Mike Maignan commented on the tragedy. On Wednesday’s the club announced the tragic passing of the former Milan youth sector player Riccardo Agrint, who was fatally stabbed in an attack that took place on December 8. At around 23:00"
+      "date": "2026-12-10T22:54:03+00:00",
+      "summary": "Ardon Jashari has revealed his availability to play in a more advanced role if required after he scored in his second consecutive game. Jashari was down on paper as being in the midfield double pivot alongside Yunus Musah, but his regular forays forward into the box made it clear that he had been gi"
     },
     {
-      "id": "489352ff8304",
-      "title": "VIDEO - \"Have you ever seen a Mackem in Milan?\". Adesso sì",
-      "url": "https://www.milannews.it/news/video-have-you-ever-seen-mackem-milan-si-639025",
-      "source": "milannews.it",
-      "date": "2026-12-10T10:21:49+00:00",
-      "summary": "Milan-Sunderland viene vissuta come una festa dai tanti tifosi inglesi che hanno raggiunto il capoluogo lombardo, con o senza biglietto per la storica partita di questa sera a San Siro."
+      "id": "6ee5e16d7260",
+      "title": "Europa League: Juventus new leaders, Milan closing on top 8",
+      "url": "https://football-italia.net/europa-league-juventus-new-leaders-milan-top/",
+      "source": "football-italia.net",
+      "date": "2026-12-10T22:44:31+00:00",
+      "summary": "Juventus are the new Europa League leaders on 16 points and guaranteed progress to at..."
     },
     {
-      "id": "c3675d207321",
-      "title": "Milan, cosa serve per andare agli ottavi e ai playoff di Europa League? I punti necessari",
-      "url": "https://www.milannews.it/news/milan-europa-league-serve-andare-ottavi-playoff-europa-league-punti-necessari-639022",
-      "source": "milannews.it",
-      "date": "2026-12-10T10:10:38+00:00",
-      "summary": "Dopo cinque giornate di Europa League, il Milan occupa il ventesimo posto in classifica con 6 punti."
-    },
-    {
-      "id": "9b66cf2aca38",
-      "title": "Il Berlusconi \"segreto\" a Milanello. Di Stefano: \"Era diverso dagli altri\"",
-      "url": "https://www.milannews.it/news/berlusconi-segreto-milanello-stefano-creava-diverso-altri-639021",
-      "source": "milannews.it",
-      "date": "2026-12-10T10:00:00+00:00",
-      "summary": "Nei giorni scorsi Peppe Di Stefano è stato ospite di PodClass."
-    },
-    {
-      "id": "fc75db1eeaab",
-      "title": "Amorim claims Cardinale has ‘completely fallen in love’ with Milan: “There is something special”",
-      "url": "https://sempremilan.com/amorim-cardinale-completely-fallen-love-milan",
+      "id": "4c9e332cea78",
+      "title": "Amorim assesses Sunderland win, Milan’s growth and Camarda’s emotional night",
+      "url": "https://sempremilan.com/amorim-sunderland-milan-growth-camarda-night",
       "source": "sempremilan.com",
-      "date": "2026-12-10T10:00:00+00:00",
-      "summary": "Ruben Amorim has claimed that owner Gerry Cardinale has ‘completely fallen in love’ with AC Milan, having got a ‘special’ feeling. Milan entertain Sunderland at San Siro tonight hoping to obtain three more points to push towards or perhaps into the top half of the Europa League standings. However, i"
+      "date": "2026-12-10T22:41:40+00:00",
+      "summary": "Ruben Amorim was proud of how his AC Milan side stuck to their task against Sunderland, but had a warning for fans about the winning run. Milan came into the game against Sunderland needing a win to keep their slim hopes of a top eight finish alive, and win they did. It was quite emphatic […]\nThe po"
     },
     {
-      "id": "94c26b00ecaa",
-      "title": "Camarda, prima da titolare a San Siro in un momento chiave della stagione: a breve verrà definito il suo futuro",
-      "url": "https://www.milannews.it/news/camarda-titolare-san-siro-chiave-stagione-breve-verra-definito-639020",
-      "source": "milannews.it",
-      "date": "2026-12-10T09:50:17+00:00",
-      "summary": "Pulisic e Moreira inizialmente a riposo, Amorim fa qualche acrobazia per tentare delle rotazioni ragionate e sceglie una mossa un po' a sorpresa: contro il Sunderland spazio a Camarda e Gonçalo Ramos insieme dall'inizio."
+      "id": "bca6495d0135",
+      "title": "Camarda gets his goal: Instant reaction to Milan 3-0 Sunderland",
+      "url": "https://sempremilan.com/instant-reaction-milan-3-0-sunderland-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T22:40:31+00:00",
+      "summary": "Stefano reacted to AC Milan’s big win against Sunderland straight after the full-time whistle, highlighting just how special that Francesco Camarda goal was.  Many considered tonight’s game to be 50-50 in terms of outcome, especially since the English side travelled with a large away following. On t"
     },
     {
-      "id": "b9a5a78fa877",
-      "title": "Terracciano titolare stasera è un indizio sulle condizioni di Gila verso il Napoli",
-      "url": "https://www.milannews.it/news/terracciano-titolare-stasera-indizio-condizioni-gila-639019",
-      "source": "milannews.it",
-      "date": "2026-12-10T09:40:19+00:00",
-      "summary": "In Milan-Sunderland di questa sera dovrebbe scendere in campo dal primo minuto Filippo Terracciano come difensore centrale di destra. Mario Gila è infortunato e Amorim si affiderà al classe 2003."
+      "id": "24d5b1e68a2c",
+      "title": "Amorim: ‘Milan feel more confident now, Camarda needs to enjoy moment’",
+      "url": "https://football-italia.net/amorim-milan-feel-more-confident-now-camarda/",
+      "source": "football-italia.net",
+      "date": "2026-12-10T22:39:06+00:00",
+      "summary": "Ruben Amorim notes the biggest difference at Milan now is players who ‘feel confident and..."
+    },
+    {
+      "id": "8d10a69f32d6",
+      "title": "Ramos admits Camarda should play more and suggests solution: “Today’s game proved it”",
+      "url": "https://sempremilan.com/ramos-admits-camarda-should-play-more",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T22:38:26+00:00",
+      "summary": "Speaking after his wonderstrike – and another strong performance – Goncalo Ramos pointed the limelight on Francesco Camarda after his first goal for AC Milan. When tonight’s team was named, you may have expected Ramos to have played alongside the headline-grabbing Camarda. However, that wasn’t the c"
+    },
+    {
+      "id": "f7f118b9b83c",
+      "title": "Camarda reacts after ‘dream’ goal in front of ‘special’ fans: “A moment I’ll remember forever”",
+      "url": "https://sempremilan.com/camarda-dream-goal-moment-remember-forever",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T22:24:31+00:00",
+      "summary": "Francesco Camarda has admitted that scoring his first goal for AC Milan was a dream come true for him, as a boyhood fan of the club.  Goncalo Ramos had given Milan an early lead against Sunderland at San Siro with an absolute rocket of a shot from 25 yards out, and then the striker had […]\nThe post "
+    },
+    {
+      "id": "767530bd4d54",
+      "title": "Player Ratings: AC Milan 3-0 Sunderland – Terracciano surprises; Camarda underway",
+      "url": "https://sempremilan.com/player-ratings-ac-milan-3-0-sunderland-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T22:17:09+00:00",
+      "summary": "AC Milan clinched an important win in the Europa League, beating Sunderland 3-0, and several players got to show their best sides. Below are the ratings for the Rossoneri.  It was always expected to be an entertaining game, with Sunderland hyping up the game massively, but few perhaps predicted Mila"
+    },
+    {
+      "id": "90d341bd9475",
+      "title": "Camarda: ‘My first Milan goal a childhood dream come true, impossible to sleep’",
+      "url": "https://football-italia.net/camarda-my-first-milan-goal-a-childhood-dream/",
+      "source": "football-italia.net",
+      "date": "2026-12-10T22:16:26+00:00",
+      "summary": "Francesco Camarda admits scoring his first goal for Milan ‘is a dream I have had..."
+    },
+    {
+      "id": "dff757300019",
+      "title": "AC Milan 3-0 Sunderland: Damage done in first half as Rossoneri win sixth straight",
+      "url": "https://sempremilan.com/ac-milan-3-0-sunderland-match-report-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T21:55:31+00:00",
+      "summary": "AC Milan took another step forward in their Europa League campaign as they cruised past Sunderland 3-0 at San Siro. All three goals came in the first half for Milan, with Goncalo Ramos getting the proceedings started when he thumped one in from 25 yards. Then, goals in quick succession from Ardon Ja"
+    },
+    {
+      "id": "b159f2f9f141",
+      "title": "UEL | Milan 3-0 Sunderland: Historic Camarda crushes Mackems",
+      "url": "https://football-italia.net/uel-milan-3-0-sunderland-historic-camarda/",
+      "source": "football-italia.net",
+      "date": "2026-12-10T21:55:04+00:00",
+      "summary": "Milan made short work of Sunderland to revive their Europa League ambitions, with a Goncalo..."
+    },
+    {
+      "id": "55015c2f1831",
+      "title": "Europa League Liveblog: Be’er Sheva-Juventus, Milan-Sunderland, Riga-Atalanta",
+      "url": "https://football-italia.net/europa-liveblog-bsheva-juve-milan-sunderland/",
+      "source": "football-italia.net",
+      "date": "2026-12-10T21:05:25+00:00",
+      "summary": "{rsn-live-v2}"
+    },
+    {
+      "id": "5ad98aa162cf",
+      "title": "Video: Camarda scores first Milan goal in maiden San Siro start at age 18",
+      "url": "https://football-italia.net/video-camarda-scores-historic-first-milan-goal/",
+      "source": "football-italia.net",
+      "date": "2026-12-10T21:01:58+00:00",
+      "summary": "Francesco Camarda made history tonight with his first goal in the Milan jersey, in his..."
+    },
+    {
+      "id": "348672a270e6",
+      "title": "Watch: Francesco Camarda scores first AC Milan goal to make it 3-0 vs. Sunderland",
+      "url": "https://sempremilan.com/watch-francesco-camarda-goal-milan-sunderland",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T20:56:41+00:00",
+      "summary": "Francesco Camarda experienced the moment that he had been dreaming of as he scored his first competitive AC Milan goal. Milan were in a commanding position after Goncalo Ramos’ screamer and Ardon Jashari’s finish from a narrow angle, but three minutes after the second goal came the one that the over"
+    },
+    {
+      "id": "9e7fc7b4a97b",
+      "title": "Watch: Jashari scores second in two games to double Milan’s lead against Sunderland",
+      "url": "https://sempremilan.com/watch-jashari-scores-milan-sunderland",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T20:50:19+00:00",
+      "summary": "AC Milan doubled their advantage against Sunderland at San Siro as Ardon Jashari finally took one of the chances that came his way. Just over 10 minutes before the break, Milan did get their second goal of the night after Goncalo Ramos’ 25-yard rocket, and it was a goal that the stretched nature of "
+    },
+    {
+      "id": "28f9ff38ffeb",
+      "title": "Video: Goncalo Ramos scores magnificent goal for Milan against Sunderland",
+      "url": "https://football-italia.net/goncalo-ramos-goal-ac-milan-sunderland/",
+      "source": "football-italia.net",
+      "date": "2026-12-10T20:28:52+00:00",
+      "summary": "Watch as Goncalo Ramos hit a ferocious strike from distance into the top corner to..."
+    },
+    {
+      "id": "20c704f7b42d",
+      "title": "Watch: Goncalo Ramos screamer gives AC Milan an early lead vs. Sunderland",
+      "url": "https://sempremilan.com/watch-goncalo-ramos-screamer-milan-sunderland",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T20:22:47+00:00",
+      "summary": "AC Milan got themselves in front early on at San Siro against Sunderland, with Goncalo Ramos getting his fifth goal of the season. In the 12th minute, Milan took the lead thanks to a moment of absolute brilliance from Ramos. Having picked up the ball in the turn with his back to goal, the Portuguese"
+    },
+    {
+      "id": "4cbf526a9481",
+      "title": "Amorim on Camarda ahead of Milan vs Sunderland: ‘He mustn’t think about the future’",
+      "url": "https://football-italia.net/amorim-on-camarda-ahead-of-sunderland-clash/",
+      "source": "football-italia.net",
+      "date": "2026-12-10T19:48:55+00:00",
+      "summary": "Rúben Amorim has told Francesco Camarda to forget about his future and focus on Milan’s..."
+    },
+    {
+      "id": "34fca11018bc",
+      "title": "Amorim answers questions on Cardinale talks and Ramos-Camarda pairing",
+      "url": "https://sempremilan.com/amorim-cardinale-ramos-camarda-pairing",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T19:38:03+00:00",
+      "summary": "AC Milan head coach Ruben Amorim has told Francesco Camarda to ‘enjoy’ the occasion of starting at San Siro against Sunderland. While there are so many combinations at play with three games left making projections difficult, Milan know that they must take nine points from nine to have any chance of "
+    },
+    {
+      "id": "3d5a32c696ff",
+      "title": "Bartesaghi happy to start with Camarda and Cisse vs. Sunderland: “That’s important”",
+      "url": "https://sempremilan.com/bartesaghi-start-camarda-cisse-sunderland-important",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T19:16:00+00:00",
+      "summary": "Davide Bartesaghi spoke to the media ahead of AC Milan’s game against Sunderland, sharing his thoughts on the starting eleven and the lack of playing time. After what was a breakthrough for Bartesaghi in the 2025-26 season, he has failed to cement his spot in the starting eleven under Ruben Amorim’s"
+    },
+    {
+      "id": "2314dddeb9e9",
+      "title": "AC Milan vs. Sunderland: Live updates and commentary from the Europa League clash",
+      "url": "https://sempremilan.com/ac-milan-sunderland-live-updates-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T19:15:00+00:00",
+      "summary": "{rsn-live-v2}\nThe post AC Milan vs. Sunderland: Live updates and commentary from the Europa League clash appeared first on SempreMilan."
+    },
+    {
+      "id": "db0fc5411ce1",
+      "title": "Europa League line-ups: Milan vs. Sunderland",
+      "url": "https://football-italia.net/europa-league-line-ups-milan-vs-sunderland/",
+      "source": "football-italia.net",
+      "date": "2026-12-10T18:51:07+00:00",
+      "summary": "Milan need a Europa League victory, so start a new attack of Alphadjo Cisse, Omari..."
+    },
+    {
+      "id": "7dd65530550e",
+      "title": "Official: Starting XIs for Milan vs. Sunderland – six changes from Parma win",
+      "url": "https://sempremilan.com/official-starting-xis-milan-sunderland-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T18:50:37+00:00",
+      "summary": "AC Milan head coach Ruben Amorim has named the staring line-up for tonight’s Europa League game against Sunderland. Milan come into the sixth game of the league phase with slim hopes of a top eight spot if they win their last three matches, but the priority is to try and secure a top-half finish. Su"
+    },
+    {
+      "id": "4409892554d1",
+      "title": "MN: AC Milan stand alongside Curva Sud and AIMC over Napoli ticket anger",
+      "url": "https://sempremilan.com/milan-curva-sud-aimc-napoli-ticket-anger",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T18:00:00+00:00",
+      "summary": "AC Milan are standing by the Curva Sud after their statement regarding the news of a travel ban for the Napoli away game. In case you missed the news yesterday, the Sports Events Observatory (Observatorio delle Manifestazioni Sportive) has banned Milan fans from traveling to the Maradona for the mat"
+    },
+    {
+      "id": "a4a1efd4291b",
+      "title": "Borini predicts Sunderland win as Milan’s defence is ‘not the toughest’ – Amorim’s reply",
+      "url": "https://sempremilan.com/borini-milan-defence-not-toughest-amorim",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T17:30:00+00:00",
+      "summary": "Fabio Borini is someone who played for both AC Milan and Sunderland, but he is tipping the latter to celebrate a memorable win at San Siro. Borini is someone who is perhaps more of a cult hero for Milan, having played for the Rossoneri for two and a half years, scoring eight goals. However, he […]\nT"
+    },
+    {
+      "id": "3cedb043bd4c",
+      "title": "CM: Napoli midfielder joins Raum and Van Dijk on list of Milan’s free transfer pursuits",
+      "url": "https://sempremilan.com/napoli-anguissa-milan-list-van-dijk-raum",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T17:00:00+00:00",
+      "summary": "AC Milan are looking at various free transfer opportunities ahead of next summer, and a new idea has reportedly emerged. Markus Krösche was very clear on his vision during the first press conference he gave as Milan’s new CEO of Football: the objective is to create a squad with young players that ha"
+    },
+    {
+      "id": "c453d64b60c3",
+      "title": "Watch: “Just about going to do it” – Score predictions for Milan-Sunderland",
+      "url": "https://sempremilan.com/score-predictions-for-milan-sunderland",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T16:30:00+00:00",
+      "summary": "AC Milan will be looking to rack up a third Europa League win this evening when they take on Sunderland at San Siro. Milan have been in good form recently, having won five on the spin in all competitions and seven of eight in Serie A. They will probably be the favourites for the match […]\nThe post W"
+    },
+    {
+      "id": "607189abba9c",
+      "title": "Serie A referees, Maresca assigned to massive Rome Derby battle",
+      "url": "https://football-italia.net/serie-a-referees-maresca-rome-derby-battle/",
+      "source": "football-italia.net",
+      "date": "2026-12-10T16:15:52+00:00",
+      "summary": "The referees for the Serie A Week 15 fixtures have been assigned, including Fabio Maresca..."
+    },
+    {
+      "id": "ab5b62ae4c5b",
+      "title": "Serafini: Why Allegri and Ibrahimovic had a ‘heated’ row where Tare had to ‘prevent a brawl’",
+      "url": "https://sempremilan.com/allegri-ibrahimovic-heated-tare-prevent-brawl",
+      "source": "sempremilan.com",
+      "date": "2026-12-10T16:00:00+00:00",
+      "summary": "There has always been talk of an altercation between Massimiliano Allegri and Zlatan Ibrahimovic, and now more details have surfaced. At the end of the 2025-26 season, the decision was made within 24 hours of the final game against Cagliari to fire Allegri as well as Igli Tare, Giorgio Furlani and G"
+    },
+    {
+      "id": "90008e71fb57",
+      "title": "Why Milan vs. Sunderland affects Serie A and hopes of an extra Champions League spot",
+      "url": "https://football-italia.net/why-milan-vs-sunderland-affects-serie-a/",
+      "source": "football-italia.net",
+      "date": "2026-12-10T15:59:35+00:00",
+      "summary": "Three Serie A sides will be in European action on Thursday evening, but the Europa..."
+    },
+    {
+      "id": "ace155c6a72c",
+      "title": "Live: Sunderland fans in Milan – pictures and videos",
+      "url": "https://football-italia.net/live-sunderland-fans-in-milan-picts-and-videos/",
+      "source": "football-italia.net",
+      "date": "2026-12-10T11:55:24+00:00",
+      "summary": "More than 12,000 Sunderland supporters have travelled to Milan for tonight’s Europa League clash. Football..."
     },
     {
       "id": "0121f6be6888",
@@ -98,62 +426,6 @@
       "summary": "Multiple sources claim that both Francesco Camarda and Gonçalo Ramos will start for Milan in..."
     },
     {
-      "id": "0fe9a43a2ff0",
-      "title": "Milan, la media gol di Cisse in Europa League è mostruosa! I suoi numeri",
-      "url": "https://www.milannews.it/news/milan-media-gol-cisse-europa-league-mostruosa-numeri-638975",
-      "source": "milannews.it",
-      "date": "2026-12-10T09:30:00+00:00",
-      "summary": "Con ogni probabilità, questa sera contro il Sunderland Alphadjo Cisse, fantasista rossoenero partirà dal primo minuto nella sfida contro il Sunderland valevole per la sesta giornata della League Phase di Europa League 2026/202 ..."
-    },
-    {
-      "id": "890e12368e47",
-      "title": "GdS: The ‘double 9’ – why Amorim will field Ramos and Camarda together against Sunderland",
-      "url": "https://sempremilan.com/why-amorim-camarda-ramos-together-sunderland",
-      "source": "sempremilan.com",
-      "date": "2026-12-10T09:30:00+00:00",
-      "summary": "Ruben Amorim will field a ‘bold’ AC Milan side against Sunderland tonight, with two strikers from minute one. Accounting for rotations designed to avoid further fatiguing the most tired players, La Gazzetta dello Sport (seen below) report this morning that Amorim will field both Gonçalo Ramos and Fr"
-    },
-    {
-      "id": "bb089df89f9d",
-      "title": "Mondiali donne: obbligo Fifa alle federazioni, 30% dei montepremi alle calciatrici",
-      "url": "https://www.milannews.it/news/mondiali-donne-obbligo-fifa-federazioni-30-montepremi-calciatrici-639016",
-      "source": "milannews.it",
-      "date": "2026-12-10T09:20:28+00:00",
-      "summary": "(ANSA) - ROMA, 09 DIC - Per i Mondiali di calcio femminili della prossima estate in Brasile (il cui sorteggio è previsto per venerdì pomeriggio), la Fifa imporrà alle federazioni nazionali partecipanti di destinare alle proprie g ..."
-    },
-    {
-      "id": "05c4496309b6",
-      "title": "Milan, 72 ore chiave tra Europa e Italia. E Amorim può segnare ancora il futuro di Allegri",
-      "url": "https://www.milannews.it/news/milan-72-chiave-europa-italia-amorim-segnare-allegri-639018",
-      "source": "milannews.it",
-      "date": "2026-12-10T09:10:27+00:00",
-      "summary": "Tra Sunderland e Napoli il Milan vivrà 72 ore chiave nella sua stagione."
-    },
-    {
-      "id": "cb888ee805ea",
-      "title": "Milan vicino la vetta, Sunderland terzultimo. Ma l'Europa League è un discorso a parte",
-      "url": "https://www.milannews.it/primo-piano/milan-quarto-sunderland-terzultimo-europa-league-discorso-638993",
-      "source": "milannews.it",
-      "date": "2026-12-10T09:00:00+00:00",
-      "summary": "I percorsi di Milan e Sunderland nei rispettivi campionati sono diametralmente opposti."
-    },
-    {
-      "id": "9512801a12b4",
-      "title": "Gallery: ‘Amorim lashes out’, ‘Camarda with Cisse’ – Today’s front pages in Italy",
-      "url": "https://sempremilan.com/front-pages-10-december-milan-sunderland",
-      "source": "sempremilan.com",
-      "date": "2026-12-10T09:00:00+00:00",
-      "summary": "AC Milan’s Europa League campaign gets back underway this evening as they welcome Sunderland, with nine points left to play for. Milan have won five in a row and seven of their last eight Serie A games, but Europe has been a much more difficult ride with three losses in five so far. They could […]\nT"
-    },
-    {
-      "id": "1cdb80258f96",
-      "title": "Endrick-Milan, Mou inizia a fare un passo indietro. Profilo basso per le parti in causa, ma il tutto continua a muoversi",
-      "url": "https://www.milannews.it/news/endrick-milan-mou-inizia-passo-indietro-profilo-basso-parti-causa-continua-muoversi-639017",
-      "source": "milannews.it",
-      "date": "2026-12-10T08:50:31+00:00",
-      "summary": "Quella di Endrick al Milan non è una voce destinata a spegnersi tanto presto, riporta Tuttosport nella sua edizione odierna. Il brasiliano - nonostante le continue promesse e dichiarazioni di Mourinho - non continua a trovare spazio a Madrid."
-    },
-    {
       "id": "bd5643ea4c0e",
       "title": "Today’s Papers – Painful Inter defeat, valuable Como draw, now Milan, Juve and Atalanta",
       "url": "https://football-italia.net/today-papers-painful-inter-como-juve-milan/",
@@ -162,148 +434,12 @@
       "summary": "La Gazzetta dello Sport Milan with courage, Juve for the top of the table Amorim..."
     },
     {
-      "id": "a104708b847c",
-      "title": "Albertini pazzo di Moreira: \"Trovatemi un altro in Serie A come lui\"",
-      "url": "https://www.milannews.it/news/albertini-pazzo-moreira-trovatemi-serie-lui-638977",
-      "source": "milannews.it",
-      "date": "2026-12-10T08:40:07+00:00",
-      "summary": "L'ex metronomo del centrocampo del Milan, Demetrio Albertini ha parlato così ai microfoni della Gazzetta dello Sport, del momento dei rossoneri di Amorim, focalizzandosi su mercato e singoli."
-    },
-    {
-      "id": "f1b85cd18fd9",
-      "title": "Italia U18, i convocati per il doppio test contro il Portogallo: ci sono anche tre giovani del Milan",
-      "url": "https://www.milannews.it/news/italia-u18-convocati-test-portogallo-giovani-milan-638945",
-      "source": "milannews.it",
-      "date": "2026-12-10T08:30:42+00:00",
-      "summary": "Il sito della FIGC riporta la lista dei convocati del ct dell'Italia Under 18 Giovanni Costantino per il doppio test amichevole contro il Portogallo in programma il 16 e 18 dicembre: \"Dopo aver trionfato nel Torneo Internazionale ‘ ..."
-    },
-    {
-      "id": "27105e75fcc1",
-      "title": "NBA Europe, c'è anche Milano nel nuovo progetto con la partnership tra Cardinale e la Pallacanestro Varese di Luis Scola",
-      "url": "https://www.milannews.it/news/nba-europe-milano-progetto-partnership-cardinale-pallacanestro-varese-luis-639015",
-      "source": "milannews.it",
-      "date": "2026-12-10T08:20:03+00:00",
-      "summary": "In occasione della finale di NBA Cup tra Bolton Celtics e San Antonio Spurs - in Italia inizierà alle 2 della notte tra venerdì e sabato - ci sarà un «board of governors» (la riunione dei 30 proprietari NBA, ndr) ..."
-    },
-    {
-      "id": "c300a9229e5f",
-      "title": "Ordine: \"Su Comotto e Camarda è stato commesso l’ennesimo errore, da parte di critica e tifosi, di averli caricati di eccessive responsabilità\"",
-      "url": "https://www.milannews.it/news/ordine-su-comotto-camarda-commesso-l-ennesimo-errore-critica-tifosi-di-averli-caricati-di-eccessive-638999",
-      "source": "milannews.it",
-      "date": "2026-12-10T08:10:06+00:00",
-      "summary": "Nel corso del suo editoriale odierno per MilanNews."
-    },
-    {
-      "id": "c5dd680bc955",
-      "title": "PROBABILE FORMAZIONE - Verso Milan-Sunderland, Amorim cambia tutto: Terracciano, Cisse e Camarda dal 1'",
-      "url": "https://www.milannews.it/news/probabile-formazione-milan-sunderland-riposo-modric-torna-pavlovic-638830",
-      "source": "milannews.it",
-      "date": "2026-12-10T08:00:00+00:00",
-      "summary": "Dopo la quinta vittoria consecutiva in campionato, il Milan torna in campo in Europa League: questa sera a San Siro, i rossoneri ospitano il Sunderland che arriva a Milano galvanizzato dalla trasferta più importante de ..."
-    },
-    {
-      "id": "4e8c4e0b4e02",
-      "title": "Milan, ieri sera niente ritiro in hotel: il motivo dietro la scelta di Amorim",
-      "url": "https://www.milannews.it/news/milan-sera-ritiro-hotel-motivo-scelta-amorim-638996",
-      "source": "milannews.it",
-      "date": "2026-12-10T07:50:31+00:00",
-      "summary": "Per la prima volta da quanto Amorim siede sulla panchina del Milan, ieri sera la squadra non è andata in ritiro in hotel a Milano."
-    },
-    {
-      "id": "4545089585d5",
-      "title": "La protesta di Amorim nella prima pagina del CorSport: \"Calendario folle\". Ma il tecnico non cerca alibi",
-      "url": "https://www.milannews.it/rassegna-stampa/protesta-amorim-pagina-corsport-calendario-folle-tecnico-cerca-alibi-638988",
-      "source": "milannews.it",
-      "date": "2026-12-10T07:40:10+00:00",
-      "summary": "Il Corriere dello Sport usa una delle dichiarazioni di Amorim di ieri per la prima pagina odierna: \"Amorim attacca: «Calendario folle. Ho anche tanti infortunati ma qui non cerchiamo scuse»."
-    },
-    {
       "id": "5418919b9f50",
       "title": "Le Bris on historic Sunderland ‘milestone’ with Milan visit",
       "url": "https://football-italia.net/le-bris-historic-sunderland-milestone-ac-milan/",
       "source": "football-italia.net",
       "date": "2026-12-09T20:00:31+00:00",
       "summary": "Sunderland coach Regis Le Bris gives crucial injury updates ahead of the Europa League trip..."
-    },
-    {
-      "id": "94b36935c03f",
-      "title": "MN: Probable Milan XI to face Sunderland – Amorim to name unexpected changes",
-      "url": "https://sempremilan.com/probable-milan-xi-face-sunderland",
-      "source": "sempremilan.com",
-      "date": "2026-12-09T19:00:00+00:00",
-      "summary": "Ruben Amorim will have some decisions made for him tomorrow night when AC Milan play Sunderland, but there are a few shocks in there too. Leading up to this game, the media have been pretty confident in the XI that Amorim would be playing on Thursday. Whether it be due to injuries or players needing"
-    },
-    {
-      "id": "3409f81bcc54",
-      "title": "Le Bris discusses Milan being on ‘another level’, Sacchi connection and Sunderland injury situation",
-      "url": "https://sempremilan.com/le-bris-milan-on-another-level-injuries-connection",
-      "source": "sempremilan.com",
-      "date": "2026-12-09T18:30:00+00:00",
-      "summary": "Tomorrow night, Sunderland will face AC Milan in a historic game for the Black Cats, but the occasion will not be lost on them. Leading up to this game, a lot has been said about how big this game is for Sunderland. However, it’s hardly a small game for Milan either, even if the context […]\nThe post"
-    },
-    {
-      "id": "d0d3517096b8",
-      "title": "Europa League preview: AC Milan vs. Sunderland – Team news, opposition insight, stats and prediction",
-      "url": "https://sempremilan.com/europa-league-preview-ac-milan-sunderland-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-12-09T18:00:00+00:00",
-      "summary": "AC Milan’s Europa League campaign continues on Thursday night as they welcome Premier League side Sunderland to San Siro. Milan have been on a great run in recent weeks and will be looking to keep that going, having also hopefully turned a corner with their last European result in Greece too. Howeve"
-    },
-    {
-      "id": "d8763741531b",
-      "title": "Curva Sud respond as fans from Milan banned from Napoli game: “Sheer madness”",
-      "url": "https://sempremilan.com/curva-sud-respond-milan-fans-banned-napoli",
-      "source": "sempremilan.com",
-      "date": "2026-12-09T17:30:00+00:00",
-      "summary": "AC Milan fans from Milano will not be in attendance for this weekend’s game against Napoli and the Curva Sud have made a statement. MilanNews, this afternoon, reported that fans from Milan will once again be banned from attending the fixture in Naples this weekend, as happened against Genoa earlier "
-    },
-    {
-      "id": "bfb89d178e89",
-      "title": "“He realises” – Pellegatti states Endrick decision could go above Mourinho with Milan interest",
-      "url": "https://sempremilan.com/pellegatti-endrick-decision-go-above-mourinho",
-      "source": "sempremilan.com",
-      "date": "2026-12-09T17:00:00+00:00",
-      "summary": "Endrick is the prized name for January when AC Milan are concerned, but it seems that bringing him to San Siro won’t be easy. It seems that three of the four parties involved in the deal to bring Endrick to Milan are content with where things are. The Rossoneri, obviously, hope a deal happens and […"
-    },
-    {
-      "id": "4e919a2cc43a",
-      "title": "Leon 2-1 Milan Futuro: Young Rossoneri’s loss streak stretches to four games",
-      "url": "https://sempremilan.com/leon-2-1-milan-futuro-match-report",
-      "source": "sempremilan.com",
-      "date": "2026-12-09T16:30:00+00:00",
-      "summary": "This afternoon, AC Milan Futuro were on the end of another defeat and it’s now four in a row – in all competitions – for Sergio Navarro’s men. After a positive October and an even better November, Milan Futuro were seemingly on the up and were competing at the top end of Serie D. However, […]\nThe po"
-    },
-    {
-      "id": "b97242c0717f",
-      "title": "Opposition insight for Milan-Sunderland: Form, injuries, predicted XI and more",
-      "url": "https://sempremilan.com/opposition-insight-milan-sunderland-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-12-09T16:00:00+00:00",
-      "summary": "Sunderland arrive at San Siro on Thursday night for a bit of a dream game against AC Milan, given the taunt of their rivals. Ever since their big rivals Newcastle United played Inter in 2003 at San Siro, they have taunted Sunderland with the song: “Have you ever seen a Mackem in Milan?” On Thursday "
-    },
-    {
-      "id": "860c715fe41b",
-      "title": "CM: Milan unlikely to move for Tresoldi in January despite interest continuing – the reason",
-      "url": "https://sempremilan.com/milan-unlikely-move-tresoldi-january",
-      "source": "sempremilan.com",
-      "date": "2026-12-09T15:36:25+00:00",
-      "summary": "In recent months, Nicolo Tresoldi has been seen as a major target by AC Milan. Yet it seems they won’t be making a move anytime soon. After his goals against Inter, Milan were instantly linked as his next step and he seemed to be the one for them in January. However, things have quietened with […]\nT"
-    },
-    {
-      "id": "7b091e77a91c",
-      "title": "GdS: Milan can ‘shift the Scudetto race’ in January due to lack of spending elsewhere",
-      "url": "https://sempremilan.com/milan-can-shift-scudetto-race-january",
-      "source": "sempremilan.com",
-      "date": "2026-12-09T15:00:00+00:00",
-      "summary": "In recent months, there has been a lot of talk about AC Milan and the January mercato, but not everyone has that luxury in Serie A. Next month could be the biggest in recent history for Milan. They have genuine Scudetto claims this season and some big reinforcements could take them into the driving "
-    },
-    {
-      "id": "b9796af396e0",
-      "title": "Romano: Mendes could help Milan offload Estupinan and sign Man City defender – the situation",
-      "url": "https://sempremilan.com/mendes-help-milan-estupinan-ait-nouri",
-      "source": "sempremilan.com",
-      "date": "2026-12-09T14:30:00+00:00",
-      "summary": "There could be movement at left-back for AC Milan in the January window with Jorge Mendes due in Italy, Fabrizio Romano reports. Ahead of the market reopening on December 28, there has been a lot of speculation about the business that Milan could do. The management – now led by Markus Krösche – are "
     },
     {
       "id": "87d28baf10b1",
@@ -320,46 +456,6 @@
       "source": "football-italia.net",
       "date": "2026-12-09T14:00:32+00:00",
       "summary": "Ruben Amorim has warned Milan about the pace and physicality that they will be faced..."
-    },
-    {
-      "id": "6fce19a53499",
-      "title": "Hutchinson sheds light on how he feels at Milan, working with Amorim and Ancelotti’s compliments",
-      "url": "https://sempremilan.com/hutchinson-milan-amorim-ancelotti-compliments",
-      "source": "sempremilan.com",
-      "date": "2026-12-09T14:00:00+00:00",
-      "summary": "Omari Hutchinson has spoken of how happy he feels at AC Milan, as well as to receive praise from Carlo Ancelotti. Milan could hardly come into this game in better form having won five in a row across all competitions and seven of their last eight Serie A games. Despite this, the Europa League has […"
-    },
-    {
-      "id": "dbe57aacf350",
-      "title": "Amorim discusses ‘avoiding injuries’ mentality, having ‘no excuses’ and Borini’s prediction",
-      "url": "https://sempremilan.com/amorim-avoiding-injuries-no-excuses-borini",
-      "source": "sempremilan.com",
-      "date": "2026-12-09T13:30:00+00:00",
-      "summary": "AC Milan head coach Ruben Amorim has admitted the squad are in difficulty amid an intense schedule, but there are still no excuses. Milan come into the game on a very good recent run, having won five in a row across all competitions and with seven wins in their last eight Serie A games. Confidence ["
-    },
-    {
-      "id": "e1b34dfd53c1",
-      "title": "GdS: The Mackems in Milan – over 12,000 fans expected for Sunderland ‘invasion’",
-      "url": "https://sempremilan.com/mackems-milan-sunderland-invasion-12000-fans",
-      "source": "sempremilan.com",
-      "date": "2026-12-09T13:00:00+00:00",
-      "summary": "As is the case for every opponent AC Milan will play in the Europa League, the trip to San Siro feels like a historic moment. As La Gazzetta dello Sport write, the beauty and the madness of football means spending €600 to respond to a song. Over the next two or three days, Milan will […]\nThe post Gd"
-    },
-    {
-      "id": "db924d49d723",
-      "title": "Serginho discusses Milan’s Scudetto hopes, Amorim, Endrick rumours and Ramos’ struggles",
-      "url": "https://sempremilan.com/serginho-milan-scudetto-amorim-endrick-ramos",
-      "source": "sempremilan.com",
-      "date": "2026-12-09T12:30:00+00:00",
-      "summary": "Serginho has praised the work that Ruben Amorim is doing with AC Milan, while he also encouraged the management to go for Endrick. Milan have started the season very positively under Amorim, at least in Serie A. They have 33 points on the board from 14 league games, which is one more than they had ["
-    },
-    {
-      "id": "373944c37ea8",
-      "title": "QS: Copa Libertadores hero on Milan’s radar – Palmeiras set €50m price",
-      "url": "https://sempremilan.com/jose-manuel-lopez-milan-radar-palmeiras",
-      "source": "sempremilan.com",
-      "date": "2026-12-09T12:00:00+00:00",
-      "summary": "AC Milan want to sign a new striker in January given the struggles in that role, and a new name has emerged from Brazil. Goncalo Ramos arrived for a club-record fee in the summer but his return so far stands at four goals. The Portuguese has played almost all of the minutes this season, rarely […]\nT"
     },
     {
       "id": "d86e6179e6e0",
@@ -384,102 +480,6 @@
       "source": "football-italia.net",
       "date": "2026-12-08T15:14:39+00:00",
       "summary": "Ruben Loftus-Cheek is reportedly heading for a Milan exit, and reports in Spain claim that..."
-    },
-    {
-      "id": "7085fd8e18a0",
-      "title": "Milan make Cisse transfer decision amid Brighton and Arsenal speculation",
-      "url": "https://football-italia.net/milan-cisse-transfer-brighton-arsenal-transfer/",
-      "source": "football-italia.net",
-      "date": "2026-12-08T10:08:21+00:00",
-      "summary": "Arsenal and Brighton are interested in Milan and Italy talent Alphadjo Cisse, but according to..."
-    },
-    {
-      "id": "eeed15ce4d28",
-      "title": "Costacurta not convinced by Milan Scudetto chances despite ‘clear improvements’",
-      "url": "https://football-italia.net/costacurta-not-convinced-by-milan-scudetto/",
-      "source": "football-italia.net",
-      "date": "2026-12-07T21:57:47+00:00",
-      "summary": "Alessandro Costacurta doesn’t think Milan are Scudetto contenders yet, though he admits Rúben Amorim’s side..."
-    },
-    {
-      "id": "38f44df8a477",
-      "title": "Former Milan chief Galliani questions timing of transfer probe ahead of FIGC elections",
-      "url": "https://football-italia.net/galliani-questions-timing-probe-figc/",
-      "source": "football-italia.net",
-      "date": "2026-12-07T20:34:28+00:00",
-      "summary": "Adriano Galliani has questioned the timing of a reported criminal investigation into a Monza transfer,..."
-    },
-    {
-      "id": "885127ed8897",
-      "title": "Rabiot injury: Milan star to miss Sunderland and Napoli clashes, back in 2027",
-      "url": "https://football-italia.net/rabiot-injury-miss-sunderland-napoli-back-2027/",
-      "source": "football-italia.net",
-      "date": "2026-12-07T11:52:28+00:00",
-      "summary": "Milan confirm Adrien Rabiot has suffered an injury to the biceps femoris muscle in his..."
-    },
-    {
-      "id": "fccecd4344f2",
-      "title": "Ex-Serie A star feels January transfer window could give Milan edge in title race",
-      "url": "https://football-italia.net/serie-a-star-january-window-edge-milan-title/",
-      "source": "football-italia.net",
-      "date": "2026-12-07T09:39:51+00:00",
-      "summary": "Former Lazio goalkeeper Luca Marchegiani feels Milan ‘will do more’ than their title rivals in..."
-    },
-    {
-      "id": "dd57cdd40497",
-      "title": "Amorim: ‘Milan must do better against low block, I was not happy with Jashari decision’",
-      "url": "https://football-italia.net/amorim-milan-must-do-better-against-low-block/",
-      "source": "football-italia.net",
-      "date": "2026-12-06T22:38:45+00:00",
-      "summary": "Ruben Amorim explains precisely what Milan must do better against a low block like Parma,..."
-    },
-    {
-      "id": "b70f5daeb78a",
-      "title": "Jashari and Moreira enjoyed ‘Cristiano Ronaldo’ style goal for Milan victory",
-      "url": "https://football-italia.net/jashari-moreira-cristiano-ronaldo-style-milan/",
-      "source": "football-italia.net",
-      "date": "2026-12-06T22:08:28+00:00",
-      "summary": "Ardon Jashari admits it was ‘a special moment’ scoring his bicycle kick goal to beat..."
-    },
-    {
-      "id": "8a1911cab86e",
-      "title": "Watch: Jashari stunner hands Amorim Milan feat he never managed at Man Utd",
-      "url": "https://football-italia.net/watch-jashari-stunner-hands-amorim-milan-feat/",
-      "source": "football-italia.net",
-      "date": "2026-12-06T21:43:29+00:00",
-      "summary": "Ardon Jashari scored a spectacular late winner as Milan beat Parma 1-0 at San Siro..."
-    },
-    {
-      "id": "dc5d057d17b0",
-      "title": "Serie A | Milan 1-0 Parma: Magic Jashari bicycle kick for fifth straight victory",
-      "url": "https://football-italia.net/serie-a-milan-1-0-parma-magic-jashari-bicycle/",
-      "source": "football-italia.net",
-      "date": "2026-12-06T21:40:43+00:00",
-      "summary": "Milan needed a moment of magic to break Parma down, and it came late on..."
-    },
-    {
-      "id": "ab34bff99949",
-      "title": "Rabiot injury scare for Milan, at risk for Sunderland and Napoli games",
-      "url": "https://football-italia.net/rabiot-injury-scare-milan-sunderland-napoli/",
-      "source": "football-italia.net",
-      "date": "2026-12-06T21:22:53+00:00",
-      "summary": "Adrien Rabiot hobbled off the field with a left flexor issue during Milan’s Serie A..."
-    },
-    {
-      "id": "0765943083c9",
-      "title": "Watch: Ancelotti receives San Siro standing ovation on Milan Hall of Fame induction",
-      "url": "https://football-italia.net/watch-ancelotti-receives-san-siro-milan-hof/",
-      "source": "football-italia.net",
-      "date": "2026-12-06T20:43:08+00:00",
-      "summary": "Carlo Ancelotti received a standing ovation at San Siro on Sunday evening after being inducted..."
-    },
-    {
-      "id": "3a34795bb051",
-      "title": "Serie A Liveblog: Lazio-Atalanta, Juventus-Udinese, Milan-Parma",
-      "url": "https://football-italia.net/serie-a-liveblog-lazio-juventus-milan-parma-14/",
-      "source": "football-italia.net",
-      "date": "2026-12-06T19:34:09+00:00",
-      "summary": "{rsn-live-v2}"
     }
   ]
 }
