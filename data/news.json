@@ -1,149 +1,229 @@
 {
-  "lastUpdated": "2026-12-11T22:51:56.990802+00:00",
+  "lastUpdated": "2026-12-12T12:08:05.409096+00:00",
   "articles": [
     {
-      "id": "c50bb72ab60f",
-      "title": "Mancini è entrato nello spogliatoio dell'Italia U17 per spingere gli azzurrini verso la finale",
-      "url": "https://www.milannews.it/news/mondiali-u-17-mancini-passione-ragazzi-passo-639135",
-      "source": "milannews.it",
-      "date": "2026-12-11T22:40:46+00:00",
-      "summary": "(ANSA) - ROMA, 10 DIC - \"Faccio i miei complimenti a Daniele Franceschini, al suo staff e a tutti i ragazzi per questa straordinaria impresa\": ad applaudire gli azzurrini qualificati alla finale del Mondiale Under 17 e' Roberto Mancini, ..."
-    },
-    {
-      "id": "de0fceaf8409",
-      "title": "Capuano sottolinea: \"Allegri scaricato dal Milan a maggio: si gioca il futuro domenica\"",
-      "url": "https://www.milannews.it/news/milan-giovanni-capuano-allegri-napoli-amorim-ramos-camarda-639183",
-      "source": "milannews.it",
-      "date": "2026-12-11T22:30:49+00:00",
-      "summary": "Giovanni Capuano, giornalista, si è così espresso su Panorama commentando la tre giorni europea positiva per le squadre italiane: \"Allegri ha ottenuto dal Napoli quello che serviva, la vittoria, posticipando ogni discorso sul suo f ..."
-    },
-    {
-      "id": "752ada41d4c7",
-      "title": "Pasotto: \"D'ora in poi nessun tifoso rossonero penserà ancora che i gatti neri portano male\"",
-      "url": "https://www.milannews.it/news/milan-marco-pasotto-sunderland-camarda-ramos-europa-league-639175",
-      "source": "milannews.it",
-      "date": "2026-12-11T22:20:50+00:00",
-      "summary": "Marco Pasotto, giornalista, si è così espresso su La Gazzetta dello Sport commentando la vittoria del Milan contro il Sunderland in Europa League: \"D'ora in poi nessun tifoso rossonero penserà ancora che i gatti neri por ..."
-    },
-    {
-      "id": "10c4e52b60d9",
-      "title": "Pioli: \"Siamo stati vicini a Malen. Ma non pensavo potesse fare così bene da centravanti\"",
-      "url": "https://www.milannews.it/news/pioli-siamo-vicini-malen-pensavo-potesse-centravanti-639238",
-      "source": "milannews.it",
-      "date": "2026-12-11T22:10:55+00:00",
-      "summary": "Stefano Pioli, ultimo allenatore del Milan a vincere lo scudetto, è stato ospite di Sky Calcio Unplugged."
-    },
-    {
-      "id": "bb15856aef92",
-      "title": "Amorim ha raggiunto il record di vittorie nelle prime 20 partite sulla panchina del Milan",
-      "url": "https://www.milannews.it/news/milan-ruben-amorim-record-vittorie-prime-20-partite-cesare-maldini-639179",
-      "source": "milannews.it",
-      "date": "2026-12-11T22:00:09+00:00",
-      "summary": "Ruben Amorim (13V, 3N, 4P) ha eguagliato il record di vittorie di un allenatore del Milan dopo le prime 20 panchine in rossonero tra tutte le competizioni (dal 1929/30): 13, come Cesare Maldini nella stagione 1972/73, Giuseppe Viani nel 1956/57 e Laj ..."
-    },
-    {
-      "id": "5f4045feedb3",
-      "title": "Udinese-Frosinone 2-3, colpaccio di Alvini in trasferta. La classifica aggiornata",
-      "url": "https://www.milannews.it/news/udinese-frosinone-2-3-colpaccio-alvini-trasferta-classifica-aggiornata-639249",
-      "source": "milannews.it",
-      "date": "2026-12-11T21:49:20+00:00",
-      "summary": "Partita davvero scoppiettante quella del Bluenergy Stadium."
-    },
-    {
-      "id": "47025d5e7ad2",
-      "title": "Elezione Figc, Abodi: \"Partita chiusa? Sfida si deciderà all'ultimo\"",
-      "url": "https://www.milannews.it/news/elezione-figc-abodi-partita-chiusa-sfida-decidera-639248",
-      "source": "milannews.it",
-      "date": "2026-12-11T21:40:49+00:00",
-      "summary": "(ANSA) - ROMA, 11 DIC - \"Partita chiusa? Queste sfide si decidono all'ultimo. L'urna ha delle caratteristiche diverse\"."
-    },
-    {
-      "id": "826733823d94",
-      "title": "Oltre il gol: per Camarda un po' troppi possessi persi, ma in area è 9 vero",
-      "url": "https://www.milannews.it/news/milan-camarda-statistiche-sunderland-gol-xg-possessi-persi-639139",
-      "source": "milannews.it",
-      "date": "2026-12-11T21:30:00+00:00",
-      "summary": "Si riportano di seguito le statistiche - curate da SofaScore - di Francesco Camarda in Milan-Sunderland, match nel quale ha siglato la rete del 3-0 rossonero.\n\nTIRI\n\nGol: 1\n\nGoal attesi (xG): 0."
-    },
-    {
-      "id": "07f553c00bb7",
-      "title": "M.Orlando non crede nel Milan: \"Non è ancora una squadra da alti livelli. A meno che...\"",
-      "url": "https://www.milannews.it/news/m-orlando-crede-milan-non-squadra-alti-livelli-che-639209",
-      "source": "milannews.it",
-      "date": "2026-12-11T21:20:40+00:00",
-      "summary": "L'ex giocatore Massimo Orlando è intervenuto alla radio di Tuttomercatoweb."
-    },
-    {
-      "id": "125f9a98be9f",
-      "title": "Pioli: \"CDK? Probabilmente gli facevo fare un lavoro difensivo superiore a quello che era nelle sue qualità\"",
-      "url": "https://www.milannews.it/news/pioli-cdk-lavoro-difensivo-superiore-qualita-639235",
-      "source": "milannews.it",
-      "date": "2026-12-11T21:10:04+00:00",
-      "summary": "Stefano Pioli, ultimo allenatore del Milan a vincere lo scudetto, è stato ospite di Sky Calcio Unplugged."
-    },
-    {
       "id": "5537636b8a0a",
-      "title": "PROBABILE FORMAZIONE - Verso Napoli-Milan: dubbi Gila e sostituzione Rabiot, Pavlovic c'è",
+      "title": "PROBABILE FORMAZIONE - Verso Napoli-Milan: dubbio sostituzione Rabiot, Gila convocato",
       "url": "https://www.milannews.it/news/napoli-milan-probabili-formazioni-dove-vederla-tv-arbitro-serie-a-639184",
       "source": "milannews.it",
-      "date": "2026-12-11T21:05:27+00:00",
+      "date": "2026-12-12T12:03:00+00:00",
       "summary": "Dopo l'importante vittoria in Europa League contro il Sunderland, il Milan di Ruben Amorim si rituffa sul campionato italiano per cercare la settima vittoria consecutiva tra tutte le competizioni."
     },
     {
-      "id": "1a2b952b43a1",
-      "title": "Mercato Milan, Bucciantini ha le idee chiare: \"A gennaio deve comprare solo dei titolari\"",
-      "url": "https://www.milannews.it/news/mercato-milan-bucciantini-idee-chiare-a-gennaio-titolari-639191",
-      "source": "milannews.it",
-      "date": "2026-12-11T21:01:07+00:00",
-      "summary": "In merito al mercato di gennaio del Milan, Marco Bucciantini, presente negli studi di Sky dopo la vittoria del Diavolo in Europa League contro il Sunderland, ha rilasciato queste parole: \"Aggiungere giocatori ti blocca le possibilità di f ..."
+      "id": "0f1cef7227b1",
+      "title": "Romano: Leipzig renewal or Milan move – Raum facing decision with offer on the table",
+      "url": "https://sempremilan.com/raum-decision-leipzig-renewal-milan-move",
+      "source": "sempremilan.com",
+      "date": "2026-12-12T12:00:00+00:00",
+      "summary": "David Raum will be offered a new deal by RB Leipzig, with AC Milan ready to pounce should he choose to leave the club. In the past few weeks leading up to the winter window, there has been a lot of talk that Milan want to sign a new left-back. Pervis Estupinan has not convinced […]\nThe post Romano: "
     },
     {
-      "id": "2214f34d8ac4",
-      "title": "Il brasiliano André non ha pace: perde in tribunale contro il Corinthians",
-      "url": "https://www.milannews.it/news/brasiliano-andre-pace-perde-tribunale-corinthians-639237",
+      "id": "eb918b97e75c",
+      "title": "Milan, problemi per Estupinan: lascia Milanello ad allenamento in corso",
+      "url": "https://www.milannews.it/news/milan-problemi-estupinan-lascia-milanello-allenamento-corso-639312",
       "source": "milannews.it",
-      "date": "2026-12-11T20:50:32+00:00",
-      "summary": "Ricordate André? Obiettivo concreto del Milan nella scorsa stagione, l'affare poi saltò per l'improvviso rifiuto del presidente ad un passo dalle firme definitive, con tutti i documenti già pronti."
+      "date": "2026-12-12T11:50:12+00:00",
+      "summary": "Novità da Milanello, in attesa della partenza della squadra da Malpensa e in attesa di capire se Mario Gila viaggerà verso Napoli con il resto della squadra."
     },
     {
-      "id": "adc5837b7a6c",
-      "title": "Ag. Allegri polemico: \"Quanto è stato pagato Ramos non c'entra niente con il suo valore\"",
-      "url": "https://www.milannews.it/news/branchini-agente-allegri-milan-goncalo-ramos-prezzo-valore-639169",
+      "id": "5d586eedb0dc",
+      "title": "Pioli: \"Col Milan è finita al momento giusto, purtroppo con troppi derby persi: è stato un punto sfavorevole per la mia eventuale continuità\"",
+      "url": "https://www.milannews.it/news/pioli-col-milan-finita-giusto-troppi-derby-persi-estato-punto-sfavorevole-eventuale-continuita-639241",
       "source": "milannews.it",
-      "date": "2026-12-11T20:40:00+00:00",
-      "summary": "L'agente di Massimiliano Allegri, l'avvocato Giovanni Branchini, questa mattina è stato intervistato da La Repubblica e tra i vari temi che ha toccato, ha parlato anche del Milan e di un singolo come  ..."
-    },
-    {
-      "id": "3e12e87392c7",
-      "title": "Pioli: \"Tonali ha fatto clic da solo. Gli è bastato staccare un attimino, essere acquistato a titolo definitivo dal Milan ed essere più libero\"",
-      "url": "https://www.milannews.it/news/pioli-tonali-clic-solo-bastato-staccare-attimino-acquistato-definitivo-milan-libero-639234",
-      "source": "milannews.it",
-      "date": "2026-12-11T20:30:11+00:00",
+      "date": "2026-12-12T11:48:14+00:00",
       "summary": "Stefano Pioli, ultimo allenatore del Milan a vincere lo scudetto, è stato ospite di Sky Calcio Unplugged."
     },
     {
-      "id": "ce56d2687b36",
-      "title": "Serie A Women, il programma della 9^ giornata: domani Milan-Fiorentina",
-      "url": "https://www.milannews.it/milan-femminile/serie-women-programma-9-giornata-domani-milan-fiorentina-639199",
+      "id": "18df10550b19",
+      "title": "Milan, a gennaio anche un difensore? Costacurta: \"Io farei qualcosa più avanti\"",
+      "url": "https://www.milannews.it/news/milan-gennaio-difensore-costacurta-io-avanti-639221",
       "source": "milannews.it",
-      "date": "2026-12-11T20:21:01+00:00",
-      "summary": "Il sito della FIGC riporta il programma della 9^ giornata della Serie A Women: \"Le splendide immagini della festa della Nazionale qualificata al Mondiale sul prato dello stadio ‘Erasmo Iacovone’ di Taranto sono nella mente di tutti."
+      "date": "2026-12-12T11:37:21+00:00",
+      "summary": "Intervenuto a Sky, Alessandro Costacurta ha rilasciato queste parole dopo Milan-Sunderland:\n\nSu Jashari-Modric: \"Io auguro a Jashari di non voler fare le cose che fa in campo Modrić. Anche perché è quasi inarrivabile."
     },
     {
-      "id": "20170066486a",
-      "title": "Marinozzi: \"Guardate Ramos in campo: va a destra, va a sinistra, dà un miliardo di indicazioni\"",
-      "url": "https://www.milannews.it/news/milan-andrea-marinozzi-goncalo-ramos-amorim-sunderland-639164",
-      "source": "milannews.it",
-      "date": "2026-12-11T20:10:08+00:00",
-      "summary": "Andrea Marinozzi, giornalista, si è così espresso a Cronache di Spogliatoio commentando la vittoria del Milan contro il Sunderland per 3-0: \"Milan benissimo, Milan forte, perché nel momento in cui Ruben Amorim ha iniziato a  ..."
+      "id": "48c2a3333633",
+      "title": "Ambrosini gives thoughts Amorim’s work, Milan’s Scudetto credentials and January needs",
+      "url": "https://sempremilan.com/ambrosini-amorim-milan-scudetto-january-needs",
+      "source": "sempremilan.com",
+      "date": "2026-12-12T11:30:00+00:00",
+      "summary": "Massimo Ambrosini has admitted to being impressed by Ruben Amorim’s AC Milan, and offered some advice ahead of January. Milan are on a bit of a roll at the moment, having won six straight across all competitions and seven of their last eight in the league. Not only that, but the Rossoneri have kept "
     },
     {
-      "id": "89e922ef8df5",
-      "title": "Marocchi ha le idee chiare su Camarda: \"Prima trova una squadra che lo fa giocare e meglio è. Non vorrei che...\"",
-      "url": "https://www.milannews.it/news/marocchi-idee-chiare-camarda-prima-trova-squadra-giocare-e-vorrei-che-639193",
+      "id": "976b04bc6c34",
+      "title": "Pensate che non succedeva da quasi tre anni che il Milan vincesse sei partite di fila",
+      "url": "https://www.milannews.it/news/milan-sei-vittorie-consecutive-ruben-amorim-stefano-pioli-2024-639180",
       "source": "milannews.it",
-      "date": "2026-12-11T20:00:49+00:00",
-      "summary": "Ai microfoni di Sky, l'ex giocatore Giancarlo Marocchi ha commentato così la vittoria del Milan contro il Sunderland: \"Meriti del Milan o demeriti del Sunderland? 90% meriti del Milan."
+      "date": "2026-12-12T11:25:49+00:00",
+      "summary": "Il Milan ha vinto sei partite di fila tra tutte le competizioni per la prima volta da marzo-aprile 2024 (sette in quel caso con Stefano Pioli in panchina). Lo riporta Opta."
+    },
+    {
+      "id": "66709b8e3a34",
+      "title": "Jorge Mendes books meetings with Milan and Juventus ahead of January window",
+      "url": "https://football-italia.net/jorge-mendes-meeting-juventus-milan-january/",
+      "source": "football-italia.net",
+      "date": "2026-12-12T11:14:32+00:00",
+      "summary": "TMW reports that Jorge Mendes is expected to meet with Milan and Juventus next week..."
+    },
+    {
+      "id": "17e398792feb",
+      "title": "Bucciantini esalta Hutchinson per l'assist a Camarda \"Ha fatto la giocata più bella che potesse fare\"",
+      "url": "https://www.milannews.it/news/gol-camarda-bucciantini-esalta-hutchinson-assist-ha-giocata-bella-potesse-fare-639190",
+      "source": "milannews.it",
+      "date": "2026-12-12T11:12:13+00:00",
+      "summary": "Intervenuto a Sky dopo Milan-Sunderland, Marco Bucciantini ha parlato così dell'eredità al Milan di Luka Modric: \"Questi giocatori, anzi questi miti, perchè sono miti, non sono giocatori normali, sono miti."
+    },
+    {
+      "id": "9de94d50d36b",
+      "title": "Europa League, Endrick potrebbe giocare già a gennaio? Le regole della lista UEFA",
+      "url": "https://www.milannews.it/primo-piano/europa-league-endrick-giocare-gennaio-regole-lista-uefa-639198",
+      "source": "milannews.it",
+      "date": "2026-12-12T11:00:00+00:00",
+      "summary": "Il 3-0 di San Siro contro il Sunderland ha dato al Milan non solo nuovo slancio per provare a chiudere al meglio il 2026 tra Napoli e Como, ma anche più respiro ad una classifica di Europa League che fino a qualche tempo fa era davvero brutta."
+    },
+    {
+      "id": "21725ffb9e39",
+      "title": "GdS: Camarda’s destiny unchanged – loan still planned with Krösche meeting imminent",
+      "url": "https://sempremilan.com/camarda-loan-still-planned-krosche-meeting",
+      "source": "sempremilan.com",
+      "date": "2026-12-12T11:00:00+00:00",
+      "summary": "Francesco Camarda got his dream moment on Thursday night, but it seems that it will not change AC Milan’s plans for his immediate future. Who knows how many times that Camarda has pictured his first Milan goal in his mind. What is certain is that he didn’t sleep on Thursday night after getting an ea"
+    },
+    {
+      "id": "50317d2e7c4d",
+      "title": "Ambrosini sul Milan: \"Non mi aspettavo questa crescita, Amorim ha tanti meriti. A gennaio servono...\"",
+      "url": "https://www.milannews.it/gli-ex/ambrosini-milan-non-aspettavo-crescita-amorim-tanti-meriti-gennaio-servono-639275",
+      "source": "milannews.it",
+      "date": "2026-12-12T10:48:43+00:00",
+      "summary": "Intervistato dalla Gazzetta dello Sport, l'ex rossonero Massimo Ambrosini ha commentato così la crescita del Milan di Ruben Amorim: \"Se mi aspettavo questa crescita dopo le difficoltà di inizio autunno? Così sinceramente ..."
+    },
+    {
+      "id": "4443d78e9fc8",
+      "title": "Bertolacci racconta: \"Di Berlusconi posso solo parlar bene. Li Yonghong? Mai visto, l'organizzazione non esisteva\"",
+      "url": "https://www.milannews.it/gli-ex/bertolacci-racconta-di-berlusconi-posso-parlar-bene-yonghong-visto-organizzazione-esisteva-639265",
+      "source": "milannews.it",
+      "date": "2026-12-12T10:36:57+00:00",
+      "summary": "Andrea Bertolacci, ex centrocampista del Milan, ha commentato così alla Gazzetta dello Sport la sua esperienza al Milan: \"Avevo chiuso una grande annata, ero in Nazionale, mi volevano in molti."
+    },
+    {
+      "id": "6908a2b7f6f8",
+      "title": "Moretto: Milan open to Estupinan sale – Mendes working on Premier League move",
+      "url": "https://sempremilan.com/milan-open-estupinan-sale-premier-league",
+      "source": "sempremilan.com",
+      "date": "2026-12-12T10:30:00+00:00",
+      "summary": "AC Milan seem open to offloading Pervis Estupinan once the window opens in a few weeks, Matteo Moretto reports. In the summer, it seemed as though Estupinan was all set to reunite with his former coach at Villarreal, Unai Emery. A deal with Aston Villa motored towards completion, until the new head "
+    },
+    {
+      "id": "9c8307957024",
+      "title": "Da Napoli, Chiariello: \"Che Hojlund zittisca Amorim, che non ha creduto in lui quando stava al Manchester\"",
+      "url": "https://www.milannews.it/news/napoli-milan-umberto-chiariello-rasmus-hojlund-ruben-amorim-allegri-639281",
+      "source": "milannews.it",
+      "date": "2026-12-12T10:23:12+00:00",
+      "summary": "Umberto Chiariello, giornalista di fede napoletana, si è così espresso a Radio Napoli Centrale su Hojlund e la sfida contro il Milan del suo ex allenatore Ruben Amorim: \"Come si alimenta la speranza? Battendo il Milan, che vie ..."
+    },
+    {
+      "id": "7318ad2f89d8",
+      "title": "Romano su Raum: \"Il Lipsia gli ha offerto il rinnovo, ora tocca a lui decidere cosa fare. Il Milan si è informato\"",
+      "url": "https://www.milannews.it/calciomercato-milan/romano-raum-il-lipsia-offerto-rinnovo-tocca-decidere-fare-milan-informato-639257",
+      "source": "milannews.it",
+      "date": "2026-12-12T10:12:14+00:00",
+      "summary": "Fabrizio Romano, intervenuto sul suo canale YouTube, ha fatto il punto su un nome accostato spesso al Milan nelle ultime settimane, cioè  quello di David Raum, terzino sinistro del Lipsia: \"Si è parlato tanto di lui in Germani ..."
+    },
+    {
+      "id": "04bce7159c12",
+      "title": "Milan Femminile, oggi alle 12.30 la sfida contro la Fiorentina. Le parole di mister Bruzzano",
+      "url": "https://www.milannews.it/milan-femminile/milan-femminile-12-30-sfida-fiorentina-parole-mister-bruzzano-639228",
+      "source": "milannews.it",
+      "date": "2026-12-12T10:00:57+00:00",
+      "summary": "Oggi il Milan Femminile scendeà in campo all 12.30 al PUMA House of Football contro la Fiorentina nella sfida valida per la 9^ giornata di Serie A Women."
+    },
+    {
+      "id": "fc8d1ea5c1c8",
+      "title": "CorSport: Amorim faces big Gila decision before Napoli trip – the latest",
+      "url": "https://sempremilan.com/amorim-gila-decision-napoli-trip-latest",
+      "source": "sempremilan.com",
+      "date": "2026-12-12T10:00:00+00:00",
+      "summary": "AC Milan will continue preparations for the trip to face Napoli at Milanello today, with Ruben Amorim having a big call to make. After Thursday’s impressive and important Europa League victory against Sunderland – one which effectively sealed a play-off spot and boosted the top eight hopes – Milan a"
+    },
+    {
+      "id": "755b2087dec1",
+      "title": "Milan, Hutchinson punta al riscatto: i buoni rapporti tra Cardinale e il patron del Forest potrebbero agevolare la sua permanenza",
+      "url": "https://www.milannews.it/calciomercato-milan/milan-hutchinson-punta-riscatto-buoni-rapporti-cardinale-patron-forest-potrebbero-agevolare-permanen-639262",
+      "source": "milannews.it",
+      "date": "2026-12-12T09:46:26+00:00",
+      "summary": "Dopo una prima parte di stagione in cui è stato un po' un oggetto misterioso, ora Omari Hutchinson si sta ritagliando uno spazio sempre più importante nel Milan di Ruben Amorim."
+    },
+    {
+      "id": "474a05bde0ec",
+      "title": "Primavera, alle 11 Sassuolo-Milan: le formazioni ufficiali",
+      "url": "https://www.milannews.it/la-primavera/primavera-11-sassuolo-milan-formazioni-ufficiali-639268",
+      "source": "milannews.it",
+      "date": "2026-12-12T09:34:21+00:00",
+      "summary": "Alle 11 la Primavera del Milan di mister Giovanni Renna scenderà in campo in casa del Sassuolo nella sfida valida per la 14^ giornata di campionato."
+    },
+    {
+      "id": "6083fe22446d",
+      "title": "Scudetto win, Maldini, Zlatan anecdotes, Leao and more: Pioli reveals all on time at Milan",
+      "url": "https://sempremilan.com/scudetto-maldini-zlatan-leao-pioli-milan",
+      "source": "sempremilan.com",
+      "date": "2026-12-12T09:30:00+00:00",
+      "summary": "Stefano Pioli has spoken at length about his time at AC Milan, including the Scudetto run and some of the key figures he worked with. Despite having arrived amid scepticism and even protests from fans, Pioli is among the coaches that have left an undeniable mark on Milan’s history. He led the club t"
+    },
+    {
+      "id": "99aefc5570a3",
+      "title": "Milan, Endrick solo a titolo definitivo: ecco perchè. Tresoldi non rientra al momento nei piani del Diavolo",
+      "url": "https://www.milannews.it/calciomercato-milan/milan-endrick-definitivo-perche-tresoldi-rientra-piani-diavolo-639261",
+      "source": "milannews.it",
+      "date": "2026-12-12T09:22:48+00:00",
+      "summary": "L'edizione odierna di Tuttosport fa il punto sul mercato di gennaio del Milan che punta a fare un grande colpo in attacco."
+    },
+    {
+      "id": "fad27902beb5",
+      "title": "Paura per Bisseck: alle 4 di notte incidente in Lamborghini. La ricostruzione",
+      "url": "https://www.milannews.it/news/inter-incidente-stradale-yann-bisseck-lamborghini-milano-639264",
+      "source": "milannews.it",
+      "date": "2026-12-12T09:10:03+00:00",
+      "summary": "L'ANSA ha diffuso una nota su quanto accaduto nella notte a Milano a Yann Bisseck, difensore dell'Inter, vittima di un incidente stradale nella notte a Milano a bordo della sua Lamborghini Urus: \"Per lui nulla di grave, a parte molto spa ..."
+    },
+    {
+      "id": "8986828c33d8",
+      "title": "Milan, il primo gol non cambia il suo futuro: Camarda verso un altro prestito",
+      "url": "https://www.milannews.it/primo-piano/milan-gol-cambia-futuro-camarda-prestito-639263",
+      "source": "milannews.it",
+      "date": "2026-12-12T09:00:25+00:00",
+      "summary": "A Casa Milan, a Milanello e tra i tifosi milanisti c'è ancora grande euforia per il primo gol in rossonero segnato da Francesco Camarda giovedì contro il Sunderland."
+    },
+    {
+      "id": "e17e90f99db7",
+      "title": "GdS: ‘A Scudetto-worthy Ramos’ – why Milan’s club-record signing is changing perceptions",
+      "url": "https://sempremilan.com/scudetto-worthy-ramos-changing-perceptions",
+      "source": "sempremilan.com",
+      "date": "2026-12-12T09:00:00+00:00",
+      "summary": "Goncalo Ramos got back on the scoresheet in Thursday’s win over Sunderland, and he did so after starting in a new role. La Gazzetta dello Sport (seen below) write that the recent period for Milan has been full of fortunate contradictions. For example, against Parma the injured Adrien Rabiot came off"
+    },
+    {
+      "id": "71cb2dc0d35f",
+      "title": "Futuro Endrick: il ritorno di Rodrygo potrebbe chiudere ulteriormente gli spazi al brasiliano al Real Madrid",
+      "url": "https://www.milannews.it/rassegna-stampa/endrick-ritorno-rodrygo-chiudere-ulteriormente-spazi-brasiliano-real-madrid-639260",
+      "source": "milannews.it",
+      "date": "2026-12-12T08:47:33+00:00",
+      "summary": "Il nome di Endrick continua ad essere in cima alla lista del Milan per gennaio, ma per ora la questione non si sblocca: il Diavolo lo vuole fortemente e gli agenti del brasiliano sono in pressing sul Real Madrid per convincerlo a cederlo, ma Jos&eacu ..."
+    },
+    {
+      "id": "4a82fff39022",
+      "title": "Pioli: \"Rabiot probabilmente è il centrocampista migliore del campionato\"",
+      "url": "https://www.milannews.it/news/pioli-rabiot-centrocampista-migliore-campionato-639240",
+      "source": "milannews.it",
+      "date": "2026-12-12T08:35:30+00:00",
+      "summary": "Stefano Pioli, ultimo allenatore del Milan a vincere lo scudetto, è stato ospite di Sky Calcio Unplugged."
+    },
+    {
+      "id": "83fd0926e18a",
+      "title": "Il QS titola sul Milan: \"Prodigio Camarda. Il dubbio del Diavolo\"",
+      "url": "https://www.milannews.it/rassegna-stampa/qs-titola-milan-prodigio-camarda-dubbio-diavolo-639259",
+      "source": "milannews.it",
+      "date": "2026-12-12T08:23:38+00:00",
+      "summary": "Il Quotidiano Sportivo in edicola oggi titola così sul Milan: \"Prodigio Camarda. Il dubbio del Diavolo\"."
     },
     {
       "id": "18eda312037a",
@@ -152,22 +232,6 @@
       "source": "football-italia.net",
       "date": "2026-12-11T19:58:56+00:00",
       "summary": "Rúben Amorim described Milan’s 3-0 win over Sunderland as a “perfect night”, and spoke frankly..."
-    },
-    {
-      "id": "8daac5e76017",
-      "title": "Pioli: \"A Leao è mancata l’ossessione per continuare a crescere. Se viene criticato pubblicamente, soffre. Andava tutelato di più\"",
-      "url": "https://www.milannews.it/news/pioli-a-rafa-mancata-l-ossessione-continuare-crescere-viene-criticato-pubblicamente-soffre-andava-tu-639233",
-      "source": "milannews.it",
-      "date": "2026-12-11T19:50:20+00:00",
-      "summary": "Stefano Pioli, ultimo allenatore del Milan a vincere lo scudetto, è stato ospite di Sky Calcio Unplugged."
-    },
-    {
-      "id": "f88ddce4baf9",
-      "title": "Quote risultato esatto Napoli Milan",
-      "url": "https://www.milannews.it/scommesse/pronostici/quote-risultato-esatto-napoli-milan-639064",
-      "source": "milannews.it",
-      "date": "2026-12-11T19:45:00+00:00",
-      "summary": "Dopo il giovedì di coppa, il Milan si rituffa sul campionato dove lo attende una trasferta complicata a Napoli. Partita non banale per i rossoneri, che potrebbero decidere le sorti del loro ex tecnico Massimiliano Allegri."
     },
     {
       "id": "ebbe87187f45",
@@ -314,68 +378,12 @@
       "summary": "AC Milan recorded their first home Europa League win of 2026-27 last night, sweeping aside Sunderland 3-0 at San Siro. The match was effectively decided within 40 minutes as Goncalo Ramos scored from distance, Ardon Jashari slotted in to double the advantage and Francesco Camarda got his dream first"
     },
     {
-      "id": "42a516420141",
-      "title": "CM: Three factors at play as Milan’s temptation to sign Hutchinson permanently grows",
-      "url": "https://sempremilan.com/three-factors-milan-hutchinson-permanently",
-      "source": "sempremilan.com",
-      "date": "2026-12-11T12:00:00+00:00",
-      "summary": "Omari Hutchinson delivered another positive performance for AC Milan, who are now beginning to think about a permanent signing. Calciomercato.com write that Hutchinson may have taken some time to get going, but like a fine diesel engine he is now purring. His match-winning display against Olympiacos"
-    },
-    {
-      "id": "29327e44a26a",
-      "title": "Top eight hopes grow: Milan’s updated Europa League picture after Sunderland win",
-      "url": "https://sempremilan.com/milan-europa-league-picture-after-sunderland",
-      "source": "sempremilan.com",
-      "date": "2026-12-11T11:30:00+00:00",
-      "summary": "AC Milan moved into the top half of the Europa League table with the win over Sunderland, but where can they now finish? Milan knew the equation going into last night’s match at San Siro, with three games left. The Rossoneri were aware that nine points were required to even have a shot at finishing "
-    },
-    {
       "id": "7d6e9b735b78",
       "title": "Updated UEFA Coefficient Ranking: Italy overtake England, close in on extra Champions League spot",
       "url": "https://football-italia.net/updated-uefa-coefficient-ranking-italy-england/",
       "source": "football-italia.net",
       "date": "2026-12-11T11:07:14+00:00",
       "summary": "Juventus, Milan and Atalanta’s European victories on Thursday allowed Italy to climb to third in..."
-    },
-    {
-      "id": "86fc2202b576",
-      "title": "Several stars and nobody below a 6: Player ratings for Milan-Sunderland from Italian papers",
-      "url": "https://sempremilan.com/player-ratings-milan-3-0-sunderland-papers-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-12-11T11:00:00+00:00",
-      "summary": "AC Milan made it six wins on the bounce across all competitions as they beat Sunderland 3-0 at San Siro in the Europa League. The damage was done in the first half. Goncalo Ramos got the scoring started with a beauty form 25 yards, then Ardon Jashari and Francesco Camarda – his first for the […]\nThe"
-    },
-    {
-      "id": "0674c2f38a5a",
-      "title": "Le Bris reflects on Sunderland’s loss to ‘really strong’ and ‘well-coached’ Milan: “Reality is reality”",
-      "url": "https://sempremilan.com/le-bris-sunderland-really-strong-milan",
-      "source": "sempremilan.com",
-      "date": "2026-12-11T10:30:00+00:00",
-      "summary": "Sunderland manager Regis Le Bris has admitted that his side were just not at the races against AC Milan in their 3-0 defeat. There were reportedly as many as 20,000 fans who travelled over to Italy to back Sunderland in their first ever game at San Siro, and they were buoyed by the fact that […]\nThe"
-    },
-    {
-      "id": "14c1e15ce61c",
-      "title": "Giornale: The gamble pays off – why Amorim’s two-striker intuition gives a new solution",
-      "url": "https://sempremilan.com/amorim-two-striker-solution-pays-off",
-      "source": "sempremilan.com",
-      "date": "2026-12-11T10:00:00+00:00",
-      "summary": "Ruben Amorim’s surprise move for the Sunderland game was playing Goncalo Ramos and Francesco Camarda together, and it paid off. As this morning’s edition of Il Giornale (via MilanNews) recalls, it was leaked in the hours leading up to the Europa League match that Amorim might go with the ‘double nin"
-    },
-    {
-      "id": "c72de9e3daa2",
-      "title": "GdS: ‘The real Milan’ – how Sunderland were swept aside by Amorim’s ‘alternative solutions’",
-      "url": "https://sempremilan.com/how-sunderland-swept-aside-milan-amorim",
-      "source": "sempremilan.com",
-      "date": "2026-12-11T09:30:00+00:00",
-      "summary": "AC Milan swept aside Sunderland in the Europa League last night, as Ruben Amorim got encouraging signs from the depth options. La Gazzetta dello Sport (seen below) begin their analysis this morning by writing that when alternative solutions to an already functional system yield immediate benefits, i"
-    },
-    {
-      "id": "af2e8318907a",
-      "title": "Gallery: ‘Camarda sheds some tears’, ‘Milan train gathering steam’ – Today’s front pages in Italy",
-      "url": "https://sempremilan.com/front-pages-11-december-milan-3-0-sunderland",
-      "source": "sempremilan.com",
-      "date": "2026-12-11T09:00:00+00:00",
-      "summary": "AC Milan took another big step towards reaching the knockout stages of the Europa League as they beat Sunderland 3-0 at San Siro.  The scoring began in the opening 15 minutes with a wonderful strike from Goncalo Ramos from distance. Then, Ardon Jashari doubled the advantage just over 10 minutes befo"
     },
     {
       "id": "d2bfe6c0f3ef",
@@ -472,14 +480,6 @@
       "source": "football-italia.net",
       "date": "2026-12-10T15:59:35+00:00",
       "summary": "Three Serie A sides will be in European action on Thursday evening, but the Europa..."
-    },
-    {
-      "id": "ace155c6a72c",
-      "title": "Live: Sunderland fans in Milan – pictures and videos",
-      "url": "https://football-italia.net/live-sunderland-fans-in-milan-picts-and-videos/",
-      "source": "football-italia.net",
-      "date": "2026-12-10T11:55:24+00:00",
-      "summary": "More than 12,000 Sunderland supporters have travelled to Milan for tonight’s Europa League clash. Football..."
     }
   ]
 }
