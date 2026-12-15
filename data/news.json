@@ -1,21 +1,357 @@
 {
-  "lastUpdated": "2026-12-14T09:20:27.647300+00:00",
+  "lastUpdated": "2026-12-15T07:18:50.407731+00:00",
   "articles": [
     {
-      "id": "806cd3f2f3e2",
-      "title": "Rocchi: \"Giusto annullare il gol a Soulè, il Var ha salvato l'arbitro\"",
-      "url": "https://www.milannews.it/news/rocchi-giusto-annullare-gol-soule-var-salva-arbitro-639481",
+      "id": "7b6247be1ab0",
+      "title": "Adriano Galliani nuovo Presidente FIGC: le prime pagine dei quotidiani",
+      "url": "https://www.milannews.it/rassegna-stampa/adriano-galliani-presidente-figc-prime-pagine-quotidiani-malago-639587",
       "source": "milannews.it",
-      "date": "2026-12-14T09:18:29+00:00",
-      "summary": "(ANSA) - ROMA, 14 DIC - \"Giusto annullare il gol di Soulé. Decisione corretta\"."
+      "date": "2026-12-15T07:10:00+00:00",
+      "summary": "La grande notizia della giornata di ieri è stata senza dubbio l'elezione di Adriano Galliani come nuovo Presidente della FIGC."
     },
     {
-      "id": "52e6941d16bd",
-      "title": "Real Madrid, Mourinho si lamenta: \"Se non gioca Endrick deve andarsene, se non gioca Pitarch deve andarsene. Qui è sempre così...\"",
-      "url": "https://www.milannews.it/news/real-madrid-mourinho-lamenta-se-gioca-endrick-andarsene-gioca-pitarch-andarsene-cosi-639479",
+      "id": "ed838ba1a891",
+      "title": "Oggi inizia ufficialmente il mandato di Krosche: i primi grandi obiettivi sono due",
+      "url": "https://www.milannews.it/primo-piano/markus-krosche-milan-mandato-obiettivi-mercato-rinnovi-rabiot-639586",
       "source": "milannews.it",
-      "date": "2026-12-14T09:00:30+00:00",
-      "summary": "Dopo il successo per 5-0 del suo Real Madrid contro l'Osasuna, José Mourinho, che nel finale ha messo in campo sia Endrick che il giovane centrocampista classe 2007 Thiago Pitarch, ha dichiarato: \"Ho quattro giocatori a centrocampo, q ..."
+      "date": "2026-12-15T07:00:00+00:00",
+      "summary": "È il 15 dicembre e il Milan ha ufficialmente il suo nuovo CEO of Football."
+    },
+    {
+      "id": "7cd4cf0f1547",
+      "title": "Partite in TV oggi, martedì 15 dicembre: spazio alle Coppe con Italia, Spagna e Inghilterra",
+      "url": "https://www.milannews.it/news/partite-oggi-in-tv-martedi-15-dicembre-2026-coppa-italia-copa-del-rey-639562",
+      "source": "milannews.it",
+      "date": "2026-12-15T06:50:03+00:00",
+      "summary": "Si riporta di seguito \n\nPARTITE OGGI IN TV: COPPA ITALIA\n\n21:00 BOLOGNA - PALERMO (Italia 1)\n\nPARTITE OGGI IN TV: COPA DEL REY\n\n19:00 EUROPA - MÁLAGA (DAZN)\n\n19:00 ZAMORA - REAL BETIS (DAZN)\n\n21:00 ANTEQUERA - VILLARREAL (DAZN ..."
+    },
+    {
+      "id": "acb6bdb99497",
+      "title": "Alle 9:30 è convocata l'Assemblea dei soci del Milan: l'ordine del giorno",
+      "url": "https://www.milannews.it/news/assemblea-ordinaria-soci-milan-15-dicembre-2026-ordine-del-giorno-639559",
+      "source": "milannews.it",
+      "date": "2026-12-15T06:40:32+00:00",
+      "summary": "Si terrà l'Assemblea ordinaria dei soci di Associazione Calcio Milan S.p."
+    },
+    {
+      "id": "fb74f9119252",
+      "title": "Inizia ufficialmente il lavoro di Krosche nel Milan: da oggi è operativo come CEO of Football",
+      "url": "https://www.milannews.it/news/inizia-ufficialmente-lavoro-krosche-milan-operativo-ceo-of-football-639560",
+      "source": "milannews.it",
+      "date": "2026-12-15T06:30:36+00:00",
+      "summary": "Lo scorso 1 dicembre il Milan ha annunciato l'arrivo in società di Markus Krosche: \"AC Milan comunica la nomina di Markus Krösche come CEO of Football, inserendo nella propria struttura dirigenziale un manager di caratura interna ..."
+    },
+    {
+      "id": "16c3eb71acf2",
+      "title": "Amorim concede un giorno di riposo ai suoi. Da domani si pensa al Como",
+      "url": "https://www.milannews.it/news/amorim-concede-riposo-suoi-domani-pensa-como-639561",
+      "source": "milannews.it",
+      "date": "2026-12-15T06:20:51+00:00",
+      "summary": "Dopo il pareggio di Napoli, il Milan ha sostenuto subito un allenamento di scarico a Milanello. Oggi, però, non è prevista alcuna seduta: i lavori verso la sfida al Como di sabato riprenderanno domani."
+    },
+    {
+      "id": "9c7b395dbdac",
+      "title": "Prossimo turno Serie A: l'ultima del 2026 è per cuori forti. Già dal venerdì",
+      "url": "https://www.milannews.it/news/programma-16esima-giornata-serie-a-orari-tv-milan-como-639558",
+      "source": "milannews.it",
+      "date": "2026-12-15T06:10:46+00:00",
+      "summary": "Si riporta di seguito il programma completo della 16ª giornata di Serie A, ultimo turno del 2026: date, orari e programmazione TV di Milan-Como, Roma-Juventus e tutte le gare."
+    },
+    {
+      "id": "0c5c69374db9",
+      "title": "Classifica Serie A dopo 15 giornate: Lazio in fuga, Milan e Inter inseguono, crollo Juve e Napoli",
+      "url": "https://www.milannews.it/news/classifica-serie-a-dopo-15-giornate-lazio-fuga-milan-inter-inseguono-639557",
+      "source": "milannews.it",
+      "date": "2026-12-15T06:00:33+00:00",
+      "summary": "Si riporta di seguito la classifica completa della Serie A dopo 15 giornate: Lazio capolista a 39 punti, Milan e Inter appaiate a quota 34, attardate Juventus e Napoli."
+    },
+    {
+      "id": "eddd8ebada7d",
+      "title": "TOP NEWS del 14 dicembre - Galliani Presidente FIGC, le ultime su Endrick e la nuova classifica aggiornata",
+      "url": "https://www.milannews.it/news/top-news-14-dicembre-639579",
+      "source": "milannews.it",
+      "date": "2026-12-15T00:00:00+00:00",
+      "summary": "Notizie, curiosità, le voci dei protagonisti rossoneri. Di seguito le notizie più importanti di lunedì 14 dicembre 2026: \n\nGalliani nuovo presidente della FIGC."
+    },
+    {
+      "id": "f0d2f6c11d0d",
+      "title": "Marchegiani onesto: \"Ramos si mette tanto a disposizione della squadra, ma lo fa in delle zone del campo dove non serve tanto\"",
+      "url": "https://www.milannews.it/news/marchegiani-onesto-ramos-mette-disposizione-squadra-zone-campo-serve-tanto-639582",
+      "source": "milannews.it",
+      "date": "2026-12-14T23:50:00+00:00",
+      "summary": "Dopo il pareggio del Milan a Napoli, Luca Marchegiani ha parlato così di Gonçalo Ramos al Club di Sky Sport."
+    },
+    {
+      "id": "3affe97b60bc",
+      "title": "Galliani: \"Troveremo formule premiali per far giocare più giovani italiani\"",
+      "url": "https://www.milannews.it/news/galliani-troviamo-formule-premiali-far-giocare-giovani-italiani-639581",
+      "source": "milannews.it",
+      "date": "2026-12-14T23:40:00+00:00",
+      "summary": "(ANSA) - ROMA, 14 DIC - \"Una delle priorità del calcio, attraverso meccanismi premiali è quella di far giocare di più i giovani italiani\"."
+    },
+    {
+      "id": "213c8c9c22dc",
+      "title": "Como, il Presidente Suwarso è sicuro: \"Siamo un piccolo Barcellona in Serie A\"",
+      "url": "https://www.milannews.it/l-avversario/suwarso-como-piccolo-barcellona-orgoglioso-639578",
+      "source": "milannews.it",
+      "date": "2026-12-14T23:30:10+00:00",
+      "summary": "(ANSA) - ROMAT, 15 DIC - \"Il Como è un piccolo Barcellona? Sono molto orgoglioso, siamo come un Barcellino."
+    },
+    {
+      "id": "efe1d8c73033",
+      "title": "Golden Boy Absolute Best 2026, vince Cubarsì del Barcellona",
+      "url": "https://www.milannews.it/dall-estero/premi-cubarsi-vince-golden-boy-2026-spettacolare-639575",
+      "source": "milannews.it",
+      "date": "2026-12-14T23:20:49+00:00",
+      "summary": "(ANSA) - TORINO, 14 DIC - Il giocatore del Barcellona Pau Cubarsì è stato eletto Golden Boy Absolute Best 2026, il premio calcistico istituito da Tuttosport nel 2003 e assegnato ogni anno al miglior calciatore Under 21 militante nella m ..."
+    },
+    {
+      "id": "ef5eb334a1cd",
+      "title": "Ravezzani analizza: “Pareggio di Napoli dimostra la solidità del Milan, Napoli è sempre un campo difficile”",
+      "url": "https://www.milannews.it/news/ravezzani-analizza-pareggio-napoli-dimostra-solidita-milan-napoli-campo-difficile-639548",
+      "source": "milannews.it",
+      "date": "2026-12-14T23:10:41+00:00",
+      "summary": "Nel suo canale YouTube, il giornalista Fabio Ravezzani ha commentato la partita andata in scena domenica sera al Maradona tra Napoli e Milan terminata 1-1. Queste le sue parole."
+    },
+    {
+      "id": "b61726d0d379",
+      "title": "La verità confessata da Amorim. Ultimo sforzo: poi mercato. Endrick è un obiettivo concreto. Oggi parte ufficialmente Krosche",
+      "url": "https://www.milannews.it/editoriale/verita-confessata-amorim-sforzo-mercato-endrick-obiettivo-concreto-ufficialmente-krosche-639571",
+      "source": "milannews.it",
+      "date": "2026-12-14T23:00:06+00:00",
+      "summary": "Ci è piaciuto molto il discorso di Ruben Amorim dopo il pareggio contro il Napoli."
+    },
+    {
+      "id": "3d3edb2bf014",
+      "title": "Milan, è un attacco da record: solo Barça e Inter come i rossoneri",
+      "url": "https://www.milannews.it/news/milan-attacco-record-barca-inter-rossoneri-639580",
+      "source": "milannews.it",
+      "date": "2026-12-14T22:50:16+00:00",
+      "summary": "Come riportato da Opta, un curioso dato accomuna Milan, Inter e Barcellona."
+    },
+    {
+      "id": "40f488095293",
+      "title": "Marotta ammette: \"Posso aiutare il calcio anche stando fuori dal consiglio federale\"",
+      "url": "https://www.milannews.it/l-avversario/marotta-posso-aiutare-calcio-federale-639577",
+      "source": "milannews.it",
+      "date": "2026-12-14T22:40:03+00:00",
+      "summary": "(ANSA) - ROMA, 14 DIC - \"Essere o no nel Consiglio Federale, l'importante è dare un contributo; si può dare un contributo alla causa del movimento anche senza essere nel consiglio\"."
+    },
+    {
+      "id": "7763c3709cc5",
+      "title": "Endrick-Milan, il brasiliano spinge per l'Italia, vuole giocare: col Madrid nemmeno 50 presenze ufficiali",
+      "url": "https://www.milannews.it/news/endrick-milan-brasiliano-spinge-italia-vuole-giocare-madrid-50-presenze-ufficiali-639576",
+      "source": "milannews.it",
+      "date": "2026-12-14T22:30:30+00:00",
+      "summary": "E' destinata a diventare una telenovela del mercato invernale di gennaio. Quello tra Endrick e il Real Madrid si appresta ad essere un braccio di ferro."
+    },
+    {
+      "id": "71181034eef0",
+      "title": "Pellegatti sicuro: “Pareggio che ci dice che il Milan è una squadra quadrata, condivido le parole di Amorim”",
+      "url": "https://www.milannews.it/news/pellegatti-sicuro-pareggio-milan-squadra-quadrata-condivido-parole-amorim-639546",
+      "source": "milannews.it",
+      "date": "2026-12-14T22:20:22+00:00",
+      "summary": "Nel suo canale YouTube, Carlo Pellegatti ha commentato e analizzato il match di domenica sera tra Napoli e Milan. Queste le sue parole."
+    },
+    {
+      "id": "5256e68fffe0",
+      "title": "Ravezzani fa notare: “Pareggi di Milan e Inter giudicati diversamente? Partono da due basi completamente diverse”",
+      "url": "https://www.milannews.it/news/ravezzani-notare-pareggi-milan-inter-giudicati-diversamente-partono-basi-completamente-diverse-639552",
+      "source": "milannews.it",
+      "date": "2026-12-14T22:10:54+00:00",
+      "summary": "Nel suo canale YouTube, il giornalista Fabio Ravezzani ha commentato la partita andata in scena domenica sera al Maradona tra Napoli e Milan terminata 1-1 e l’ha paragonata al pareggio tra Inter e Torino. Queste le sue parole."
+    },
+    {
+      "id": "aba2d931bd82",
+      "title": "Napoli 1-1 AC Milan: Five things we learned – Ramos, Ruben and too much respect",
+      "url": "https://sempremilan.com/napoli-1-1-ac-milan-five-things-we-learned",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T19:00:00+00:00",
+      "summary": "AC Milan and Napoli played out a 1-1 draw at the Stadio Diego Armando Maradona on Sunday night, ending the six-match winning run. After a goalless opening 45 minutes, Christian Pulisic got the opening goal within a minute of the start of the second half after a well-taken volley, but Scott McTominay"
+    },
+    {
+      "id": "3a996622369e",
+      "title": "Acerbi announces retirement at age 38: ‘Time has come to say goodbye’",
+      "url": "https://football-italia.net/acerbi-announces-retirement-at-age-38/",
+      "source": "football-italia.net",
+      "date": "2026-12-14T18:45:42+00:00",
+      "summary": "Former Italy, Inter, Lazio, Milan and Sassuolo defender Francesco Acerbi has announced his retirement from..."
+    },
+    {
+      "id": "98d6f79ce844",
+      "title": "FootyHeadlines: Leak of AC Milan’s 2027-28 PUMA away shirt emerges – photos",
+      "url": "https://sempremilan.com/milan-2027-28-puma-away-shirt-leak",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T18:20:00+00:00",
+      "summary": "More information has emerged regarding how AC Milan’s away kit for the upcoming 2027-28 should look, a report claims. According to Footy Headlines, the away shirt for next season will be ‘a tribute to arguably the most iconic away shirt design in the club’s history’, one that has been used several t"
+    },
+    {
+      "id": "ced33820303e",
+      "title": "Official: Adriano Galliani elected as new FIGC president – his ‘Two-Year Sprint’ vision",
+      "url": "https://sempremilan.com/official-galliani-elected-figc-president-vision",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T17:40:00+00:00",
+      "summary": "Adriano Galliani has landed the top job in Italian football, it has been announced this afternoon, winning the election. There were reports in May suggesting that Galliani might actually return to Milan to replace Giorgio Furlani as the CEO, or to take some kind of role within the management, but ul"
+    },
+    {
+      "id": "fe86352bc36a",
+      "title": "Forwards stand out for good and bad reasons: Fan player ratings for Napoli 1-1 AC Milan",
+      "url": "https://sempremilan.com/fan-ratings-napoli-1-1-milan-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T17:00:00+00:00",
+      "summary": "AC Milan’s winning run was halted at the Stadio Maradona on Sunday night, but they emerged with a draw against Napoli. After a tense opening 45 minutes lacking in much quality, the two goals both came early in the second half. Christian Pulisic was the one who broke the deadlock with a volley, but S"
+    },
+    {
+      "id": "d825c25168ba",
+      "title": "Romano: Milan ‘ready to invest €70-€80m’ with Endrick convinced – what is missing",
+      "url": "https://sempremilan.com/milan-70-80m-endrick-convinced-what-missing",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T16:30:00+00:00",
+      "summary": "Fabrizio Romano has confirmed that AC Milan are willing to invest a potential club-record fee for Endrick, but are waiting for Real Madrid. Milan’s pursuit of Endrick is something that is not a secret, with the management seeing the young Brazilian as the right profile to invest quite a lot of money"
+    },
+    {
+      "id": "b2405f567c47",
+      "title": "Moretto: Why everyone is ‘speaking very highly’ of Krösche after just a few days",
+      "url": "https://sempremilan.com/why-everyone-speaking-highly-krosche",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T16:00:00+00:00",
+      "summary": "Markus Krösche has begun his work as AC Milan’s new CEO of Football, and Matteo Moretto reports that he has made a good impression. The announcement of Krösche’s hiring came the morning after the 1-0 win over Cagliari, and it was confirmed in the statement that he would not officially begin until De"
+    },
+    {
+      "id": "d712b21bc7d2",
+      "title": "Rrahmani admits Napoli remain in a ‘disastrous’ position in dissection of Milan draw",
+      "url": "https://sempremilan.com/rrahmani-napoli-remain-disastrous-position-milan",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T15:30:00+00:00",
+      "summary": "Amir Rrahmani has admitted that Napoli remain in a ‘disastrous’ position after their draw against AC Milan on Sunday night.  Napoli battled from behind to earn a draw, but failed to close the gap on those above them. The Azzurri initially fell behind after Christian Pulisic’s goal, but Scott McTomin"
+    },
+    {
+      "id": "1d082894edf0",
+      "title": "CM: Mateta idea re-emerges for Milan amid Ramos struggles – the situation",
+      "url": "https://sempremilan.com/mateta-idea-re-emerges-milan-crystal-palace",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T15:00:00+00:00",
+      "summary": "AC Milan are looking to bolster their attack in view of January, and an old flame might just be reignited: Jean-Philippe Mateta. Goncalo Ramos had yet another sub-par performance in the draw with Napoli, as he continues to appear unable to string a run of good games together, let alone goals. The ma"
+    },
+    {
+      "id": "90c2d61cab7b",
+      "title": "Ramos-Magnanelli incident leads to benches clearing in Napoli vs. Milan – the reconstruction",
+      "url": "https://sempremilan.com/ramos-magnanelli-napoli-milan-altercation-reconstruction",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T14:30:00+00:00",
+      "summary": "There was a flashpoint at the end of the game between Napoli and AC Milan that caused a rather large altercation. The game itself was a case of lightning in a bottle as both teams scored within six minutes of the restart. Christian Pulisic’s volley gave Milan the lead just after the break, but Scott"
+    },
+    {
+      "id": "047beb1b91af",
+      "title": "Watch: Pulisic and McTominay score lovely goals as Napoli and Milan draw – the highlights",
+      "url": "https://sempremilan.com/watch-napoli-1-1-milan-the-highlights",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T14:00:00+00:00",
+      "summary": "AC Milan went to the Maradona hoping to make it seven wins in a row, but in the end had to settle for a draw against Napoli. Going into the game, Massimiliano Allegri was under big pressure to deliver results after a poor start to the campaign, leading to reports that he was on the […]\nThe post Watc"
+    },
+    {
+      "id": "f95733d64011",
+      "title": "Tavolieri: Man Utd ‘step up interest’ in Milan midfielder Jashari as agent fuels speculation",
+      "url": "https://sempremilan.com/manchester-united-step-up-interest-jashari",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T13:30:00+00:00",
+      "summary": "Manchester United are reportedly interested in signing Ardon Jashari, and his agent has not closed the door on an exit. Milan signed Jashari in the 2025 summer transfer window from Club Brugge. It was reported at the time that the Rossoneri paid a fee north of €35m to win the race, with the likes of"
+    },
+    {
+      "id": "332f18686833",
+      "title": "GdS: No shots on target and 11 giveaways – Ramos an unavoidable ‘problem’ for Milan",
+      "url": "https://sempremilan.com/ramos-an-unavoidable-problem-for-milan",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T13:00:00+00:00",
+      "summary": "Any hopes of Goncalo Ramos putting a few good games together after his goal against Sunderland once again fell flat in Naples. La Gazzetta dello Sport write that Milan boarded the plane to Malpensa after the game last night with one thought: their centre-forward isn’t working. Following his 25-yarde"
+    },
+    {
+      "id": "6773f9f40922",
+      "title": "Only the third time in 20 seasons: All the key stats from Napoli 1-1 AC Milan",
+      "url": "https://sempremilan.com/all-key-stats-napoli-1-1-milan-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T12:30:00+00:00",
+      "summary": "AC Milan’s winning run came to an end on Sunday night as they drew 1-1 against Napoli at the Stadio Diego Armando Maradona. Milan were hoping to win to make it seven on the spin and to move outright second in the table after Inter drew with Torino and Roma lost to Lazio, but they […]\nThe post Only t"
+    },
+    {
+      "id": "5c9ea1a34cdf",
+      "title": "Agent of Milan star Jashari ‘evaluating options’ amid Man Utd interest",
+      "url": "https://football-italia.net/agent-of-milan-star-jashari-evaluating-options/",
+      "source": "football-italia.net",
+      "date": "2026-12-14T12:00:00+00:00",
+      "summary": "Ardon Jashari’s agent says he is “evaluating all options” for the Milan midfielder amid reported..."
+    },
+    {
+      "id": "2c9aef8d4400",
+      "title": "“We’ve changed our mentality” – Pulisic ‘not happy’ after draw against Napoli",
+      "url": "https://sempremilan.com/pulisic-not-happy-after-draw-napoli",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T12:00:00+00:00",
+      "summary": "Christian Pulisic believes that the fact AC Milan are not happy after drawing with Napoli shows how their mentality has shifted. Within one minute of the second half starting, Milan got the first goal of the game and it came from Pulisic, who got his sixth of the season. He charged onto a headed cle"
+    },
+    {
+      "id": "86d8d4996315",
+      "title": "Report: Milan renew interest in Crystal Palace striker Mateta",
+      "url": "https://football-italia.net/report-milan-renew-interest-in-mateta/",
+      "source": "football-italia.net",
+      "date": "2026-12-14T11:45:00+00:00",
+      "summary": "Milan are reportedly considering a fresh move for Crystal Palace striker Jean-Philippe Mateta in January,..."
+    },
+    {
+      "id": "c0ee20e7926d",
+      "title": "Athekame rules out early Milan return before scoring for Lyon against Marseille",
+      "url": "https://sempremilan.com/athekame-rules-out-early-milan-return",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T11:30:00+00:00",
+      "summary": "Zachary Athekame has confirmed that he will not be returning to AC Milan in January and will complete his loan spell at Lyon. In recent weeks, there has been a lot of talk about the potential early termination of Athekame’s time in France. This is due to a combination of Milan seeking reinforcements"
+    },
+    {
+      "id": "2006f7b6a483",
+      "title": "Adani slams Napoli coach Allegri: ‘His football is finished’",
+      "url": "https://football-italia.net/adani-slams-napoli-coach-allegri/",
+      "source": "football-italia.net",
+      "date": "2026-12-14T11:10:00+00:00",
+      "summary": "Daniele Adani has launched a scathing attack on Napoli coach Massimiliano Allegri, comparing the Partenopei..."
+    },
+    {
+      "id": "96f25689a635",
+      "title": "Trio praised but Ramos slated: Player ratings for Napoli-Milan from Italian papers",
+      "url": "https://sempremilan.com/ratings-papers-napoli-1-1-milan-2026-27",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T11:00:00+00:00",
+      "summary": "AC Milan took the lead against Napoli at the Maradona on Sunday night, but were ultimately left to settle for a draw.  After a cagey first half lacking in quality, both sides scored within six minutes of the restart. Christian Pulisic’s volley gave Milan the lead within 60 seconds of the second half"
+    },
+    {
+      "id": "0e2dd926be47",
+      "title": "Athekame says no to January Milan return after shining on Lyon loan",
+      "url": "https://football-italia.net/athekame-says-no-to-january-milan-return/",
+      "source": "football-italia.net",
+      "date": "2026-12-14T10:45:00+00:00",
+      "summary": "Zachary Athekame has ruled out returning to Milan in January, insisting he wants to see..."
+    },
+    {
+      "id": "ff7346584dba",
+      "title": "Musah reflects on ‘dropping two points’ against Napoli and hitting the post",
+      "url": "https://sempremilan.com/musah-napoli-two-points-hitting-post",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T10:30:00+00:00",
+      "summary": "Yunus Musah was left with a bitter feeling after AC Milan’s game against Napoli, after he hit the post in the eventual draw. Milan’s six-game winning run came to a half tonight as they were held to a 1-1 draw by the Partenopei last night. Both goals came early in the second half, with Scott […]\nThe "
+    },
+    {
+      "id": "4964c79fd00a",
+      "title": "Allegri launches into expletive rant during Amorim’s interview and refuses to speak to DAZN",
+      "url": "https://sempremilan.com/allegri-expletive-during-rant-amorim-interview",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T10:00:00+00:00",
+      "summary": "Massimiliano Allegri stormed off and did not do his post-match media duties after Napoli’s draw with AC Milan. Coming into last night’s game at the Stadio Diego Armando Maradona, there were a lot of media reports suggesting that Allegri was under pressure to get a result or he risked being sacked fo"
+    },
+    {
+      "id": "c31e22a4bbe3",
+      "title": "GdS: Still second, with regrets – how Napoli halted Milan at the Maradona",
+      "url": "https://sempremilan.com/how-napoli-halted-milan-at-maradona",
+      "source": "sempremilan.com",
+      "date": "2026-12-14T09:30:00+00:00",
+      "summary": "AC Milan and Napoli played out a draw at the Maradona on Sunday night, one which saw a six-game winning run come to an end. La Gazzetta dello Sport (seen below) begin their analysis this morning by painting the picture ahead of kick-off. Napoli needed to steer as far clear as possible of any looming"
     },
     {
       "id": "bb092f6d975f",
@@ -26,164 +362,12 @@
       "summary": "AC Milan’s winning run came to an end on Sunday night but the unbeaten one remains, after a 1-1 draw away against Napoli. It was a case of lightning in a bottle as both teams scored within six minutes of the restart. Christian Pulisic’s volley gave Milan the lead just after the break, but Scott […]\n"
     },
     {
-      "id": "d1ff1f5a2a70",
-      "title": "Il QS titola: \"Max frena Amorim. La Lazio scappa\"",
-      "url": "https://www.milannews.it/rassegna-stampa/qs-titola-max-frena-amorim-lazio-scappa-639478",
-      "source": "milannews.it",
-      "date": "2026-12-14T08:49:07+00:00",
-      "summary": "Il Quotidiano Sportivo titola così stamattina all'indomani dell'1-1 tra Napoli e Milan: \"Max frena Amorim. La Lazio scappa\"."
-    },
-    {
-      "id": "3653aaa7c74b",
-      "title": "FIGC, oggi l’Assemblea Elettiva: Adriano Galliani sfida Giovanni Malagò per la presidenza della Federazione",
-      "url": "https://www.milannews.it/news/figc-l-assemblea-elettiva-adriano-galliani-sfida-giovanni-malago-presidenza-federazione-639477",
-      "source": "milannews.it",
-      "date": "2026-12-14T08:39:57+00:00",
-      "summary": "Oggi è una giornata importante per il calcio italiano perchè è il giorno delle elezione del nuovo presidente della FIGC."
-    },
-    {
-      "id": "29b31b8465f3",
-      "title": "Gila: \"Non siamo stati il Milan delle ultime partite, ma restiamo comunque positivi\"",
-      "url": "https://www.milannews.it/news/gila-non-milan-ultime-partite-restiamo-positivi-639476",
-      "source": "milannews.it",
-      "date": "2026-12-14T08:29:45+00:00",
-      "summary": "Intervistato nel post-partita di Napoli-Milan dai canali ufficiali rossoneri, Mario Gila ha dichiarato sull'1-1 contro gli azzurri: \"E' stata una partita molto difficile, sappiamo che il Napoli si trova in una posizione in classifica che ..."
-    },
-    {
-      "id": "5e35bac930ee",
-      "title": "Mercato Milan, Polverosi ha le idee chiare: \"La necessità di un centravanti vero è evidente\"",
-      "url": "https://www.milannews.it/rassegna-stampa/mercato-milan-polverosi-idee-chiare-la-necessita-centravanti-vero-evidente-639474",
-      "source": "milannews.it",
-      "date": "2026-12-14T08:19:49+00:00",
-      "summary": "Sulle pagine del Corriere dello Sport, Alberto Polverosi ha commentato così il pareggio di ieri del Milan sul campo del Napoli: \"Giocano tutti per Gattuso che va già forte, fortissimo, per conto suo, ma certo non disdegna i regali  ..."
-    },
-    {
-      "id": "b3260b59b711",
-      "title": "Amorim: \"Non sono contento del risultato. Como? Avremo bisogno dei nostri tifosi e di un San Siro pieno\"",
-      "url": "https://www.milannews.it/news/amorim-non-contento-risultato-como-bisogno-tifosi-san-siro-pieno-639473",
-      "source": "milannews.it",
-      "date": "2026-12-14T08:09:02+00:00",
-      "summary": "Ruben Amorim ha rilasciato queste parole dichiarazioni ai canali ufficiali del Milan dopo l'1-1 in casa del Napoli: \"E' stata una partita tosta, divisa tra transizioni e attacchi ragionati con più tempo."
-    },
-    {
-      "id": "b07b13211360",
-      "title": "Napoli, Allegri dopo l'1-1 contro il Milan: \"Nulla da rimproverare ai ragazzi, dispiace non aver vinto\"",
-      "url": "https://www.milannews.it/news/allegri-nulla-rimproverare-ragazzi-buona-partita-639472",
-      "source": "milannews.it",
-      "date": "2026-12-14T07:59:19+00:00",
-      "summary": "(ANSA) - NAPOLI, 13 DIC - \"Ai ragazzi non posso rimproverare nulla, è stata una buona partita, dispiace non aver vinto\"."
-    },
-    {
-      "id": "f1a654f46b70",
-      "title": "Tuttosport titola: \"Milan, palo e rimpianti. Napoli, Allegri nel limbo\"",
-      "url": "https://www.milannews.it/rassegna-stampa/tuttosport-titola-milan-palo-rimpianti-napoli-allegri-limbo-639471",
-      "source": "milannews.it",
-      "date": "2026-12-14T07:50:36+00:00",
-      "summary": "\"Milan, palo e rimpianti. Napoli, Allegri nel limbo\": titola così stamattina in prima pagina Tuttosport in merito al pari di ieri sera al Maradona tra Napoli e Milan."
-    },
-    {
-      "id": "e6327267e6b6",
-      "title": "Amorim dopo il pari di Napoli: \"Se fossimo una candidata allo scudetto oggi avremmo avuto l'atteggiamento giusto per vincere\"",
-      "url": "https://www.milannews.it/news/amorim-buon-punto-gara-equilibrata-scudetto-639470",
-      "source": "milannews.it",
-      "date": "2026-12-14T07:40:51+00:00",
-      "summary": "(ANSA) - NAPOLI, 13 DIC - \"Abbiamo fatto un buon punto, è stata una gara equilibrata che poteva finire con tutti i risultati."
-    },
-    {
-      "id": "76414ea8aeb1",
-      "title": "Il CorSport in prima pagina su Napoli-Milan 1-1: \"Illusione Pulisic. Poi il solito McT\"",
-      "url": "https://www.milannews.it/rassegna-stampa/corsport-pagina-napoli-milan-1-1-illusione-pulisic-mct-639469",
-      "source": "milannews.it",
-      "date": "2026-12-14T07:30:38+00:00",
-      "summary": "Il Corriere dello Sport in edicola stamattina titola così in prima pagina sul pari di ieri sera tra Napoli e Milan: \"Illusione Pulisic. Poi il solito McT\"."
-    },
-    {
-      "id": "4308f0e548b2",
-      "title": "La Gazzetta in apertura: \"Il Milan rivede Allegri e rallenta a Napoli\"",
-      "url": "https://www.milannews.it/rassegna-stampa/gazzetta-apertura-il-milan-rivede-allegri-rallenta-napoli-639468",
-      "source": "milannews.it",
-      "date": "2026-12-14T07:20:09+00:00",
-      "summary": "L'edizione odierna della Gazzetta dello Sport titola così stamattina in prima pagina: \"Il Milan rivede Allegri e rallenta a Napoli\"."
-    },
-    {
-      "id": "779d2b79d319",
-      "title": "Ranieri: \"Troppi stranieri nei club di Serie A, il governo ci aiuti\"",
-      "url": "https://www.milannews.it/news/mondiali-u17-ranieri-troppi-stranieri-club-serie-a-governo-aiuti-639467",
-      "source": "milannews.it",
-      "date": "2026-12-14T07:10:36+00:00",
-      "summary": "(ANSA) - ROMA, 13 DIC - \"Non era mai successo, è una cosa bellissima. Sono ragazzi veramente validi e adesso bisogna dargli la chance di giocare anche nelle grandi squadre italiane."
-    },
-    {
-      "id": "6e1b39431c15",
-      "title": "Pulisic illude, il Milan frena a Napoli. Rossoneri secondi, ma i rimpianti non mancano",
-      "url": "https://www.milannews.it/primo-piano/pulisic-illude-milan-frena-napoli-rossoneri-secondi-rimpianti-mancano-639466",
-      "source": "milannews.it",
-      "date": "2026-12-14T07:00:37+00:00",
-      "summary": "Dopo un primo tempo in cui ha faticato parecchio, ieri sera il Milan ha iniziato la ripresa con il gol di Christian Pulisic."
-    },
-    {
-      "id": "fc2fe6421b6c",
-      "title": "Partite in TV oggi, lunedì 14 dicembre: De Zerbi, Vlahovic e Sarri. Orari, DAZN o Sky",
-      "url": "https://www.milannews.it/news/partite-in-tv-oggi-lunedi-14-dicembre-2026-orari-dazn-sky-juventus-monza-atalanta-genoa-639403",
-      "source": "milannews.it",
-      "date": "2026-12-14T06:50:34+00:00",
-      "summary": "Si riporta di seguito il programma completo delle partite in TV oggi, lunedì 14 dicembre 2026: orari su DAZN e Sky di Juventus-Monza, Atalanta-Genoa, Premier League e Liga\n\nPARTITE OGGI IN TV: SERIE A\n\n18:30 ATALANTA - GENOA (DAZN, DAZN 1) ..."
-    },
-    {
-      "id": "210809175e4e",
-      "title": "Elezioni Figc: è giunta l'ora! Galliani favorito, Malagò non si arrende",
-      "url": "https://www.milannews.it/news/elezioni-figc-adriano-galliani-favorito-giovanni-malago-lnd-voto-639402",
-      "source": "milannews.it",
-      "date": "2026-12-14T06:40:49+00:00",
-      "summary": "Oggi è un giorno assai determinante per il presente e per il prossimo futuro del calcio italiano: ci saranno, infatti, le elezioni a Roma per il nuovo presidente della Federazione Italiana Giuoco Calcio."
-    },
-    {
-      "id": "ce9e1c569ef1",
-      "title": "Milan, il prossimo impegno: non si gioca in settimana. Ma sabato c'è l'ultima",
-      "url": "https://www.milannews.it/news/milan-prossimo-impegno-milan-como-sabato-19-dicembre-2026-programma-16-giornata-639401",
-      "source": "milannews.it",
-      "date": "2026-12-14T06:30:12+00:00",
-      "summary": "Dopo la trasferta di Napoli, il Milan non sosterrà alcuna partita in settimana."
-    },
-    {
-      "id": "f0d6d6e040e8",
-      "title": "Il commento del club a Napoli-Milan: \"Pari giusto che conferma la maturità e la solidità del gruppo\"",
-      "url": "https://www.milannews.it/news/commento-ac-milan-napoli-milan-1-1-maturita-solidita-gruppo-639400",
-      "source": "milannews.it",
-      "date": "2026-12-14T06:20:19+00:00",
-      "summary": "Si riporta di seguito il commento dell'AC Milan, attraverso il sito ufficiale del club, a Napoli-Milan: \n\n\"Il Milan torna da Napoli con un punto."
-    },
-    {
-      "id": "99f48d99dfbe",
-      "title": "Partite Serie A oggi: occhio alla Juve stasera. Orari, DAZN o Sky",
-      "url": "https://www.milannews.it/news/partite-serie-a-oggi-juventus-monza-atalanta-genoa-orari-dazn-sky-639399",
-      "source": "milannews.it",
-      "date": "2026-12-14T06:10:24+00:00",
-      "summary": "Si riporta di seguito il programma della 15ª giornata di Serie A: oggi in campo Atalanta-Genoa e Juventus-Monza per chiudere il turno. Ecco gli orari e dove vederle su DAZN e Sky."
-    },
-    {
-      "id": "3ea122e15b01",
-      "title": "Classifica aggiornata Serie A: Milan e Inter pareggiano e la Lazio va a +5",
-      "url": "https://www.milannews.it/news/classifica-aggiornata-serie-a-lazio-prima-milan-inter-seconde-15-giornata-639398",
-      "source": "milannews.it",
-      "date": "2026-12-14T06:00:13+00:00",
-      "summary": "Si riporta di seguito la classifica aggiornata della Serie A dopo la 15ª giornata: la Lazio allunga in vetta a 39 punti, Milan e Inter inseguono appaiate al secondo posto a -5."
-    },
-    {
       "id": "59fc053004f8",
       "title": "Allegri on ‘hasty’ Napoli, De Bruyne injury update and 1-1 with Milan",
       "url": "https://football-italia.net/allegri-hasty-napoli-de-bruyne-injury-update/",
       "source": "football-italia.net",
       "date": "2026-12-13T22:50:33+00:00",
       "summary": "Max Allegri did speak in a press conference after refusing to talk to DAZN, giving..."
-    },
-    {
-      "id": "489063c550f0",
-      "title": "A missed opportunity for the Rossoneri: Instant reaction to Napoli 1-1 Milan",
-      "url": "https://sempremilan.com/instant-reaction-napoli-1-1-milan-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T22:44:12+00:00",
-      "summary": "Lorenzo shared his thoughts on AC Milan’s draw against Napoli straight after the full-time whistle, highlighting the missed opportunity.  Milan headed into the game knowing that a win would let them take control of second place in the league table, as Roma and Inter dropped points this weekend. Howe"
     },
     {
       "id": "c095b4004674",
@@ -194,44 +378,12 @@
       "summary": "Max Allegri was so furious at being made to wait for Ruben Amorim to finish..."
     },
     {
-      "id": "8e39acbd9deb",
-      "title": "Amorim believes ‘fair’ Napoli draw shows why Milan are not a ‘real contender’ for the Scudetto",
-      "url": "https://sempremilan.com/amorim-napoli-milan-not-scudetto-contender",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T22:25:52+00:00",
-      "summary": "AC Milan head coach Ruben Amorim believes that not winning against Napoli demonstrated why his side are not a Scudetto contender. Milan’s six-game winning run in all competitions came to a halt at the Stadio Diego Armanda Maradona, after a 1-1 draw. Christian Pulisic got the opening goal within a mi"
-    },
-    {
       "id": "32e984a82a43",
       "title": "Amorim: ‘If Milan were real contenders, we’d win, but give credit to De Bruyne’",
       "url": "https://football-italia.net/amorim-if-milan-were-real-contenders-wed-win/",
       "source": "football-italia.net",
       "date": "2026-12-13T22:16:23+00:00",
       "summary": "Ruben Amorim thinks Milan ‘should’ve won’ their 1-1 draw at Napoli if they were real..."
-    },
-    {
-      "id": "f4b761173599",
-      "title": "Gila provides ‘very positive’ outlook after Napoli draw: “We’re working well”",
-      "url": "https://sempremilan.com/gila-very-positive-after-napoli-draw",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T22:07:30+00:00",
-      "summary": "Mario Gila was keen to see the positives after AC Milan played out a hard-fought draw against Napoli at the Maradona. Milan’s six-game winning run came to a half tonight as they were held to a 1-1 draw by Napoli. Both goals came in the opening seven minutes of the second half, with Scott McTominay’s"
-    },
-    {
-      "id": "28784f7f117a",
-      "title": "Player Ratings: Napoli 1-1 AC Milan – Pulisic shows class; Ramos struggles",
-      "url": "https://sempremilan.com/player-ratings-napoli-1-1-ac-milan-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T22:05:32+00:00",
-      "summary": "AC Milan failed to extend their winning run, but at least came away with one point from their clash against Napoli. Below are the player ratings for the Rossoneri.  Ruben Amorim and his men had the opportunity to secure a sixth consecutive league win for the first time since the Scudetto season. How"
-    },
-    {
-      "id": "40a6089c181c",
-      "title": "Napoli 1-1 AC Milan: McTominay cancels out Pulisic’s opener in feisty draw",
-      "url": "https://sempremilan.com/napoli-1-1-ac-milan-match-report-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T21:41:17+00:00",
-      "summary": "AC Milan’s six-game winning run came to an end on Sunday night as they drew 1-1 with Napoli at the Stadio Diego Armando Maradona. After a tense first half lacking in much quality, the two goals both came early in the second. Christian Pulisic was the one who broke the deadlock with a volley, but […]"
     },
     {
       "id": "46c5d1f84b9d",
@@ -250,14 +402,6 @@
       "summary": "Kevin De Bruyne cut a frustrated figure after being forced off with an injury on..."
     },
     {
-      "id": "9673fe4ba930",
-      "title": "Watch: Pulisic puts Milan ahead vs. Napoli with well-taken volley",
-      "url": "https://sempremilan.com/watch-christian-pulisic-goal-napoli-volley",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T20:58:31+00:00",
-      "summary": "It was a cagey first half between AC Milan and Napoli at the Maradona, but it was the away side who struck quickly in the second half. Within one minute of the restart, Milan got the first goal of the game. It all came from a cross from the right side that the centre-back Badiashile […]\nThe post Wat"
-    },
-    {
       "id": "b5164881d01c",
       "title": "Milan schedule new meeting with Endrick agents ahead of January transfer window",
       "url": "https://football-italia.net/milan-schedule-new-meeting-with-endrick-agents/",
@@ -272,14 +416,6 @@
       "source": "football-italia.net",
       "date": "2026-12-13T19:45:00+00:00",
       "summary": "{rsn-live-v2}"
-    },
-    {
-      "id": "be5e41b72314",
-      "title": "Amorim highlights where Napoli game will be won and explains Tomori’s role",
-      "url": "https://sempremilan.com/amorim-where-napoli-won-tomori-role",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T19:37:18+00:00",
-      "summary": "AC Milan head coach Ruben Amorim has spoken about his selection decisions, and how they will combat Napoli’s strengths. Milan will face off against their ex-manager Massimiliano Allegri tonight, and given the rumours that he is under pressure to get a result, it could be that they are involved in hi"
     },
     {
       "id": "5e93b4662d86",
@@ -306,108 +442,12 @@
       "summary": "Messages of congratulations have been flooding in for the Italy side that defeated Spain 3-1..."
     },
     {
-      "id": "5791242cc450",
-      "title": "De Winter says Milan have ‘clear ideas’ and plays down Napoli opportunity: “Equally important”",
-      "url": "https://sempremilan.com/de-winter-milan-clear-ideas-napoli",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T19:06:58+00:00",
-      "summary": "Ahead of AC Milan’s big game against Napoli, Koni De Winter spoke to the media about how they will play and the absence of Adrien Rabiot.  As both Inter and Roma dropped points earlier today, Milan could take control of second place in the league table. Napoli are standing in their way, though, and "
-    },
-    {
-      "id": "e8baf87e3bda",
-      "title": "Napoli vs. AC Milan: Live updates and commentary from the Serie A clash",
-      "url": "https://sempremilan.com/napoli-ac-milan-live-updates-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T19:00:00+00:00",
-      "summary": "{rsn-live-v2}\nThe post Napoli vs. AC Milan: Live updates and commentary from the Serie A clash appeared first on SempreMilan."
-    },
-    {
-      "id": "9ab85af6e545",
-      "title": "Official: Starting XIs for Napoli vs. AC Milan – five changes from Sunderland win",
-      "url": "https://sempremilan.com/official-starting-xis-napoli-milan-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T18:43:05+00:00",
-      "summary": "Ruben Amorim has made five changes to the starting eleven for AC Milan’s game against Napoli, starting Fikayo Tomori at right wing-back.  Milan are flying high after winning six games on the trot, five of those being in the league. However, it’s expected to be a tough one at Stadio Maradona this eve"
-    },
-    {
       "id": "63b0611df2c7",
       "title": "Serie A official line-ups: Napoli vs. Milan",
       "url": "https://football-italia.net/serie-a-official-line-ups-napoli-vs-milan-wk15/",
       "source": "football-italia.net",
       "date": "2026-12-13T18:38:30+00:00",
       "summary": "Max Allegri needs Kevin De Bruyne, Scott McTominay and Rasmus Hojlund to inspire Napoli, as..."
-    },
-    {
-      "id": "5f92d14495fd",
-      "title": "Moretto: Milan enquire about Nice youngster Coulibaly amid Krösche appreciation",
-      "url": "https://sempremilan.com/milan-enquire-nice-coulibaly-krosche",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T17:20:00+00:00",
-      "summary": "AC Milan have enquired about the Nice midfielder Djibril Coulibaly, who has attracted the interest of Markus Krösche, according to a report.  A lot has been said about the upcoming January window, as Gerry Cardinale time and time again has hinted that there could be some spending to reinforce the te"
-    },
-    {
-      "id": "1570710a387f",
-      "title": "Inter held to draw, Roma defeated: Results of Milan’s rivals ahead of Napoli clash",
-      "url": "https://sempremilan.com/inter-draw-roma-defeated-milans-rivals",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T16:40:00+00:00",
-      "summary": "AC Milan have been given a helping hand ahead of the clash against Napoli, as some of their rivals dropped points this weekend.  This morning, Gazzetta dello Sport labelled the day a ‘Super Sunday’ given the involvement of all four top teams. Milan will take on Napoli this evening at Stadio Maradona"
-    },
-    {
-      "id": "2fc607e58e38",
-      "title": "Milan Futuro 0-2 Scanzorosciate: Another defeat as freefall continues for the Rossoneri",
-      "url": "https://sempremilan.com/milan-futuro-0-2-scanzorosciate-match-report",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T16:00:00+00:00",
-      "summary": "Milan Futuro failed to stop the bleeding this afternoon as yet another game was lost, this time against Scanzorosciate, taking the negative run to five games.   Sergio Navarro has gone from glory to crisis at the helm of the Futuro side, losing the last four games. Five even, if you count the cup ga"
-    },
-    {
-      "id": "f14f6a7fa6c4",
-      "title": "Watch: From Bonaventura to Giroud – Milan’s best goals on the road against Napoli",
-      "url": "https://sempremilan.com/bonaventura-giroud-milans-best-goals-napoli",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T15:20:49+00:00",
-      "summary": "AC Milan have scored quite a lot of nice goals against Napoli at Stadio Maradona in modern times, as highlighted by a compilation published today.  Tonight’s clash between the two teams is a very important one. Milan could reach six consecutive league wins for the first time since the 2021-22 Scudet"
-    },
-    {
-      "id": "6369b723b1f8",
-      "title": "Defensive approach or a Moreira enabler: Amorim eyes Tomori solution against Napoli",
-      "url": "https://sempremilan.com/defensive-approach-moreira-amorim-tomori-napoli",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T14:40:00+00:00",
-      "summary": "Fikayo Tomori is expected to start in a wing-back role against Napoli tonight, according to a report, which can be viewed in two ways.  Milan and Ruben Amorim could send a big signal to their rivals at the top of the standings tonight, hoping to extend their winning run in the league to six games. ["
-    },
-    {
-      "id": "32e5e029a9ea",
-      "title": "Big gap and a Scudetto record to match: All the key stats ahead of Napoli vs. Milan",
-      "url": "https://sempremilan.com/all-key-stats-napoli-ac-milan-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T14:00:00+00:00",
-      "summary": "Milan and Napoli will square up for the 180th time this evening, with the Rossoneri hoping to build on their slight advantage of 71 wins, 54 draws and 55 defeats. It’s been two different stories for Milan and Napoli so far this season. Ruben Amorim’s side are currently enjoying a five-game winning r"
-    },
-    {
-      "id": "44d57bc889b9",
-      "title": "Stats telling as Milan look to reverse negative league trend without Rabiot",
-      "url": "https://sempremilan.com/stats-telling-milan-reverse-trend-rabiot",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T13:30:17+00:00",
-      "summary": "Adrien Rabiot’s absence is a massive blow for AC Milan, but if the Sunderland game told us anything, it’s that the Rossoneri might be able to improve the stats.  It was in the game against Parma that Rabiot had to come off the pitch in the 68th minute, suffering a muscle injury. Ruben Amorim admitte"
-    },
-    {
-      "id": "470a599f3221",
-      "title": "Costacurta sends message to Jashari amid post-Modric era suggestions",
-      "url": "https://sempremilan.com/costacurta-message-jashari-post-modric-era",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T13:00:00+00:00",
-      "summary": "Billy Costacurta has shared his thoughts on Ardon Jashari, Francesco Camarda and the upcoming transfer window opportunity for AC Milan.  Milan will be looking to make it six league wins on the trot tonight, taking on Napoli at Stadio Maradona. Needless to say, it’s expected to be a difficult one for"
-    },
-    {
-      "id": "eb93f02912fb",
-      "title": "Longoni urges Milan not to make the same mistake as last year: “Up to Cardinale”",
-      "url": "https://sempremilan.com/longoni-milan-not-mistake-up-cardinale",
-      "source": "sempremilan.com",
-      "date": "2026-12-13T12:30:00+00:00",
-      "summary": "Andrea Longoni has urged AC Milan not to make the same mistake as last year, making use of the January window to compete for ‘something big’.  After 14 rounds, Milan are on 33 points in the league standings, which is two more than they had at this point last season. Ruben Amorim has certainly had […"
     },
     {
       "id": "fd40606ae225",
@@ -440,46 +480,6 @@
       "source": "football-italia.net",
       "date": "2026-12-12T14:58:37+00:00",
       "summary": "Belgian reports claim Milan defender Koni De Winter is being targeted by Liverpool and Tottenham..."
-    },
-    {
-      "id": "66709b8e3a34",
-      "title": "Jorge Mendes books meetings with Milan and Juventus ahead of January window",
-      "url": "https://football-italia.net/jorge-mendes-meeting-juventus-milan-january/",
-      "source": "football-italia.net",
-      "date": "2026-12-12T11:14:32+00:00",
-      "summary": "TMW reports that Jorge Mendes is expected to meet with Milan and Juventus next week..."
-    },
-    {
-      "id": "18eda312037a",
-      "title": "Amorim defends Ramos and hails ‘perfect night’ for Milan against Sunderland",
-      "url": "https://football-italia.net/amorim-defends-ramos-perfect-night-for-milan/",
-      "source": "football-italia.net",
-      "date": "2026-12-11T19:58:56+00:00",
-      "summary": "Rúben Amorim described Milan’s 3-0 win over Sunderland as a “perfect night”, and spoke frankly..."
-    },
-    {
-      "id": "e7ac28a961a9",
-      "title": "Napoli, Milan and Nottingham Forest target André Luiz caught in Corinthians dispute",
-      "url": "https://football-italia.net/napoli-milan-and-nottingham-forest-andre-luiz/",
-      "source": "football-italia.net",
-      "date": "2026-12-11T17:01:08+00:00",
-      "summary": "Napoli have put their pursuit of Corinthians midfielder André Luiz on hold as the Brazilian..."
-    },
-    {
-      "id": "4c7387529dc9",
-      "title": "Sunderland fans take over Milan: One day with the Mackems",
-      "url": "https://football-italia.net/sunderland-fans-take-over-milan-1-day-mackems/",
-      "source": "football-italia.net",
-      "date": "2026-12-11T16:39:09+00:00",
-      "summary": "More than 12,000 Sunderland supporters travelled to Milan for Thursday’s Europa League showdown with the..."
-    },
-    {
-      "id": "ed7a008684cc",
-      "title": "Extra Champions League spot projections: Italy overtake England and Spain",
-      "url": "https://football-italia.net/extra-champions-league-spot-projections-italy/",
-      "source": "football-italia.net",
-      "date": "2026-12-11T15:36:28+00:00",
-      "summary": "Italy’s Serie A is now the favourite to finish in the top two of the..."
     }
   ]
 }
