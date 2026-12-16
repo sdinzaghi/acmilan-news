@@ -1,13 +1,237 @@
 {
-  "lastUpdated": "2026-12-16T15:03:15.435935+00:00",
+  "lastUpdated": "2026-12-16T22:53:20.116749+00:00",
   "articles": [
     {
-      "id": "28ee0f50f160",
-      "title": "Milan, serve davvero Endrick? E se Ramos fosse il supporto dell'attaccante...che deve ancora arrivare?",
-      "url": "https://www.milannews.it/primo-piano/milan-serve-davvero-endrick-ramos-supporto-attaccante-che-arrivare-639674",
+      "id": "5756643c9ddc",
+      "title": "Doué e il rapporto con il fratello Désiré: \"Ci stimoliamo reciprocamente a crescere e migliorare\"",
+      "url": "https://www.milannews.it/news/doue-rapporto-fratello-desire-ci-stimoliamo-reciprocamente-crescere-migliorare-639727",
       "source": "milannews.it",
-      "date": "2026-12-16T15:00:00+00:00",
-      "summary": "Considerando quanto stiamo vedendo da qualche settimana a questa parte sorge spontaneo domandarsi: ma al Milan serve davvero Endrick a gennaio? Il quesito diventa ancora più interessante guardando il rendimento di Gonçalo Ramos oltre il ..."
+      "date": "2026-12-16T22:50:35+00:00",
+      "summary": "Intervista esclusiva realizzata dal giornalista Alessandro Schiavone per MilanNews.it con Guela Doué, terzino destro del Bayer Leverkusen e fratello di Désiré Doué, stella del Paris Saint-Germain."
+    },
+    {
+      "id": "8dc2ee9a73d0",
+      "title": "Abodi conferma: \"Incontro con Galliani proficuo, vogliamo dare un'impronta immediata\"",
+      "url": "https://www.milannews.it/news/abodi-incontro-galliani-proficuo-vogliamo-dare-impronta-immediata-639794",
+      "source": "milannews.it",
+      "date": "2026-12-16T22:40:09+00:00",
+      "summary": "(ANSA) - ROMA, 16 DIC - \"È stato un incontro proficuo, abbiamo fatto l'agenda delle cose che si possono fare insieme. C'è voglia di dare un'impronta immediata a questo tempo che rimane\"."
+    },
+    {
+      "id": "7da9b5f7c042",
+      "title": "Coppa Italia, al Maradona passa la Fiorentina: il tabellone aggiornato",
+      "url": "https://www.milannews.it/news/tabellone-coppa-italia-639799",
+      "source": "milannews.it",
+      "date": "2026-12-16T22:30:26+00:00",
+      "summary": "Questa sera allo stadio Maradona il Napoli ha ospitato la Fiorentina per giocarsi l'accesso ai quarti di finale della Coppa Italia 2026/2027."
+    },
+    {
+      "id": "663356c02cb6",
+      "title": "Coppa Italia, sprofondo Napoli: passa la Fiorentina ai rigori",
+      "url": "https://www.milannews.it/news/risultato-napoli-fiorentina-639798",
+      "source": "milannews.it",
+      "date": "2026-12-16T22:20:23+00:00",
+      "summary": "È terminato da pochi minuti il terzultimo sedicesimo di finale della Coppa Italia 2026/2027. A sfidarsi sono state Napoli e Fiorentina che avevano l'accesso agli ottavi della competizione come posta in palio."
+    },
+    {
+      "id": "f4f2008d6dc2",
+      "title": "FIFA, dal Programma di Solidarietà 250 milioni di dollari ai club",
+      "url": "https://www.milannews.it/news/fifa-programma-solidarieta-250-dollari-club-639795",
+      "source": "milannews.it",
+      "date": "2026-12-16T22:10:28+00:00",
+      "summary": "(ANSA) - ROMA, 16 DIC - Il Consiglio della FIFA riunitosi Doha ha ufficialmente ratificato il modello di distribuzione del Programma di Solidarietà del Mondiale per Club 2025, che prevede la distribuzione di 250 milioni di dollari ai club di t ..."
+    },
+    {
+      "id": "1a096469923f",
+      "title": "Milan-Como, arbitra Marinelli: bilancio molto positivo per i rossoneri con il fischietto della sezione di Tivoli",
+      "url": "https://www.milannews.it/l-arbitro/milan-como-arbitra-marinelli-bilancio-positivo-rossoneri-fischietto-sezione-tivoli-639771",
+      "source": "milannews.it",
+      "date": "2026-12-16T22:00:50+00:00",
+      "summary": "E' stato designato l'arbitro per Milan-Como, sfida valida per la 16^ giornata in Serie A in programma sabato alle 18 a San Siro: a dirigere il match sarà Livio Marinelli, mentre al VAR ci saranno Marini e Paterna."
+    },
+    {
+      "id": "2dbeab543a18",
+      "title": "Serie A, tutte le designazioni della 16ª giornata: Colombo per Roma-Juve",
+      "url": "https://www.milannews.it/news/serie-a-designazioni-arbitrali-16-giornata-colombo-roma-juventus-639749",
+      "source": "milannews.it",
+      "date": "2026-12-16T21:50:58+00:00",
+      "summary": "Domani alle ore 18.30 inizierà la sedicesima giornata del campionato di Serie A Enilive, l'ultima prima della sosta natalizia, durante la quale sono previste diverse partite molto importanti."
+    },
+    {
+      "id": "b6a656b7219f",
+      "title": "In sei di diritto ai Mondiali 2030. Un'europea ai play off con altri continenti",
+      "url": "https://www.milannews.it/news/diritto-mondiali-2030-europea-play-off-continenti-639791",
+      "source": "milannews.it",
+      "date": "2026-12-16T21:40:12+00:00",
+      "summary": "(ANSA) - ROMA, 16 DIC - Saranno ammessi di diritto alla fase finale della Coppa del Mondo tutti e sei i Paesi ospitanti dell'edizione 2030."
+    },
+    {
+      "id": "8e92988b9ce4",
+      "title": "Cardinale e il valore delle relazioni: \"Prima il dialogo, poi gli investimenti\"",
+      "url": "https://www.milannews.it/news/cardinale-valore-relazioni-prima-dialogo-investimenti-639778",
+      "source": "milannews.it",
+      "date": "2026-12-16T21:30:00+00:00",
+      "summary": "E' una lunga e piacevole intervista quella rilasciata dal proprietario di RedBird e del Milan Gerry Cardinale ai microfoni di \"The Hollywood reporter\"."
+    },
+    {
+      "id": "83ff3f15c933",
+      "title": "Tajani: \"Galliani uomo di calcio, farà crescere il tricolore nel mondo\"",
+      "url": "https://www.milannews.it/news/tajani-galliani-calcio-crescere-tricolore-639790",
+      "source": "milannews.it",
+      "date": "2026-12-16T21:20:53+00:00",
+      "summary": "(ANSA) - ROMA, 16 DIC - \"Credo che farà benissimo, farà le stesse cose che ha fatto al Milan e con il Monza anche con la nostra Nazionale."
+    },
+    {
+      "id": "49f1fee35097",
+      "title": "Galliani presidente FIGC. Accardi: \"È il massimo che potesse essere scelto. Mi auguro che faccia ciò che è stato capace di fare con Milan e Monza\"",
+      "url": "https://www.milannews.it/news/galliani-presidente-figc-accardi-e-massimo-potesse-scelto-auguro-capace-milan-monza-639752",
+      "source": "milannews.it",
+      "date": "2026-12-16T21:10:35+00:00",
+      "summary": "Intervistato da TuttoMercatoWeb."
+    },
+    {
+      "id": "0f99d71dfe48",
+      "title": "Letizia: \"Amorim al lavoro per trasferire a Krosche la situazione per il nuovo centrale\"",
+      "url": "https://www.milannews.it/calciomercato-milan/francesco-letizia-calciomercato-milan-difensore-centrale-gennaio-amorim-krosche-639753",
+      "source": "milannews.it",
+      "date": "2026-12-16T21:00:14+00:00",
+      "summary": "Francesco Letizia, giornalista, si è così espresso sul suo canale Youtube analizzando la situazione in difesa del Milan in attesa del calciomercato di gennaio: \"Bisogna capire bene le caratteristiche di cui abbiamo bisogno: se abbi ..."
+    },
+    {
+      "id": "caf851febd08",
+      "title": "Napoli, clamoroso: De Laurentiis chiama Claudio Ranieri in società",
+      "url": "https://www.milannews.it/l-avversario/calcio-de-laurentiis-chiama-ranieri-napoli-consulente-639782",
+      "source": "milannews.it",
+      "date": "2026-12-16T20:51:27+00:00",
+      "summary": "(ANSA) - NAPOLI, 16 DIC - Claudio Ranieri e il Calcio Napoli, un rapporto di lavoro che, a distanza di 35 anni, potrebbe diventare di nuovo realtà."
+    },
+    {
+      "id": "17d64cb71500",
+      "title": "Doué su Moreira: \"Sono contento che si stia affermando al Milan. I tifosi del Milan gli vogliono molto bene\"",
+      "url": "https://www.milannews.it/news/doue-moreira-sono-contento-affermando-milan-tifosi-milan-vogliono-bene-639729",
+      "source": "milannews.it",
+      "date": "2026-12-16T20:40:40+00:00",
+      "summary": "Intervista esclusiva realizzata dal giornalista Alessandro Schiavone per MilanNews.it con Guela Doué, terzino destro del Bayer Leverkusen e fratello di Désiré Doué, stella del Paris Saint-Germain."
+    },
+    {
+      "id": "14d36f066081",
+      "title": "Moretto: “L’obiettivo primario rimane Endrick, lui è scontento a Madrid. Occhio però a Kalimuendo che piace molto a Krosche”",
+      "url": "https://www.milannews.it/calciomercato-milan/moretto-l-obiettivo-primario-rimane-endrick-scontento-madrid-occhio-kalimuendo-piace-krosche-639809",
+      "source": "milannews.it",
+      "date": "2026-12-16T20:30:33+00:00",
+      "summary": "Nel canale YouTube di Fabrizio Romano, il suo collega ed esperto di mercato Matteo Moretto ha rivelato le ulitme notizie in merito all'attaccante del Real Madrid Endrick e a quello del Nottingham Forrest Kalimuendo. Di seguito le sue parole."
+    },
+    {
+      "id": "4e9674cce8e0",
+      "title": "Serie A Week 20 and 21 fixtures made official",
+      "url": "https://football-italia.net/serie-a-week-20-and-21-fixtures-made-official/",
+      "source": "football-italia.net",
+      "date": "2026-12-16T20:23:55+00:00",
+      "summary": "The dates and kick-off times for the Serie A Week 20 and 21 fixtures are..."
+    },
+    {
+      "id": "8917932297db",
+      "title": "CONI, Adriano Galliani riceve la Stella d'Oro: \"Oggi è il mio primo giorno di scuola\"",
+      "url": "https://www.milannews.it/news/coni-galliani-riceve-stella-oro-scuola-639789",
+      "source": "milannews.it",
+      "date": "2026-12-16T20:20:41+00:00",
+      "summary": "Adriano Galliani riceve la Stella d'Oro durante il Consiglio Nazionale del Coni in corso a Palazzo H. \"Non avevo mai pensato potesse accadere tutto questo nella mia vita."
+    },
+    {
+      "id": "0277601ff902",
+      "title": "Moretto: “Nagida difficile, non parte per meno di 40 milioni. Il Milan vuole vendere Estupinain e prendere un terzino sinistro affidabile”",
+      "url": "https://www.milannews.it/calciomercato-milan/moretto-nagida-difficile-40-milioni-milan-vuole-vendere-estupinain-prendere-terzino-sinistro-affidab-639808",
+      "source": "milannews.it",
+      "date": "2026-12-16T20:13:31+00:00",
+      "summary": "Nel canale YouTube di Fabrizio Romano, il suo collega ed esperto di mercato Matteo Moretto ha rivelato le ulitme notizie in merito all'interesse del Milan per Mamadou Nagida, terzino sinistro del Rennes. Di seguito le sue parole."
+    },
+    {
+      "id": "f3a92cc81565",
+      "title": "Pastore paragona gli 1-1 del Milan a Napoli e con la Juve: \"Sì, ma rispetto a settembre...\"",
+      "url": "https://www.milannews.it/news/giuseppe-pastore-napoli-milan-pareggio-confronto-juventus-settembre-amorim-639751",
+      "source": "milannews.it",
+      "date": "2026-12-16T20:00:44+00:00",
+      "summary": "Giuseppe Pastore, giornalista, si è così espresso a Cronache di Spogliatoio commentando la prestazione del Milan contro il Napoli: \"Secondo me il momento di maggior rimpianto sono proprio i 5 minuti tra l'1-0 e l'1-1."
+    },
+    {
+      "id": "e4d5e6752743",
+      "title": "Altri americani arrivati in Serie A: conclusa la cessione del Cagliari a investitori Usa",
+      "url": "https://www.milannews.it/news/calcio-concluso-passaggio-cagliari-cordata-americana-639757",
+      "source": "milannews.it",
+      "date": "2026-12-16T19:50:17+00:00",
+      "summary": "(ANSA) - CAGLIARI, 16 DIC - Si è conclusa la cessione del Cagliari Calcio, un processo avviato un anno fa con l'ingresso nel capitale societario di investitori americani, la cui partecipazione è cresciuta progressivamente fino a rag ..."
+    },
+    {
+      "id": "9be136b4248d",
+      "title": "Nuove accuse di abusi al co-proprietario del West Ham David Sullivan",
+      "url": "https://www.milannews.it/news/nuove-accuse-abusi-co-proprietario-west-ham-david-sullivan-639755",
+      "source": "milannews.it",
+      "date": "2026-12-16T19:40:55+00:00",
+      "summary": "(ANSA) - ROMA, 16 DIC - Diciannove donne accusano David Sullivan, 77 anni, miliardario britannico e co-proprietario del West Ham, di abusi sessuali, molestie e comportamenti predatori che sarebbero avvenuti tra gli anni Ottanta e Novanta."
+    },
+    {
+      "id": "bc4680db5b61",
+      "title": "The ‘Krösche Era’ begins: The to-do list from day one including targets, exits and renewals",
+      "url": "https://sempremilan.com/krosche-era-begins-targets-exits-renewals",
+      "source": "sempremilan.com",
+      "date": "2026-12-16T19:00:00+00:00",
+      "summary": "Markus Krösche began his tenure as AC Milan’s new CEO of Football on Tuesday, and his desk is already piled high with things to tackle. While December 15 might have been his official start date, we needn’t be naive. Many sources have reported that Krösche has actually been operational for some time "
+    },
+    {
+      "id": "0c5b1374d502",
+      "title": "CM: Milan interest reignited as Juventus consider cashing in on Cambiaso",
+      "url": "https://sempremilan.com/milan-interest-reignited-milan-cambiaso",
+      "source": "sempremilan.com",
+      "date": "2026-12-16T18:20:00+00:00",
+      "summary": "Andrea Cambiaso has reclaimed a leading role for Juventus, yet his future at the club is uncertain and AC Milan are taking note. Calciomercato.com recall that in the January 2025 window, Manchester City – then led by Pep Guardiola – tried hard to sign Cambiaso from Juventus. The Old Lady did not wan"
+    },
+    {
+      "id": "b28e6e88bd9c",
+      "title": "Cardinale sheds light on RedBird’s methods: “The pace car for the next evolution”",
+      "url": "https://sempremilan.com/cardinale-redbird-methods-pace-car-evolution",
+      "source": "sempremilan.com",
+      "date": "2026-12-16T17:56:27+00:00",
+      "summary": "Gerry Cardinale offered some insight into how RedBird Capital’s strategy works across multiple different fronts. The RedBird founder and Milan owner is someone who has accumulated a wealth of experience managing assets in various spheres. He remains at the forefront of trying to turn AC Milan and It"
+    },
+    {
+      "id": "3a5a663150fc",
+      "title": "Guela Doue revisits Milan links and praises close friend Moreira for impact in Italy",
+      "url": "https://sempremilan.com/guela-doue-milan-links-praise-moreira",
+      "source": "sempremilan.com",
+      "date": "2026-12-16T17:40:00+00:00",
+      "summary": "Guela Doue has confirmed that AC Milan were interested in signing him, while he praised Diego Moreira for his impact in Italy.  Milan were linked with Doue most strongly in the 2025 summer window, with talk of a bid being submitted but one that fell short of Strasbourg’s roughly €30m asking price. M"
+    },
+    {
+      "id": "0cc29532c05d",
+      "title": "“I prefer not to speak” – Mourinho responds strongly after Endrick’s agent fuels Milan talk",
+      "url": "https://sempremilan.com/mourinho-responds-endrick-agent-milan-talk",
+      "source": "sempremilan.com",
+      "date": "2026-12-16T17:00:00+00:00",
+      "summary": "The Endrick soap opera risks turning into a quite a sour one, with Jose Mourinho having responded to a comment from his entourage. In the past few weeks Endrick has been linked repeatedly with Milan, and in the past few days these stories have only got bigger. Fabrizio Romano even confirmed that he "
+    },
+    {
+      "id": "499f6d9f172f",
+      "title": "Mourinho discusses Endrick links to Milan and hits back at agent: ‘It’s simple’",
+      "url": "https://football-italia.net/mourinho-talks-endrick-milan-hits-back-agent/",
+      "source": "football-italia.net",
+      "date": "2026-12-16T16:43:10+00:00",
+      "summary": "Jose Mourinho has hit back at Endrick’s agent, who continues to complain about his client’s..."
+    },
+    {
+      "id": "d5acae1a2120",
+      "title": "Reports: Monaco striker Balogun also on Milan’s radar – the situation",
+      "url": "https://sempremilan.com/monaco-striker-balogun-milan-radar-situation",
+      "source": "sempremilan.com",
+      "date": "2026-12-16T16:20:00+00:00",
+      "summary": "With the winter window now less than two weeks away from opening, new names are emerging all the time as potential targets. According to MilanNews, Endrick remains the number one priority to strengthen the attack with a mid-seaosn reinforcement. However, Markus Krösche and the management are also ev"
+    },
+    {
+      "id": "f70d2c0b5dee",
+      "title": "Background, vision, best signings and more: Why AC Milan chose Markus Krösche",
+      "url": "https://sempremilan.com/why-ac-milan-chose-markus-krosche",
+      "source": "sempremilan.com",
+      "date": "2026-12-16T15:40:00+00:00",
+      "summary": "The months-long saga reached a happy conclusion in the end, as Markus Krösche eventually got his move to AC Milan. Having initially tried to hire Krösche in June, Milan’s interest in the German never went away. Eintracht Frankfurt put up resistance, though he left his role there and finally hopped o"
     },
     {
       "id": "f0047af658fb",
@@ -18,76 +242,12 @@
       "summary": "Ruben Amorim will have one more player available for AC Milan’s final game of 2026 against Como on Sunday night, a report claims. According to MilanNews, Ruben Loftus-Cheek returned to training with the rest of the squad at Milanello on Wednesday. Presuming that there are no further set-backs, the m"
     },
     {
-      "id": "3c186f29cad7",
-      "title": "Come seguire MilanNews nella Ricerca Google e in Discover con i Preferiti",
-      "url": "https://www.milannews.it/news/google-fonti-preferite-aggiungi-subito-milannews-e-personalizza-le-tue-notizie-616249",
-      "source": "milannews.it",
-      "date": "2026-12-16T14:52:27+00:00",
-      "summary": "Google ha riunito le Fonti preferite della Ricerca e la funzione Segui di Discover nei Preferiti. Aggiungendo MilanNews."
-    },
-    {
-      "id": "f13b0173939f",
-      "title": "Allegri oggi si gioca di nuovo la panchina: il Napoli ospita la Fiorentina in Coppa Italia",
-      "url": "https://www.milannews.it/news/napoli-coppa-italia-priorita-esame-fiorentina-639710",
-      "source": "milannews.it",
-      "date": "2026-12-16T14:50:37+00:00",
-      "summary": "(di Mario Zaccaria) (ANSA) - NAPOLI, 15 DIC - La Coppa Italia è diventata una priorità per il Napoli, invischiato in campionato in una posizione di classifica deludente, che, a un passo dal giro di boa, non dà alcuna garanzia di  ..."
-    },
-    {
-      "id": "1cfd80fbb20e",
-      "title": "Mourinho ribadisce: \"Endrick resterà al Real Madrid\"",
-      "url": "https://www.milannews.it/news/calciomercato-milan-mourinho-endrick-restera-real-madrid-gennaio-639773",
-      "source": "milannews.it",
-      "date": "2026-12-16T14:39:00+00:00",
-      "summary": "Ancora una volta a Josè Mourinho è stato chiesto del futuro di Endrick, alla luce della storia polemica del suo agente pubblicata nella serata di ieri."
-    },
-    {
-      "id": "9d3ed32c86ad",
-      "title": "Balde sul suo futuro: \"Momento difficile, a nessuno piace non giocare\"",
-      "url": "https://www.milannews.it/news/calciomercato-milan-alejandro-balde-barcellona-futuro-dichiarazioni-639769",
-      "source": "milannews.it",
-      "date": "2026-12-16T14:30:21+00:00",
-      "summary": "Tra i nomi che sono stati fatti nelle scorse settimane in ottica calciomercato del Milan, anche il terzino Alejandro Balde del Barcellona è emerso come un nome possibile."
-    },
-    {
       "id": "cc2c1aace875",
       "title": "Pleasantries, frustration and an altercation: DAZN reveal unseen details from Napoli-Milan",
       "url": "https://sempremilan.com/dazn-bordocam-napoli-1-1-milan-2026-27",
       "source": "sempremilan.com",
       "date": "2026-12-16T14:30:00+00:00",
       "summary": "DAZN have published their ‘BordoCam’ for the game between AC Milan and Napoli, revealing some perhaps unseen details. As MilanVibes relay, the video begins with Diego Moreira’s pitch inspection. The Belgian scanned the entire opposition penalty area and walks along the lines. There was a slight prob"
-    },
-    {
-      "id": "e33afe7868f9",
-      "title": "Mourinho: \"Endrick-Milan? Preferisco stare zitto. Se il suo agente gli desse tranquillità magari...\"",
-      "url": "https://www.milannews.it/news/calciomercato-milan-endrick-mourinho-real-madrid-dichiarazioni-639772",
-      "source": "milannews.it",
-      "date": "2026-12-16T14:20:00+00:00",
-      "summary": "La telenovela Endrick-Milan-Real Madrid non sembra finire mai, e il calciomercato nemmeno è cominciato. Ormai in ogni conferenza stampa a Josè Mourinho viene chiesto del futuro di Endrick."
-    },
-    {
-      "id": "5f28c95cfdcd",
-      "title": "Pasotto: \"Ecco perché stupiscono particolarmente le parole dell'agente di Jashari\"",
-      "url": "https://www.milannews.it/calciomercato-milan/marco-pasotto-calciomercato-milan-ardon-jashari-agente-gennaio-amorim-modric-639754",
-      "source": "milannews.it",
-      "date": "2026-12-16T14:10:49+00:00",
-      "summary": "Marco Pasotto, giornalista, si è così espresso su La Gazzetta dello Sport analizzando il possibile futuro di Ardon Jashari, centrocampista del Milan, dopo le parole dle suo agente: \"Quando un procuratore parla del futuro di un ..."
-    },
-    {
-      "id": "f5bbee7f46bb",
-      "title": "PROBABILE FORMAZIONE - Verso Milan-Como: grosso dubbio sul sostituto di Rabiot. C'è Ramos",
-      "url": "https://www.milannews.it/news/probabile-formazione-milan-como-serie-a-arbitro-dove-vederla-amorim-rabiot-ramos-639758",
-      "source": "milannews.it",
-      "date": "2026-12-16T14:05:00+00:00",
-      "summary": "Dopo il pareggio di Napoli, il Milan di Ruben Amorim vorebbe chiudere in maniera positiva il 2026 salutandolo con un successo contro una rivale diretta per la qualificazione alla prossima Champions League."
-    },
-    {
-      "id": "989c7b335b82",
-      "title": "Roma, lesione per Molina. Potrebbe saltare la sfida al Milan del 9 gennaio",
-      "url": "https://www.milannews.it/news/roma-lesione-molina-rientrera-2027-639707",
-      "source": "milannews.it",
-      "date": "2026-12-16T14:00:07+00:00",
-      "summary": "L'esterno della Roma Nahuel Molina ha riportato una lesione di grado I del capolungo del bicipite femorale destro."
     },
     {
       "id": "2724af53c497",
@@ -98,60 +258,12 @@
       "summary": "December 16 is always a special day in the AC Milan calendar, as it is the date on which the club were founded back in 1899. Indeed, 127 years ago to the day, the Milan Foot Ball and Cricket Club was founded by Nottingham-born Herbert Kilpin (who served as the first captain and manager) and business"
     },
     {
-      "id": "376da609a00d",
-      "title": "Doué svela: \"L'interesse del Milan nel 2025? Fa parte del calcio. Oggi sono molto felice al Leverkusen\"",
-      "url": "https://www.milannews.it/news/doue-svela-l-interesse-milan-2025-calcio-felice-leverkusen-639726",
-      "source": "milannews.it",
-      "date": "2026-12-16T13:50:45+00:00",
-      "summary": "Intervista esclusiva realizzata dal giornalista Alessandro Schiavone per MilanNews.it con Guela Doué, terzino destro del Bayer Leverkusen e fratello di Désiré Doué, stella del Paris Saint-Germain."
-    },
-    {
-      "id": "3adc485305d4",
-      "title": "Nel suo compleanno il Milan ha sempre vinto? No, ma è un giorno fortunato. C'è anche un trofeo",
-      "url": "https://www.milannews.it/news/compleanno-milan-127-anni-16-dicembre-partite-risultati-statistiche-storia-639717",
-      "source": "milannews.it",
-      "date": "2026-12-16T13:40:12+00:00",
-      "summary": "Il 16 dicembre è il compleanno dell'AC Milan: oggi il club rossonero compie 127 anni! Ma in quante occasioni ha festeggiato l'anniversario anche con una vittoria sul campo? Bisogna dire che è stata spesso una data fortunata: in  ..."
-    },
-    {
-      "id": "0b22821705f3",
-      "title": "Pellegatti fa un nuovo nome: \"C'è un attaccante in Francia che potrebbe piacere al Milan\"",
-      "url": "https://www.milannews.it/calciomercato-milan/carlo-pellegatti-calciomercato-milan-folarin-balogun-monaco-endrick-gennaio-639750",
-      "source": "milannews.it",
-      "date": "2026-12-16T13:30:00+00:00",
-      "summary": "Carlo Pellegatti, giornalista, si è così espresso sul suo canale Youtube dando un aggiornamento sulle voci riguardanti il calciomercato del Milan in attacco: \"C'è un nome che in questo momento sta affiorando per quello c ..."
-    },
-    {
       "id": "bb57db740e95",
       "title": "Romano: Tresoldi ‘madly in love’ with Milan but may end up at Bayern – the reasons",
       "url": "https://sempremilan.com/tresoldi-love-milan-bayern-munich-reasons",
       "source": "sempremilan.com",
       "date": "2026-12-16T13:30:00+00:00",
       "summary": "AC Milan and Nicolo Tresoldi share a strong mutual appreciation, but Bayern Munich might stop the marriage from happening. There has always been a bit of a clamour for Milan to make a move for Tresoldi, given that he is a self-confessed fan who stated that he would love to play for the club one […]\n"
-    },
-    {
-      "id": "9826625ccb92",
-      "title": "Galliani ha terminato il primo incontro da presidente Figc: come è andato",
-      "url": "https://www.milannews.it/news/galliani-incontro-abodi-lavoro-mantenere-promesse-639763",
-      "source": "milannews.it",
-      "date": "2026-12-16T13:20:39+00:00",
-      "summary": "(ANSA) - ROMA, 16 DIC - \"È andato molto bene, ringrazio tanto il ministro perché è stato un incontro molto proficuo."
-    },
-    {
-      "id": "ac179b2778ac",
-      "title": "Endrick tra i primi i nomi per l'attacco del Milan, in lista c'è anche Balogun. Domani Cardinale a Milanello",
-      "url": "https://www.milannews.it/calciomercato-milan/endrick-primi-nomi-attacco-milan-lista-balogun-domani-cardinale-milanello-639767",
-      "source": "milannews.it",
-      "date": "2026-12-16T13:10:33+00:00",
-      "summary": "Il nome di Endrick continua ad essere il grande obiettivo di mercato del Milan in vista del mercato di gennaio, ma non è l'unico nome nella lista del club di via Aldo Rossi che sta valutando anche altre piste alternative per non farsi trov ..."
-    },
-    {
-      "id": "cdc60cf1f9c0",
-      "title": "Guela Doué: “Il Milan mi voleva nel 2025? Non solo i rossoneri, c’erano tanti club. Moreira? È aggressivo, ma amato: può fare 10 gol e 10 assist\"",
-      "url": "https://www.milannews.it/esclusive-mn/esclusiva-mn-guela-doue-milan-calciomercato-2025-diego-moreira-bayer-leverkusen-639697",
-      "source": "milannews.it",
-      "date": "2026-12-16T13:00:00+00:00",
-      "summary": "Intervista esclusiva realizzata dal giornalista Alessandro Schiavone per MilanNews.it con Guela Doué, terzino destro del Bayer Leverkusen e fratello di Désiré Doué, stella del Paris Saint-Germain."
     },
     {
       "id": "ff1d985df80b",
@@ -162,52 +274,12 @@
       "summary": "Ardon Jashari’s future has ended up in the headlines this week after reports linking him with a move to Manchester United. As La Gazzetta dello Sport write, when an agent discusses the future of their client, they usually do so after having agreed on the terms with the interested party. This is why "
     },
     {
-      "id": "775329210bb1",
-      "title": "Milanello, Loftus-Cheek è tornato ad allenarsi in gruppo dopo quasi due mesi",
-      "url": "https://www.milannews.it/da-milanello/milanello-loftus-cheek-tornato-allenarsi-639766",
-      "source": "milannews.it",
-      "date": "2026-12-16T12:56:45+00:00",
-      "summary": "Ruben Loftus-Cheek è tornato oggi ad allenarsi in gruppo e dunque, se non ci saranno nuovi intoppi, tornerà a disposizione di Ruben Amorim sabato per la sfida casalinga di campionato contro il Como."
-    },
-    {
-      "id": "301b60fda077",
-      "title": "Caressa: \"Il generoso Goncalo, come il tenero Giacomino, non è uno che fa la differenza. Non si possono fare tre mestieri\"",
-      "url": "https://www.milannews.it/news/fabio-caressa-goncalo-ramos-milan-attaccante-amorim-gol-napoli-639744",
-      "source": "milannews.it",
-      "date": "2026-12-16T12:50:21+00:00",
-      "summary": "Fabio Caressa, giornalista, si è così espresso sul suo canale Youtube commentando le prestazioni di Goncalo Ramos, attaccante del Milan: \"Nel Milan incomincia a evidenziarsi un po' un problema, perché ho capito che  ..."
-    },
-    {
-      "id": "663d475e52cf",
-      "title": "Com'è Nagida, il terzino che piace al Milan: velocista puro, sa far possesso, difetta nei duelli",
-      "url": "https://www.milannews.it/news/statistiche-mahmadou-nagida-milan-calciomercato-rennes-ligue-1-assist-velocita-639720",
-      "source": "milannews.it",
-      "date": "2026-12-16T12:40:00+00:00",
-      "summary": "Si riportano di seguito le statistiche in Ligue1 in questa stagione di Mahmadou Nagida, il terzino sinistro camerunese del Rennes classe 2005 accostato al Milan per il calciomercato di gennaio."
-    },
-    {
-      "id": "12f1fcd0d278",
-      "title": "Conte manda segnali: \"Juve la mia squadra del cuore, mi ha cambiato la vita\"",
-      "url": "https://www.milannews.it/news/antonio-conte-juventus-squadra-del-cuore-premio-ussi-torino-639746",
-      "source": "milannews.it",
-      "date": "2026-12-16T12:30:16+00:00",
-      "summary": "(ANSA) - TORINO, 16 DIC - \"Nel novembre del 1991 ho coronato il sogno di giocare nella mia squadra del cuore: in quel momento non avrei mai pensato di rimanere 13 anni e finire la carriera da giocatore della Juve, diventando capitano e protagoni ..."
-    },
-    {
       "id": "e5e16c6fa506",
       "title": "Wednesday Wisdom: Identify the missing Milan player from 2002-03",
       "url": "https://sempremilan.com/wednesday-wisdom-identify-the-missing-milan-player-from-2002-03",
       "source": "sempremilan.com",
       "date": "2026-12-16T12:30:00+00:00",
       "summary": "Welcome to this week’s missing AC Milan player quiz! After last week’s third edition got our best participation yet, we’re back with a new one. It’s time to test yourselves again! Although the last edition is now closed, you can look back for an example. With the Rossoneri playing Como at home in th"
-    },
-    {
-      "id": "d7d3fa344045",
-      "title": "Tabellone Coppa Italia: del lato del Milan manca solo... il Milan. Gli incroci",
-      "url": "https://www.milannews.it/news/tabellone-coppa-italia-ottavi-quarti-semifinali-milan-monza-incroci-639709",
-      "source": "milannews.it",
-      "date": "2026-12-16T12:20:24+00:00",
-      "summary": "Il quadro del lato sinistro del tabellone di Coppa Italia è ormai quasi del tutto definito e all'appello manca soltanto il Milan."
     },
     {
       "id": "1148c941d229",
@@ -290,14 +362,6 @@
       "summary": "Adrien Rabiot believes Milan have closed the gap on Serie A’s other big clubs and..."
     },
     {
-      "id": "b96dbc928a68",
-      "title": "Rabiot discusses award-winning goal against Inter, ‘eternal’ Modric and Amorim’s quality",
-      "url": "https://sempremilan.com/rabiot-discusses-award-winning-goal-inter",
-      "source": "sempremilan.com",
-      "date": "2026-12-15T20:00:33+00:00",
-      "summary": "This evening, AC Milan star Adrien Rabiot was awarded Gazzetta dello Sport’s Goal of the Year award for his chip against Inter. Rabiot quickly became one of Milan’s most important players when he joined last summer and it remained the case throughout the 2025/26 season. With Ruben Amorim’s arrival, "
-    },
-    {
       "id": "f990a0e70e43",
       "title": "Balde agent Mendes on Barcelona exit as Milan, Juventus and Roma circle",
       "url": "https://football-italia.net/balde-agent-mendes-it-all-depends-on-barcelona/",
@@ -306,60 +370,12 @@
       "summary": "Alejandro Balde’s agent Jorge Mendes has admitted the left-back’s future rests in Barcelona’s hands, with..."
     },
     {
-      "id": "c9ebc54123ab",
-      "title": "Tomori’s intriguing role and two quickfire goals: Tactical analysis of Napoli 1-1 AC Milan",
-      "url": "https://sempremilan.com/tactical-analysis-napoli-1-1-ac-milan-2026-27",
-      "source": "sempremilan.com",
-      "date": "2026-12-15T19:00:00+00:00",
-      "summary": "AC Milan’s six-game winning run came to an end on Sunday night as they drew 1-1 against Napoli at the Maradona. After Inter drew with Torino and Roma lost to Lazio, Milan were looking to take outright possession of second place and stay within striking distance of the league-leaders, but they were u"
-    },
-    {
-      "id": "ea1aeecf8a32",
-      "title": "CM: Milan alerted to Diallo opportunity as winger ‘will end’ Man Utd spell in January",
-      "url": "https://sempremilan.com/milan-alerted-diallo-end-man-utd-spell-january",
-      "source": "sempremilan.com",
-      "date": "2026-12-15T18:30:00+00:00",
-      "summary": "AC Milan are likely to make a move for Amad Diallo in the January mercato, after the winger handed in a transfer request this week. With just a few weeks to go until the January mercato, everyone is starting to get ready for the business to begin. For Milan, planning has been underway for months […]"
-    },
-    {
       "id": "170e732ab176",
       "title": "Milan satisfied with Hutchinson: How much Nottingham Forest could earn from sale",
       "url": "https://football-italia.net/milan-satisfied-hutchinson-nottingham-forest/",
       "source": "football-italia.net",
       "date": "2026-12-15T18:05:00+00:00",
       "summary": "Milan are pleased with Omari Hutchinson’s recent performances, and the 23-year-old winger is keen to..."
-    },
-    {
-      "id": "dacce802342a",
-      "title": "Official: Dates and Times announced for AC Milan’s Matchday 20-21 fixtures",
-      "url": "https://sempremilan.com/official-dates-times-milan-matchday-20-21-fixtures",
-      "source": "sempremilan.com",
-      "date": "2026-12-15T18:00:00+00:00",
-      "summary": "AC Milan have learned the dates and times of two more January fixtures this afternoon, for the games against Torino and Frosinone. Thanks to their Europa League commitments, as well as their Serie A games and the opening of their Coppa Italia run, January will be another hectic month for Milan. With"
-    },
-    {
-      "id": "d147ebac74f7",
-      "title": "GdS: Maldini getting closer to Milan again after HOF induction – the situation",
-      "url": "https://sempremilan.com/maldini-getting-closer-to-milan-again",
-      "source": "sempremilan.com",
-      "date": "2026-12-15T17:30:00+00:00",
-      "summary": "Earlier today, Paolo Maldini was confirmed as a new addition to the AC Milan Hall of Fame and it seems he’s getting closer to the club. Milan and Maldini will always be linked, even with the obstacles and drama of recent years. If anything, the events of recent years drew them closer, even if they’d"
-    },
-    {
-      "id": "4a25549f7178",
-      "title": "MN: Budget, Marotta likeness and co-ordination – what Krösche will do at Milan",
-      "url": "https://sempremilan.com/what-krosche-will-do-milan",
-      "source": "sempremilan.com",
-      "date": "2026-12-15T17:00:00+00:00",
-      "summary": "AC Milan have matched their city rivals Inter with the hiring of a CEO of Football and Markus Krösche’s role has been explained today. With Milan creating a ‘new’ position for Krösche, defining his responsibilities is not as easy as looking at what his predecessor did. However, there are a few inkli"
-    },
-    {
-      "id": "2f02bbf8a21d",
-      "title": "“He wants to delve deeper” – Pellegatti offers insight into Cardinale’s process with Amorim hire",
-      "url": "https://sempremilan.com/pellegatti-insight-cardinale-process-amorim-hire",
-      "source": "sempremilan.com",
-      "date": "2026-12-15T16:30:00+00:00",
-      "summary": "With Markus Krösche now becoming operational at AC Milan, the hiring/signing process may change and some information has been revealed about last summer’s work. Gerry Cardinale took control of the summer mercato for Milan, with no Head of Football in place. It was hoped that Krösche would be in plac"
     },
     {
       "id": "1b28b83e9ebd",
@@ -464,22 +480,6 @@
       "source": "football-italia.net",
       "date": "2026-12-13T21:21:48+00:00",
       "summary": "Kevin De Bruyne cut a frustrated figure after being forced off with an injury on..."
-    },
-    {
-      "id": "b5164881d01c",
-      "title": "Milan schedule new meeting with Endrick agents ahead of January transfer window",
-      "url": "https://football-italia.net/milan-schedule-new-meeting-with-endrick-agents/",
-      "source": "football-italia.net",
-      "date": "2026-12-13T19:55:55+00:00",
-      "summary": "Milan are reportedly plotting a January move for Real Madrid talent Endrick, and the latest..."
-    },
-    {
-      "id": "0c516891d830",
-      "title": "Serie A Liveblog: Lazio-Roma, Inter-Torino, Parma-Fiorentina and Napoli-Milan",
-      "url": "https://football-italia.net/serie-a-liveblog-lazio-roma-napoli-milan/",
-      "source": "football-italia.net",
-      "date": "2026-12-13T19:45:00+00:00",
-      "summary": "{rsn-live-v2}"
     }
   ]
 }
