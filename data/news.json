@@ -1,13 +1,173 @@
 {
-  "lastUpdated": "2026-12-18T18:38:21.624428+00:00",
+  "lastUpdated": "2026-12-18T22:38:00.037135+00:00",
   "articles": [
     {
-      "id": "edeead621472",
-      "title": "Serafini: \"Sono particolarmente felice che Cardinale abbia deciso di fare un passo indietro con Maldini\"",
-      "url": "https://www.milannews.it/news/serafini-cardinale-passo-indietro-maldini-casa-milan-mercato-gennaio-639977",
+      "id": "f5cf24c97d98",
+      "title": "Settore giovanile, il programma del weekend: domani il derby Primavera",
+      "url": "https://www.milannews.it/settore-giovanile/settore-giovanile-programma-weekend-domani-derby-primavera-640010",
       "source": "milannews.it",
-      "date": "2026-12-18T18:30:47+00:00",
-      "summary": "Nel corso del suo editoriale per MilanNews."
+      "date": "2026-12-18T22:30:46+00:00",
+      "summary": "Il sito ufficiale del Milan riporta il programma del weekend delle squadre del Settore Giovanile rossonero: \"Il primo Derby stagionale della Primavera maschile apre il fine settimana del Settore Giovanile rossonero."
+    },
+    {
+      "id": "84eb45810d2e",
+      "title": "Fabregas non cita il Milan: “Scudetto? Inter favorita, magari la Lazio fa come il Leicester”",
+      "url": "https://www.milannews.it/l-avversario/fabregas-cita-milan-scudetto-inter-favorita-lazio-leicester-640004",
+      "source": "milannews.it",
+      "date": "2026-12-18T22:20:01+00:00",
+      "summary": "Domani alle ore 18:00 i rossoneri ospiteranno a San Siro il Como di Cesc Fabregas nell'ultimo match dell'anno per entrambe le squadre. Poche ore fa, il tecnico spagnolo ha parlato in conferenza stampa alla vigilia del match."
+    },
+    {
+      "id": "3dc231b3a7df",
+      "title": "Gasperini: \"Accetto la squalifica, ma quanto successo domenica non è normale\"",
+      "url": "https://www.milannews.it/news/gasperini-accetto-squalifica-successo-domenica-normale-639990",
+      "source": "milannews.it",
+      "date": "2026-12-18T22:10:51+00:00",
+      "summary": "(ANSA) - ROMA, 18 DIC - \"Ho avuto questa squalifica che è molto pesante, sarebbe nella mia facoltà fare ricorso. Ma accetto e pago fino in fondo, questo non significa che quello che è successo domenica sia normale."
+    },
+    {
+      "id": "ad896014fbc9",
+      "title": "Europa League, pugno duro dell'UEFA: il Marsiglia disputerà tutte le gare casalinghe a porte chiuse",
+      "url": "https://www.milannews.it/news/europa-league-violenze-tifosi-uefa-impone-porte-chiuse-marsiglia-640006",
+      "source": "milannews.it",
+      "date": "2026-12-18T22:00:44+00:00",
+      "summary": "(ANSA) - ROMA, 18 DIC - L'Uefa ha deciso che l'Olympique Marsiglia disputi a porte chiuse tutte le partite casalinghe di questa stagione di Europa League, in seguito ai gravi incidenti avvenuti durante la partita con il Levski Sofia disputata ..."
+    },
+    {
+      "id": "1ca4fef3b680",
+      "title": "Serie A, la classifica aggiornata: l'Inter stacca il Milan momentaneamente",
+      "url": "https://www.milannews.it/news/serie-a-classifica-aggiornata-inter-stacca-milan-momentaneamente-640028",
+      "source": "milannews.it",
+      "date": "2026-12-18T21:50:06+00:00",
+      "summary": "Questa la classifica aggiornata dopo Lecce-Inter 1-5."
+    },
+    {
+      "id": "d77fd6858c2f",
+      "title": "Serie A, Lecce-Inter 1-5. I nerazzurri prima rischiano, poi dilagano",
+      "url": "https://www.milannews.it/news/serie-a-lecce-inter-1-5-nerazzurri-rischiano-dilagano-640027",
+      "source": "milannews.it",
+      "date": "2026-12-18T21:40:43+00:00",
+      "summary": "L'Inter vince 5-1 in casa del Lecce, ma non è stata una partita così a senso unico come può suggerire il punteggio molto rotondo."
+    },
+    {
+      "id": "0ff2171af819",
+      "title": "Bucchioni avvisa: “Milan-Como partita straordinaria, il Como è più avanti”",
+      "url": "https://www.milannews.it/news/bucchioni-avvisa-milan-como-partita-straordinaria-como-avanti-640019",
+      "source": "milannews.it",
+      "date": "2026-12-18T21:30:32+00:00",
+      "summary": "Intervenuto a Maracana, trasmissione radio di Tuttomercatoweb.com, il collega Ezio Bucchioni ha commentato il big match di domani sera tra Milan e Como, in programma alle 18:00 a San Siro."
+    },
+    {
+      "id": "49bc2ae5c323",
+      "title": "Faccini: \"Milan? Puntano chiaramente allo Scudetto\"",
+      "url": "https://www.milannews.it/news/milan-scudetto-ruben-amorim-mercato-gerry-cardinale-faccini-tmw-radio-639900",
+      "source": "milannews.it",
+      "date": "2026-12-18T21:20:00+00:00",
+      "summary": "Dopo un quinto posto tanto inatteso, quanto cocente, il Milan ha stravolto tutto e quest'anno è ripartito con un nuovo ciclo."
+    },
+    {
+      "id": "7671805fd232",
+      "title": "Buscaglia: “Milan rimandato a Napoli, servono tre colpi forti a gennaio”",
+      "url": "https://www.milannews.it/news/buscaglia-severo-milan-rimandato-napoli-servono-colpi-forti-gennaio-639857",
+      "source": "milannews.it",
+      "date": "2026-12-18T21:10:48+00:00",
+      "summary": "Intervenuto in diretta durante Maracana, trasmissione Radio di TuttomercatoWeb, il giornalista Ricky Buscaglia ha risposto alla domanda in merito alla favorita per la vittoria dello scudetto tra Milan e Inter. Queste le sue parole."
+    },
+    {
+      "id": "f837b817db80",
+      "title": "Pochettino: \"Lo United, anche penultimo, è più attraente del 90% dei club\"",
+      "url": "https://www.milannews.it/news/premier-pochettino-united-penultimo-attraente-90-club-639992",
+      "source": "milannews.it",
+      "date": "2026-12-18T21:00:58+00:00",
+      "summary": "(ANSA) - ROMA, 18 DIC - Anche se in zona retrocessione in Premier League, attualmente è penultimo per differenza reti, il Manchester United resta \"sempre più attraente del 90% dei club di tutto il mondo\"."
+    },
+    {
+      "id": "591780d0da92",
+      "title": "Grimshaw al settore giovanile: \"Giocate sempre per la squadra e con il cuore\"",
+      "url": "https://www.milannews.it/news/milan-femminile-christy-grimshaw-discorso-giovani-festa-natale-san-siro-639938",
+      "source": "milannews.it",
+      "date": "2026-12-18T20:50:00+00:00",
+      "summary": "È stata una bella serata di festa quella di ieri a San Siro per il Milan che ha celebrato il Natale con tutto il club, mettendo però al centro dei festeggiamenti i ragazzi del settore giovanile come accaduto anc ..."
+    },
+    {
+      "id": "528c5bbc2445",
+      "title": "Maxi stangata al Marsiglia per gli incidenti contro il Levski Sofia: rischia anche l’esclusione dalle coppe",
+      "url": "https://www.milannews.it/dall-estero/maxi-stangata-marsiglia-incidenti-levski-sofia-rischia-l-esclusione-coppe-639999",
+      "source": "milannews.it",
+      "date": "2026-12-18T20:40:20+00:00",
+      "summary": "Il 26 novembre scorso, il Levski Sofia è volato in terra francese per giocare la quinta partita della loro Phase League di Europa League contro il Marsiglia."
+    },
+    {
+      "id": "ad7bc7081d76",
+      "title": "Luiso racconta di aver detto no al Milan per un motivo preciso",
+      "url": "https://www.milannews.it/news/luiso-racconta-ho-milan-volevo-giocare-639866",
+      "source": "milannews.it",
+      "date": "2026-12-18T20:30:02+00:00",
+      "summary": "Intervistato da Repubblica, Pasquale Luiso, ex attaccante del Piacenza, è tornato a parlare del gol in rovesciata segnato al Milan il 1° dicembre 1996: \"Sono passati trent'anni e sembra ieri."
+    },
+    {
+      "id": "0393b9823a15",
+      "title": "Passerini: \"Non so se vi siete accorti di una frase significativa detta da Cardinale\"",
+      "url": "https://www.milannews.it/news/cardinale-milan-questione-personale-rivincita-futuro-club-639974",
+      "source": "milannews.it",
+      "date": "2026-12-18T20:20:26+00:00",
+      "summary": "Carlos Passerini, giornalista del Corriere della Sera, si è così espresso sul suo canale Youtube commentando l'operato di Gerry Cardinale: \"I fatti dicono che oggi l'ambizione di Cardinale è concreta, la sua presenza ..."
+    },
+    {
+      "id": "e5696ad0c1e9",
+      "title": "Como, Diao: \"Il Milan sta facendo una buona stagione, ma noi vogliamo fare bene anche a San Siro\"",
+      "url": "https://www.milannews.it/l-avversario/como-diao-il-milan-buona-stagione-vogliamo-san-siro-639996",
+      "source": "milannews.it",
+      "date": "2026-12-18T20:10:14+00:00",
+      "summary": "Domani alle 18 il Como sarà impegnato sul campo del Milan nel match valido per la 16^ giornata di Serie A."
+    },
+    {
+      "id": "ee503a5de33a",
+      "title": "Caso Endrick, il post ironico di Ryanair sui social: \"Volerebbe con noi pur di lasciare il Real Madrid\"",
+      "url": "https://www.milannews.it/news/endrick-post-ironico-ryanair-social-volerebbe-pur-lasciare-real-madrid-640025",
+      "source": "milannews.it",
+      "date": "2026-12-18T20:00:19+00:00",
+      "summary": "Nelle ultime ore si parla molto del futuro di Endrick che ha manifestato anche pubblicamente il suo desiderio di lasciare il Real Madrid per andare a giocare con continuità: \"Mourinho è un grande allenatore."
+    },
+    {
+      "id": "aa502023e5c7",
+      "title": "L'Atalanta si qualifica direttamente agli ottavi di Conference League, ma per Sarri le favorite sono altre",
+      "url": "https://www.milannews.it/news/conference-league-sarri-ottima-interpretazione-match-inglesi-favorite-639950",
+      "source": "milannews.it",
+      "date": "2026-12-18T19:50:42+00:00",
+      "summary": "(ANSA) - ROMA, 17 DIC - \"La classifica della League Phase solitamente è sconfessata dai turni successivi. Squadre forti ce ne sono, è presto per dirci favoriti."
+    },
+    {
+      "id": "2af2caf55dfd",
+      "title": "Serie A, la Lazio domina anche a Frosinone ed è sempre più prima: la classifica aggiornata",
+      "url": "https://www.milannews.it/news/classifica-aggiornata-640002",
+      "source": "milannews.it",
+      "date": "2026-12-18T19:40:39+00:00",
+      "summary": "Al termine di Frosinone-Lazio, questa è la classifica aggiornata."
+    },
+    {
+      "id": "8d8425f65767",
+      "title": "Serie A, Frosinone-Lazio tennistica. I biancocelesti vincono 2-6",
+      "url": "https://www.milannews.it/news/risultato-frosinone-lazio-640001",
+      "source": "milannews.it",
+      "date": "2026-12-18T19:30:36+00:00",
+      "summary": "Al Benito Stirpe di Frosinone i ciociari hanno ospitato la capolista nel match che ha aperto la 16^ giornata di Serie A."
+    },
+    {
+      "id": "9137dac45108",
+      "title": "Il discorso di Vergine, responsabile del settore giovanile, alla festa di Natale del Milan",
+      "url": "https://www.milannews.it/news/milan-vincenzo-vergine-discorso-settore-giovanile-festa-natale-san-siro-639956",
+      "source": "milannews.it",
+      "date": "2026-12-18T19:20:00+00:00",
+      "summary": "Nella parte conclusiva della festa di Natale del Milan a San Siro, ieri sera, tra le personalità che sono intervenute dal palco anche Vincenzo Vergine, il responsabile del settore giovanile maschile."
+    },
+    {
+      "id": "e8a5ca074eca",
+      "title": "MN: Predicted Milan XI for Como six-pointer – a shift back to the four",
+      "url": "https://sempremilan.com/predicted-milan-xi-como-six-pointer",
+      "source": "sempremilan.com",
+      "date": "2026-12-18T19:00:00+00:00",
+      "summary": "Ruben Amorim will hope to end his first six months at AC Milan with a win against Como at San Siro on the weekend before Christmas.  With a win against Como, that conversation about the Champions League gets much louder, especially considering what they’ve done in the competition this season. Aside "
     },
     {
       "id": "6a8668d32908",
@@ -18,68 +178,12 @@
       "summary": "Despite his statements last night, Jose Mourinho is no more inclined to allow Endrick to leave Real Madrid for AC Milan.  It seemed that Milan had made a major step forward with their Endrick pursuit last night, when he announced his desire to leave the club in January. If anything, he spoke as if h"
     },
     {
-      "id": "a6f856a89908",
-      "title": "Un ex Real non crede che il Madrid sia nella condizione di rifiutare l'offerta per Endrick",
-      "url": "https://www.milannews.it/news/endrick-real-madrid-offerta-80-milioni-recompra-milan-mercato-639963",
-      "source": "milannews.it",
-      "date": "2026-12-18T18:20:58+00:00",
-      "summary": "Miguel Torres, ex calciatore del Real Madrid, si è così espresso a RadioestadioNoche sulla situazione di Endrick nella squadra di Mourinho dopo le dichiarazioni di ieri sera del talento brasiliano: \"In questo momento non lo avrei f ..."
-    },
-    {
-      "id": "869cda570e9e",
-      "title": "Letizia: \"La cosa che più ci ha fatto sanguinare è la separazione dal Maldini milanista, non il dirigente\"",
-      "url": "https://www.milannews.it/news/maldini-cardinale-hall-of-fame-krosche-storia-milan-639983",
-      "source": "milannews.it",
-      "date": "2026-12-18T18:10:05+00:00",
-      "summary": "Francesco Letizia, giornalista, si è così espresso sul suo canale Youtube commentando le parole di Gerry Cardinale su Paolo Maldini: \"Ieri le parole di Gerry Cardinale sono state molto chiare."
-    },
-    {
-      "id": "6de8bc47d2d6",
-      "title": "Davy Roef: \"Saelemaekers? Tecnicamente era una spanna sopra tutti all'Anderlecht. Tornerà più forte di prima e farà grandi cose per il Belgio e il Milan\"",
-      "url": "https://www.milannews.it/esclusive-mn/milan-esclusiva-davy-roef-alexis-saelemaekers-anderlecht-infortunio-belgio-639969",
-      "source": "milannews.it",
-      "date": "2026-12-18T18:00:00+00:00",
-      "summary": "Cresciuti calcisticamente nell’Anderlecht e compagni di squadra in Belgio, Davy Roef ha conosciuto da vicino i primi passi di Alexis Saelemaekers nel calcio professionistico."
-    },
-    {
       "id": "584e643776ad",
       "title": "Serie A preview: AC Milan vs. Como – Team news, opposition insight, stats and prediction",
       "url": "https://sempremilan.com/serie-a-preview-ac-milan-vs-como-2026-27",
       "source": "sempremilan.com",
       "date": "2026-12-18T18:00:00+00:00",
       "summary": "AC Milan play their final game of the calendar year on Saturday at San Siro, and it is a big one against Como. Milan’s six-game winning run came to an end last weekend, and the table tightened further as Inter and Roma also dropped points. The standings are finely poised, with Como hoping to break ["
-    },
-    {
-      "id": "f5bbee7f46bb",
-      "title": "PROBABILE FORMAZIONE - Verso Milan-Como: chi per Rabiot? C'è Ramos",
-      "url": "https://www.milannews.it/news/probabile-formazione-milan-como-serie-a-arbitro-dove-vederla-amorim-rabiot-ramos-639758",
-      "source": "milannews.it",
-      "date": "2026-12-18T17:52:00+00:00",
-      "summary": "Dopo il pareggio di Napoli, il Milan di Ruben Amorim vorebbe chiudere in maniera positiva il 2026 salutandolo con un successo contro una rivale diretta per la qualificazione alla prossima Champions League."
-    },
-    {
-      "id": "92ac8ef87ac5",
-      "title": "Fabregas avvisa: “Il campo l’ultima volta non era buono, non voglio prendere rischi. Saremo noi stessi”",
-      "url": "https://www.milannews.it/l-avversario/fabregas-avvisa-il-campo-l-ultima-buono-voglio-prendere-rischi-stessi-640003",
-      "source": "milannews.it",
-      "date": "2026-12-18T17:50:06+00:00",
-      "summary": "Domani alle ore 18:00 i rossoneri ospiteranno a San Siro il Como di Cesc Fabregas nell'ultimo match dell'anno per entrambe le squadre. Poche ore fa, il tecnico spagnolo ha parlato in conferenza stampa alla vigilia del match."
-    },
-    {
-      "id": "28a1ee9d0f46",
-      "title": "Cosa manca al Milan per lo Scudetto? La risposta di Giovanni Galli",
-      "url": "https://www.milannews.it/news/manca-milan-scudetto-risposta-giovanni-galli-639891",
-      "source": "milannews.it",
-      "date": "2026-12-18T17:40:00+00:00",
-      "summary": "Attualmente il Milan può dirsi ampiamente soddisfatto della sua stagione, con la gara con il Como a San Siro in programma sabato alle ore 18 che dirà ancora un po' di più di quelle che sono le ambizioni della squadr ..."
-    },
-    {
-      "id": "fb34641b4f84",
-      "title": "Lo sfogo di Endrick, Benito: \"Mourinho lo punirà. Ho visto parlare un uomo maturo, non ho visto il capriccio di un ragazzino\"",
-      "url": "https://www.milannews.it/news/sfogo-endrick-benito-mourinho-punira-parlare-maturo-capriccio-ragazzino-640016",
-      "source": "milannews.it",
-      "date": "2026-12-18T17:30:10+00:00",
-      "summary": "Marcos Benito, giornalista de El Chiringuito, intervenuto sul canale YouTube di Milan Vibes, ha parlato così di Endrick e del suo futuro dopo il suo annuncio di voler lasciare il Real Madrid a gennaio: \"Ieri ho visto parlare un uomo matur ..."
     },
     {
       "id": "38a2bcafa719",
@@ -90,44 +194,12 @@
       "summary": "Alessandro Nesta became one of the latest Hall of Fame inductees for AC Milan earlier this month and he’s spoken about the honour. When the defender vote was announced, most felt that it was really a vote for one place, if that. Indeed, Paolo Maldini seemed a sure thing and alongside him – as it […]"
     },
     {
-      "id": "39b1dbaf6a0c",
-      "title": "Le Iene portano l'88enne Paolo a Milanello: il suo sogno diventa realtà",
-      "url": "https://www.milannews.it/news/iene-portano-88enne-paolo-milanello-sogno-realta-639984",
-      "source": "milannews.it",
-      "date": "2026-12-18T17:20:36+00:00",
-      "summary": "Le Iene, noto programma di Italia Uno, ha mandato ieri in onda un bellissimo servizio nel quale hanno esaudito i sogni di tre anziani ricoverati in una RSA che, attraverso l'associazione \"Nipoti di Babbo Natale\", avevano chiesto dei reg ..."
-    },
-    {
-      "id": "0cbfde3a1a15",
-      "title": "Anche in Brasile spingono per Endrick al Milan: ha il diritto di non aspettare in eterno il Real Madrid",
-      "url": "https://www.milannews.it/primo-piano/brasile-spingono-endrick-milan-diritto-aspettare-eterno-real-madrid-640005",
-      "source": "milannews.it",
-      "date": "2026-12-18T17:10:54+00:00",
-      "summary": "In Spagna e in Italia si parla tanto del futuro di Endrick nelle ultime settimane, ma questo è un tema che fa notizia anche in Brasile, patria del giovane talento del Real Madrid che ieri ha preso posizione e ha chiesto pubblicamente ai Blanco ..."
-    },
-    {
-      "id": "e2f33787ab84",
-      "title": "Pronostico Milan-Como, i lariani in trasferta incassano sempre almeno un gol",
-      "url": "https://www.milannews.it/scommesse/pronostici/pronostico-milan-como-639865",
-      "source": "milannews.it",
-      "date": "2026-12-18T17:00:37+00:00",
-      "summary": "Dopo il pareggio di Napoli, che ha posto fine alla striscia di cinque vittorie consecutive, il Milan è chiamato a un'altra prova del nove. Arriva il Como di Cesc Fabregas, distante solamente due lunghezze."
-    },
-    {
       "id": "a0fef08441d1",
       "title": "GdS: Ramos’ scoring issues not a problem for Milan – why Amorim remains content",
       "url": "https://sempremilan.com/ramos-scoring-issues-not-problem-milan",
       "source": "sempremilan.com",
       "date": "2026-12-18T17:00:00+00:00",
       "summary": "Goncalo Ramos’ goalscoring record is a frustration for many AC Milan fans. However, that same view is not shared internally, by the squad or head coach. In an ideal world, Milan would’ve scored another 5-10 goals this season if Ramos had been firing. Yet, they’re hardly struggling to put the ball in"
-    },
-    {
-      "id": "10d3ab8301d9",
-      "title": "Fabregas sul Milan: “Mi piace quello che fanno, proposta diversa rispetto all’anno scorso. Hanno fatto un gran mercato”",
-      "url": "https://www.milannews.it/l-avversario/fabregas-milan-mi-piace-fanno-proposta-diversa-all-anno-scorso-gran-mercato-640007",
-      "source": "milannews.it",
-      "date": "2026-12-18T16:50:28+00:00",
-      "summary": "Domani alle ore 18:00 i rossoneri ospiteranno a San Siro il Como di Cesc Fabregas nell'ultimo match dell'anno per entrambe le squadre. Poche ore fa, il tecnico spagnolo ha parlato in conferenza stampa alla vigilia del match."
     },
     {
       "id": "467ec8fc7687",
@@ -138,14 +210,6 @@
       "summary": "Lorenzo Bettoni and Giancarlo Rinaldi return with a new episode of the Football Italia Show,..."
     },
     {
-      "id": "eaf6f066d1fb",
-      "title": "La finale di Supercoppa sarà occasione per promuovere iniziative dedicate all'inclusione e alla sostenibilità",
-      "url": "https://www.milannews.it/news/supercoppa-lega-calcio-serie-campo-sostenibilita-639982",
-      "source": "milannews.it",
-      "date": "2026-12-18T16:40:25+00:00",
-      "summary": "(ANSA) - ROMA, 18 DIC - La finale di Supercoppa italiana tra Inter e Lazio, in programma martedì prossimo a San Siro, sarà anche occasione per la Lega calcio serie A per promuovere iniziative dedicate all'inclusione, all'accessi ..."
-    },
-    {
       "id": "ec79bcd880d0",
       "title": "Fabregas highlights Milan’s ‘different’ approach under Amorim and Lazio-Leicester similarity",
       "url": "https://football-italia.net/fabregas-milan-approach-amorim-lazio-leicester/",
@@ -154,44 +218,12 @@
       "summary": "Como coach Cesc Fabregas praises ‘physical and talented’ Milan and sees Lazio as genuine title..."
     },
     {
-      "id": "065f1a8231a6",
-      "title": "Roncero: \"Per sbatterlo in faccia a Endrick, Mourinho in conferenza ha detto che...\"",
-      "url": "https://www.milannews.it/news/mourinho-endrick-conferenza-carlos-espi-real-madrid-milan-mercato-639961",
-      "source": "milannews.it",
-      "date": "2026-12-18T16:30:34+00:00",
-      "summary": "Tomas Roncero, giornalista spagnolo di AS, quotidiano sportivo di nota parte madridista, ha così espresso in diretta a El Larguero il suo disappunto nei confronti di Endrick dopo le sue dichiarazioni in cui chiedeva di lasciare il club al term ..."
-    },
-    {
       "id": "a75b3502e9fe",
       "title": "Romano: ‘A crack in Mourinho’s wall’ – Milan ready to ‘pay what it takes’ for Endrick",
       "url": "https://sempremilan.com/milan-ready-pay-what-it-takes-endrick",
       "source": "sempremilan.com",
       "date": "2026-12-18T16:30:00+00:00",
       "summary": "AC Milan are dreaming of signing Endrick and last night’s admission that he wants to leave Real Madrid was a major step towards that. It felt like Milan were beginning to lose hope with Endrick. He’s seemingly made it clear that he wanted to move to San Siro, but the walls in Madrid have been […]\nTh"
-    },
-    {
-      "id": "d59fe6315423",
-      "title": "Il Cagliari cambia proprietà: il primo messaggio del nuovo presidente",
-      "url": "https://www.milannews.it/news/gupta-lavoreremo-cagliari-forte-solido-639893",
-      "source": "milannews.it",
-      "date": "2026-12-18T16:20:17+00:00",
-      "summary": "(ANSA) - CAGLIARI, 17 DIC - Gestione economica, obiettivi sportivi e stadio. Sono alcuni dei temi toccati nella lettera ai tifosi, pubblicata sul sito web del Cagliari, del nuovo presidente rossoblù Prashant Gupta."
-    },
-    {
-      "id": "97a11bb6af4c",
-      "title": "Mourinho, post ad hoc per Endrick: lo abbraccia e scrive “RM Nation”. Indizio social?",
-      "url": "https://www.milannews.it/news/mourinho-abbraccia-endrick-sorridente-cena-natale-indizio-social-quiero-salir-brasiliano-640000",
-      "source": "milannews.it",
-      "date": "2026-12-18T16:10:01+00:00",
-      "summary": "Dopo le parole clamorose rilasciate ai microfoni dei media presenti allo stadio del Real Avila, ultimo avversario dei Blancos nella coppa di Spagna, il giorno seguente il Real Madrid ha organizzato il consueto pranzo di natale con la squadra, lo staf ..."
-    },
-    {
-      "id": "27aa848283b6",
-      "title": "L'orgoglio di Nesta: \"Entrare nella Hall of Fame del Milan non è come farlo nei club normali\"",
-      "url": "https://www.milannews.it/gli-ex/nesta-orgoglioso-inserito-hall-of-fame-milan-entrare-top-diavolo-farlo-club-normali-639998",
-      "source": "milannews.it",
-      "date": "2026-12-18T16:01:23+00:00",
-      "summary": "Alessandro Nesta, ex difensore rossonero e attuale allenatore dell'Avellino, è intervenuto in conferenza stampa alla vigilia della sfida contro la Carrarese e ha parlato così del suo ex compagno di squadra al Milan, Rino Gattuso, pr ..."
     },
     {
       "id": "36f978a73416",
@@ -208,30 +240,6 @@
       "source": "football-italia.net",
       "date": "2026-12-18T15:53:06+00:00",
       "summary": "Endrick’s transfer request to Real Madrid has drawn comparisons to other unhappy Real Madrid players..."
-    },
-    {
-      "id": "242e2c407943",
-      "title": "Como, Liberali verso il Milan: \"Sarà bellissimo tornare dove sono cresciuto. Camarda? Sono contento del suo gol, se lo merita\"",
-      "url": "https://www.milannews.it/gli-ex/como-liberali-milan-sara-bellissimo-tornare-cresciuto-camarda-contento-gol-merita-639997",
-      "source": "milannews.it",
-      "date": "2026-12-18T15:50:39+00:00",
-      "summary": "Quella di domani sera contro il Milan a San Siro sarà una partita speciale per Mattia Liberali, grande ex della partita."
-    },
-    {
-      "id": "692c6f006d03",
-      "title": "Troppi senatori (a cominciare da Galliani e Lotito) in Figc? Il Ministro elogia il tred",
-      "url": "https://www.milannews.it/news/abodi-senatori-figc-sport-occupa-politica-viceversa-639867",
-      "source": "milannews.it",
-      "date": "2026-12-18T15:40:22+00:00",
-      "summary": "(ANSA) - ROMA, 17 DIC - \"Troppi senatori in consiglio Figc? È la dimostrazione di come lo sport sappia occupare la politica e non viceversa. C'è stata grande fantasia e anche un bel pizzico di malafede."
-    },
-    {
-      "id": "f915cbe34831",
-      "title": "Pacchioni sullo Scudetto: “L’Inter è superiore ma ha rallentato, il Milan sta crescendo ma manca qualcosa”",
-      "url": "https://www.milannews.it/news/pacchioni-scudetto-l-inter-superiore-rallentato-639864",
-      "source": "milannews.it",
-      "date": "2026-12-18T15:30:12+00:00",
-      "summary": "Intervenuto in diretta durante Maracana, trasmissione Radio di TuttomercatoWeb, Paolo Pacchioni ha risposto alla domanda in merito alla favorita per la vittoria dello scudetto tra Milan e Inter. Queste le sue parole."
     },
     {
       "id": "8654c8bf3c47",
@@ -352,14 +360,6 @@
       "source": "sempremilan.com",
       "date": "2026-12-18T09:30:00+00:00",
       "summary": "There was a big twist in the Endrick saga last night as he publicly declared a desire to leave Real Madrid, and a response has arrived. It is no secret that Endrick is Milan’s number one target ahead of the January window, but their attempts have so far been met with strong resistance from Los […]\nT"
-    },
-    {
-      "id": "9e87cbe2b329",
-      "title": "Amorim discusses first Christmas with Milan, Como game and mercato meeting",
-      "url": "https://sempremilan.com/amorim-christmas-milan-como-mercato-meeting",
-      "source": "sempremilan.com",
-      "date": "2026-12-18T09:00:00+00:00",
-      "summary": "Ruben Amorim has described AC Milan as a ‘special’ club, while he insisted the plan is to act smartly in the January window. Last night was the Christmas party at San Siro, with the men’s and women’s first teams present at the stadium, along with all the players from the youth teams. Gerry Cardinale"
     },
     {
       "id": "c90e82023033",
