@@ -1,61 +1,165 @@
 {
-  "lastUpdated": "2026-12-22T20:12:46.560613+00:00",
+  "lastUpdated": "2026-12-23T01:01:20.962952+00:00",
   "articles": [
     {
-      "id": "43167b61d61d",
-      "title": "Ravezzani non ha dubbi: “Buon pareggio contro il Como, nel secondo tempo poteva anche vincerla”",
-      "url": "https://www.milannews.it/news/ravezzani-dubbi-buon-pareggio-como-poteva-vincerla-640442",
+      "id": "1a8ff7c7ea03",
+      "title": "TOP NEWS del 22 dicembre: il riscatto di Nkunku, le parole di Scaroni e il mercato di Cardinale",
+      "url": "https://www.milannews.it/news/top-news-22-dicembre-riscatto-nkunku-parole-scaroni-mercato-cardinale-640455",
       "source": "milannews.it",
-      "date": "2026-12-22T20:00:01+00:00",
+      "date": "2026-12-23T00:00:00+00:00",
+      "summary": "Altra giornata colma di notizie interessanti, dalle parole del presidente Scaroni sulla stagione dei rossoneri, alla concreta possibilità di riscatto di Nkunku da parte del Lipsia alle mosse di mercato di Cardinale. Queste le top news di oggi."
+    },
+    {
+      "id": "83b7cf2465a9",
+      "title": "Il messaggio social della compagna di Gila: “Grazie a tutti per l’affetto, avervi accanto fa la differenza)",
+      "url": "https://www.milannews.it/news/messaggio-social-compagna-gila-grazie-l-affetto-avervi-accanto-differenza-640460",
+      "source": "milannews.it",
+      "date": "2026-12-22T23:50:09+00:00",
+      "summary": "Mario Gila ha subito nell'ultima partita un bruttissimo infortunio che lo terrà lontano dai campi per minimo 9/10 mesi."
+    },
+    {
+      "id": "c766b1c6ebe6",
+      "title": "Testoni non ha dubbi: “Gila perdita importantissima, non sarà facile sostituirlo”",
+      "url": "https://www.milannews.it/news/testoni-dubbi-gila-perdita-importantissima-facile-sostituirlo-640441",
+      "source": "milannews.it",
+      "date": "2026-12-22T23:40:26+00:00",
+      "summary": "Edoardo Testoni, noto telecronista e giornalista sportivo di DAZN ha parlato così in esclusiva per MilanNews.it."
+    },
+    {
+      "id": "d0c39f08c16b",
+      "title": "'Hanno ucciso Diego', condannato lo staff medico di Maradona",
+      "url": "https://www.milannews.it/dall-estero/ucciso-diego-condannato-staff-medico-maradona-640453",
+      "source": "milannews.it",
+      "date": "2026-12-22T23:30:39+00:00",
+      "summary": "\"Diego Armando Maradona è stato ucciso\"."
+    },
+    {
+      "id": "5b8459c82ca1",
+      "title": "Serie A, il 2 gennaio si riparte: il calendario della 17^ giornata con date, orari e guida tv",
+      "url": "https://www.milannews.it/news/serie-a-2-gennaio-riparte-calendario-17-giornata-date-orari-guida-tv-640459",
+      "source": "milannews.it",
+      "date": "2026-12-22T23:20:52+00:00",
+      "summary": "Terminato il 2026 calcistico con la 16^ giornata, il secondo e il terzo giorno del nuovo anno le 20 squadre di Serie A riscenderanno in campo per i match validi la 17^ giornata. Di seguito date, orari e guida tv della giornata."
+    },
+    {
+      "id": "e20576e5ab46",
+      "title": "Supercoppa: Gattuso, 'immensa gioia, ora ce la godiamo ma ancora strada da fare'",
+      "url": "https://www.milannews.it/news/supercoppa-gattuso-immensa-gioia-ce-godiamo-strada-640464",
+      "source": "milannews.it",
+      "date": "2026-12-22T23:10:34+00:00",
+      "summary": "(ANSA) - ROMA, 22 DIC - \"È un'immensa gioia per quello che abbiamo creato in questi mesi. Venire qua ribattendo colpo su colpo a una squadra così è qualcosa di davvero importante."
+    },
+    {
+      "id": "ebe8821aa979",
+      "title": "Povero Endrick, quante umiliazioni. Un ripasso di psicologia per Mou. Decide Florentino. La colpa di Marinelli. Sotto l’albero… I believe it. BUON NATALE",
+      "url": "https://www.milannews.it/editoriale/povero-endrick-umiliazioni-ripasso-psicologia-mou-decide-florentino-colpa-marinelli-l-albero-believe-640420",
+      "source": "milannews.it",
+      "date": "2026-12-22T23:00:01+00:00",
+      "summary": "Lord Henry Wotton, uno dei protagonisti del romanzo di Oscar Wilde, “Il ritratto di Dorian Gray”, nel primo capitolo del libro, diceva: «Mi piacciono le persone più dei princìpi, e le persone senza princìpi mi p ..."
+    },
+    {
+      "id": "87a85158dc3f",
+      "title": "Gennaio sliding door della stagione tra mercato e partite: il calendario dei rossoneri è tostissimo!",
+      "url": "https://www.milannews.it/news/gennaio-sliding-door-stagione-mercato-partite-calendario-rossoneri-tostissimo-640450",
+      "source": "milannews.it",
+      "date": "2026-12-22T22:50:52+00:00",
+      "summary": "Con l'inizio di gennaio non apre solo la finestra di calciomercato invernale, ancor più fondamentale dopo il grave infortunio di Gila, ma si apre anche un mese pienissimo a livello di partite per i rossoneri."
+    },
+    {
+      "id": "da075f30337b",
+      "title": "Testoni sorpreso: “Sono colpito da Amorim, è bravo a cambiare in base alla partita. Mi piace tantissimo come comunica”",
+      "url": "https://www.milannews.it/news/testoni-sorpreso-sono-colpito-amorim-cambiare-base-partita-piace-tantissimo-comunica-640440",
+      "source": "milannews.it",
+      "date": "2026-12-22T22:40:48+00:00",
+      "summary": "Edoardo Testoni, noto telecronista e giornalista sportivo di DAZN ha parlato così in esclusiva per MilanNews.it."
+    },
+    {
+      "id": "3e4ee118d177",
+      "title": "Situazione Endrick, Il Milan vuole sorpassare Mourinho: Cardinale parla direttamente con Florentino",
+      "url": "https://www.milannews.it/calciomercato-milan/situazione-endrick-milan-vuole-sorpassare-mourinho-cardinale-parla-direttamente-florentino-640454",
+      "source": "milannews.it",
+      "date": "2026-12-22T22:30:22+00:00",
+      "summary": "La situazione di Endrick entra sempre più nel vivo. L'attaccante brasiliano è da parecchio tempo un sogno di mercato di Gerry Cardinale che non ha mai negato l'apprezzamento verso il talento classe 2006."
+    },
+    {
+      "id": "c65c84d4ef75",
+      "title": "Altro capolavoro della Lazio firmato Gennaro Gattuso: batte l’Inter a San Siro e vince il secondo trofeo da allenatore",
+      "url": "https://www.milannews.it/news/capolavoro-lazio-firmato-gattuso-batte-l-inter-san-siro-vince-trofeo-allenatore-640462",
+      "source": "milannews.it",
+      "date": "2026-12-22T22:20:54+00:00",
+      "summary": "Questa sera la Lazio ha scritto una pagina importante della sua storia. Partiti alla volta di Milano direzione San Siro, i biancocelesti hanno sfidato l'Inter nella finale di Supercoppa Italiana."
+    },
+    {
+      "id": "91c4a821b550",
+      "title": "Ravezzani ricorda: “Andare a +5 dal Como sarebbe stato ottimo, l’obiettivo è la Champions League”",
+      "url": "https://www.milannews.it/news/ravezzani-ricorda-andare-5-como-ottimo-l-obiettivo-champions-league-640445",
+      "source": "milannews.it",
+      "date": "2026-12-22T22:10:51+00:00",
       "summary": "Nel suo canale YouTube, Fabio Ravezzani è tornato a parlare dell’ultima partita di campionato del Milan che lo ha visto pareggiare 1-1 contro il Como a San Siro. Queste le sue parole."
     },
     {
-      "id": "a0b1607ae967",
-      "title": "Alcione Milano, visita a sorpresa: ecco Mike Maignan al centro sportivo",
-      "url": "https://www.milannews.it/news/alcione-milano-visita-sorpresa-maignan-visita-centro-sportivo-640430",
+      "id": "f0bc0cf6d898",
+      "title": "Apoteosi Lazio, batte l’Inter a San Siro e si aggiudica la Supercoppa Italiana",
+      "url": "https://www.milannews.it/news/lazio-perde-finale-supercoppa-italiana-seconda-sconfitta-stagione-640436",
       "source": "milannews.it",
-      "date": "2026-12-22T19:50:10+00:00",
-      "summary": "Visita a sorpresa per l'Alcione Milano: in occasione di un evento promozionale al centro sportivo Kennedy è arrivato anche Mike Maignan, portiere e capitano del Milan."
+      "date": "2026-12-22T22:00:16+00:00",
+      "summary": "Allo Stadio San Siro si è da poco conclusa la finale della Supercoppa Italiana tra Inter e Lazio. Una sfida che ha il sapore di lotta scudetto ha deciso questa sera una coppa molto sentita da entrambe le squadre."
     },
     {
-      "id": "aaf7a5ed0052",
-      "title": "Testoni: \"Se si vuole competere per lo scudetto i gol di Ramos sono pochi\"",
-      "url": "https://www.milannews.it/news/testoni-se-vuole-competere-scudetto-gol-ramos-pochi-640435",
+      "id": "d96998e94320",
+      "title": "Pellegatti: “Mourinho? Il Milan con classe non replica, che non ci nomini più. A Barcellona sono contenti ci sia lui sulla panchina del Real…”",
+      "url": "https://www.milannews.it/news/pellegatti-mourinho-milan-classe-replica-nomini-milan-barcellona-contenti-panchina-real-640451",
       "source": "milannews.it",
-      "date": "2026-12-22T19:40:01+00:00",
+      "date": "2026-12-22T21:50:49+00:00",
+      "summary": "Nel suo canale YouTube, Carlo Pellegatti ha commentato le parole di Mourinho in merito ad Endrick e al Milan rilasciate nell'ultima conferenza stampa dell'allenatore portoghese. Queste le sue parole."
+    },
+    {
+      "id": "13ca5e39d9c7",
+      "title": "Testoni sottolinea su Cardinale: “Ha fatto un cambio di marcia incredibile, la squadra ne beneficia”",
+      "url": "https://www.milannews.it/news/testoni-sottolinea-cardinale-ha-cambio-marcia-incredibile-squadra-beneficia-640439",
+      "source": "milannews.it",
+      "date": "2026-12-22T21:40:56+00:00",
       "summary": "Edoardo Testoni, noto telecronista e giornalista sportivo di DAZN ha parlato così in esclusiva per MilanNews.it."
     },
     {
-      "id": "0934ccd9e62a",
-      "title": "Supercoppa: Zaccagni, giochiamocela spensierati e a viso aperto",
-      "url": "https://www.milannews.it/news/supercoppa-zaccagni-giochiamocela-spensierati-viso-aperto-640444",
+      "id": "b1288626c326",
+      "title": "Serie A, chi è la squadra che commette più falli? Il dato del Milan è sorprendente. La classifica",
+      "url": "https://www.milannews.it/news/serie-a-squadra-commette-falli-dato-milan-sorprendente-classifica-640452",
       "source": "milannews.it",
-      "date": "2026-12-22T19:30:05+00:00",
-      "summary": "(ANSA) - MILANO, 21 DIC - \"Ce la metteremo tutta. La chiave è giocare spensierati, senza pressioni."
+      "date": "2026-12-22T21:30:43+00:00",
+      "summary": "Arrivati alla sedicesima giornata di Serie A, il campionato si è fermato per la sosta natalizia con data di ritorno fissata per sabato 2 dicembre, giorno in cui i rossoneri saranno ospiti alle 20:45 al Brianteo di Monza per affrontare Varela e ..."
     },
     {
-      "id": "2b4b7ef06cc0",
-      "title": "Moretto: \"Il Galatasaray non è contentissimo di Leao\"",
-      "url": "https://www.milannews.it/news/moretto-il-galatasaray-contentissimo-leao-640415",
+      "id": "6ca5d36b0e30",
+      "title": "Ravezzani analizza: “Il pareggio complica un po’ i piani del Milan ma ha dato indicazioni per il mercato”",
+      "url": "https://www.milannews.it/news/ravezzani-analizza-il-pareggio-complica-po-piani-milan-dato-indicazioni-mercato-640443",
       "source": "milannews.it",
-      "date": "2026-12-22T19:20:59+00:00",
-      "summary": "Dopo il travagliato addio al Milan - ceduto a titolo definitivo a 40 milioni circa - l'avventura turca di Rafa Leao non sta andando affatto come preventivato."
+      "date": "2026-12-22T21:20:01+00:00",
+      "summary": "Nel suo canale YouTube, Fabio Ravezzani è tornato a parlare dell’ultima partita di campionato del Milan che lo ha visto pareggiare 1-1 contro il Como a San Siro. Queste le sue parole."
     },
     {
-      "id": "7743209fe6d9",
-      "title": "Serginho stila la classifica di tutti i suoi ex compagni milanisti più veloci",
-      "url": "https://www.milannews.it/news/serginho-stila-classifica-compagni-milanisti-veloci-640423",
+      "id": "da7d95681da0",
+      "title": "Romano ribadisce: “Galatasaray su Endrick? Il brasiliano vuole solo il Milan. E continua a ribadirlo”",
+      "url": "https://www.milannews.it/calciomercato-milan/romano-ribadisce-galatasaray-endrick-brasiliano-vuole-milan-continua-ribadirlo-640458",
       "source": "milannews.it",
-      "date": "2026-12-22T19:10:10+00:00",
-      "summary": "Nel più classico dei contenuti social, Serginho - detto “Il Concorde - stila la classifica a piramide di tutti i suoi ex compagni milanisti più veloci.\n\n“Cafù: boeing (seconda fascia)."
+      "date": "2026-12-22T21:10:56+00:00",
+      "summary": "Nel suo canale YouTube, l'esperto di mercato Fabrizio Romano ha rivelato le ultime notizie in mertio alla vicenda Endrick-Milan. Queste le sue parole."
     },
     {
-      "id": "20ed439c062e",
-      "title": "Testoni (DAZN): \"Endrick interessante, ma prenderei un difensore. Che bravo Amorim! Sentite come parla di calcio?\"",
-      "url": "https://www.milannews.it/esclusive-mn/intervista-testoni-dazn-639515",
+      "id": "b4edb447b13f",
+      "title": "Romano rivela: “Ganiou nella lista del Milan per rimpiazzare Gila, il Lens vuole 50 milioni”",
+      "url": "https://www.milannews.it/calciomercato-milan/romano-rivela-ganiou-lista-milan-rimpiazzare-gila-difensore-apprezzato-molte-squadre-diversi-campion-640457",
       "source": "milannews.it",
-      "date": "2026-12-22T19:00:00+00:00",
-      "summary": "Edoardo Testoni, noto telecronista e giornalista sportivo di DAZN ha parlato così in esclusiva per MilanNews.it."
+      "date": "2026-12-22T21:00:01+00:00",
+      "summary": "Nel suo canale YouTube, l'esperto di mercato Fabrizio Romano ha rivelato che tra le tante squadre interessate al difensore centrale Ganiou, si aggiunge anche il Milan a causa dell'infortunio di Mario Gila. Queste le sue parole."
+    },
+    {
+      "id": "d220f3cc4210",
+      "title": "Pellegatti ragiona: “Tiago Gabriel potrebbe fare al caso del Milan, si ragiona anche sull’anno prossimo”",
+      "url": "https://www.milannews.it/news/pellegatti-ragiona-thiago-gabriel-milan-ragiona-sull-anno-prossimo-640449",
+      "source": "milannews.it",
+      "date": "2026-12-22T20:50:07+00:00",
+      "summary": "Nel suo canale YouTube, Carlo Pellegatti ha parlato di una ipotetico difensore che potrebbe arrivare al Milan a gennaio per sostituire Mario Gila: stiamo parlando di Tiago Gabriel del Lecce. Queste le sue parole."
     },
     {
       "id": "fbddebf8ed02",
@@ -66,54 +170,6 @@
       "summary": "With the final game of 2026 in the books, things are generally looking quite positive for AC Milan in year one under Ruben Amorim. Milan head into the Christmas break in a relatively solid position. They are third in Serie A, albeit seven points behind the league-leaders Lazio. The unbeaten run stan"
     },
     {
-      "id": "977613ea255d",
-      "title": "Figc, Simonelli candidato a vicepresidenza vicaria: \"La Serie A è la locomotiva del sistema\"",
-      "url": "https://www.milannews.it/news/figc-simonelli-candidato-vicepresidenza-vicaria-serie-locomotiva-sistema-640431",
-      "source": "milannews.it",
-      "date": "2026-12-22T18:50:08+00:00",
-      "summary": "(ANSA) - MILANO, 22 DIC - \"L'assemblea mi ha dato mandato di candidarmi alla vicepresidenza vicaria perché riteniamo che la Serie A non possa essere esclusa dalle posizioni di vertice della federazione\"."
-    },
-    {
-      "id": "a407c945edf2",
-      "title": "Palladini: \"Vedo Ramos ricevere il pallone a 45 metri dalla porta avversaria e non credo sia una sua scelta\"",
-      "url": "https://www.milannews.it/news/palladini-vedro-ramos-ricevere-pallone-45-metri-porta-avversaria-credo-scelta-640438",
-      "source": "milannews.it",
-      "date": "2026-12-22T18:40:50+00:00",
-      "summary": "Il giornalista Enzo Palladini, intervenuto alla radio di Tuttomercatoweb.com, durante Maracanà, ha parlato del momento di Gonçalo Ramos in questa prima parte di stagione in rossonero."
-    },
-    {
-      "id": "76fe5e401f47",
-      "title": "Ganiou al centro del mercato invernale: il Lens chiede 45 milioni. Il Milan si informa",
-      "url": "https://www.milannews.it/calciomercato-milan/ganiou-centro-mercato-invernale-lens-spera-asta-arrivare-45-cartellino-640433",
-      "source": "milannews.it",
-      "date": "2026-12-22T18:29:22+00:00",
-      "summary": "Il nome di Ismaelo Ganiou potrebbe essere tra i più caldi dell'imminente mercato invernale: inizialmente l'idea era quella di terminare la stagione al Lens, anche per una questione di continuità e crescita senza particolari pres ..."
-    },
-    {
-      "id": "fa095df4fa5c",
-      "title": "Kostic premiato in Montenegro come 2007 più promettente",
-      "url": "https://www.milannews.it/news/kostic-premiato-montenegro-2007-promettente-640424",
-      "source": "milannews.it",
-      "date": "2026-12-22T18:20:36+00:00",
-      "summary": "Andrej Kostić, attaccante del Milan in prestito allo Sparta Rotterdam, ha ricevuto il riconoscimento di calciatore più promettente del Montenegro nella classe 2007 per il 2026, assegnato dalla Federcalcio montenegrina (FSCG)."
-    },
-    {
-      "id": "73172cf8736d",
-      "title": "Cardinale pronto ad investire ulteriormente nel campo dell'informazione: possibile una nuova piattaforma di informazione calcistica",
-      "url": "https://www.milannews.it/news/cardinale-pronto-investire-ulteriormente-campo-informazione-possibile-nuova-piattaforma-informazione-640432",
-      "source": "milannews.it",
-      "date": "2026-12-22T18:09:18+00:00",
-      "summary": "Un coverage di The Ankler - con intervista annessa - su Gerry Cardinale rivela che il numero uno di RedBird non sta investendo solo in cinema, televisione e sport."
-    },
-    {
-      "id": "991dfadc567a",
-      "title": "L'umiltà di Amorim: \"Voglio sfruttare le vacanze per rivedere tutte le partite e migliorare la squadra. Dopo lo United il mio ego è molto più piccolo di prima\"",
-      "url": "https://www.milannews.it/news/umilta-amorim-voglio-sfruttare-vacanze-rivedere-partite-migliorare-squadra-united-ego-piccolo-prima-640427",
-      "source": "milannews.it",
-      "date": "2026-12-22T18:00:00+00:00",
-      "summary": "Il Milan chiude il 2026 al terzo posto in classifica in Serie A ed un percorso in Europa League raddrizzato dopo diversi scivoloni: il lavoro iniziale di Ruben Amorim è andato sicuramente oltre le aspettative generali di pubblico e critica."
-    },
-    {
       "id": "baea545dedaf",
       "title": "MN: Milan willing to remain patient over Van Dijk and Inacio despite urgent need",
       "url": "https://sempremilan.com/milan-willing-patient-van-dijk-inacio",
@@ -122,68 +178,12 @@
       "summary": "AC Milan are looking for a new centre-back ahead of the January window, but are keeping an eye on names for the summer too. MilanNews confirm that Milan – after Mario Gila’s injury – have made signing a central defender their priority.  There are already several names that have surfaced and resurfac"
     },
     {
-      "id": "b51d8bc6b4c5",
-      "title": "Come seguire MilanNews nella Ricerca Google e in Discover con i Preferiti",
-      "url": "https://www.milannews.it/news/seguire-milannews-ricerca-google-discover-preferiti-640426",
-      "source": "milannews.it",
-      "date": "2026-12-22T17:50:31+00:00",
-      "summary": "Google ha riunito le Fonti preferite della Ricerca e la funzione Segui di Discover nei Preferiti. Aggiungendo MilanNews."
-    },
-    {
-      "id": "bc0fbff3aa0c",
-      "title": "Nkunku rinato in Bundesliga: senza il peso della maglia del Milan è tornato a ottimi livelli",
-      "url": "https://www.milannews.it/news/nkunku-rinato-bundesliga-peso-maglia-milan-tornato-ottimi-livelli-640425",
-      "source": "milannews.it",
-      "date": "2026-12-22T17:40:18+00:00",
-      "summary": "Come per Fullkrug, l'aria tedesca ha fatto rinascere calcisticamente Nkunku."
-    },
-    {
-      "id": "1daf7555b802",
-      "title": "Milan, Amass dello United nel mirino. Amorim l'ha fatto esordire in Premier League",
-      "url": "https://www.milannews.it/calciomercato-milan/milan-amass-united-mirino-amorim-esordire-premier-league-640429",
-      "source": "milannews.it",
-      "date": "2026-12-22T17:29:19+00:00",
-      "summary": "Stando a quanto riferisce Sky Sport UK, Harry Amass potrebbe lasciare il Manchester United durante il mercato invernale: può uscire sia in prestito che con un trasferimento a titolo definitivo."
-    },
-    {
-      "id": "632cc53c10a0",
-      "title": "Hardung lascia l'Eintracht: divorzio ufficiale dal primo gennaio 2027",
-      "url": "https://www.milannews.it/news/hardung-lascia-eintracht-divorzio-ufficiale-gennaio-2027-640428",
-      "source": "milannews.it",
-      "date": "2026-12-22T17:20:01+00:00",
-      "summary": "Nella giornata odierna l'Eintrach Francoforte ha comunicato che le strade lavorative con Timo Hardung, DS del club, si separano: il giornalista di Sky DE Florian Plettemberg scrive che la separazione avrà effetto ufficialmente a partire da ..."
-    },
-    {
       "id": "91de782ab1f9",
       "title": "Reports: Galatasaray enter Endrick race but Milan have agreed five-year terms",
       "url": "https://sempremilan.com/galatasaray-endrick-milan-five-year-terms",
       "source": "sempremilan.com",
       "date": "2026-12-22T17:20:00+00:00",
       "summary": "There could yet be another twist in the Endrick saga, as Galatasaray have emerged as competition to land him. Milan seem to be sitting back and waiting for guidance on the next steps when it comes to Endrick. They have made their desire to sign him very clear, with big money potentially on the table"
-    },
-    {
-      "id": "bdc1b54dd1a1",
-      "title": "Cagliari, lesione al soleo: Mina fuori per qualche settimana",
-      "url": "https://www.milannews.it/news/calcio-cagliari-lesione-soleo-mina-settimana-640422",
-      "source": "milannews.it",
-      "date": "2026-12-22T17:10:06+00:00",
-      "summary": "(ANSA) - CAGLIARI, 22 DIC - Lesione al soleo della gamba sinistra per il difensore del Cagliari Yerri Mina. Il centrale colombiano, uscito per infortunio domenica scorsa a Torino, dovrà rimanere fuori per qualche settimana."
-    },
-    {
-      "id": "7de1edc77221",
-      "title": "Milan, che affare cedere Leao. 40 milioni per un calciatore che ha poco da dire anche in Turchia",
-      "url": "https://www.milannews.it/primo-piano/milan-affare-cedere-leao-40-calciatore-turchia-640411",
-      "source": "milannews.it",
-      "date": "2026-12-22T17:00:00+00:00",
-      "summary": "Il Milan in estate l'ha ceduto per circa 40 milioni di euro a titolo definitivo, e a guardare questa prima metà di stagione qualcuno potrebbe dire \"Per fortuna!\"."
-    },
-    {
-      "id": "cdf65e440936",
-      "title": "Supercoppa Italiana, l'albo d'oro: Juventus in testa, seguono Milan e Inter",
-      "url": "https://www.milannews.it/news/supercoppa-italiana-albo-oro-juventus-testa-seguono-milan-inter-640421",
-      "source": "milannews.it",
-      "date": "2026-12-22T16:50:47+00:00",
-      "summary": "È il giorno della Supercoppa Italiana: stasera si sfidano a San Siro l'Inter campione d'Italia e la Lazio finalista dell'ultima Coppa Italia. Fischio d'inizio alle ore 21."
     },
     {
       "id": "d07e58b04acb",
