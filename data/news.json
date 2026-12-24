@@ -1,6 +1,110 @@
 {
-  "lastUpdated": "2026-12-23T21:48:59.602246+00:00",
+  "lastUpdated": "2026-12-24T02:14:11.244635+00:00",
   "articles": [
+    {
+      "id": "3f26ce6e56dd",
+      "title": "TOP NEWS del 23 dicembre: il Milan non molla Endrick, Burgess su Tresoldi e le ultime da Milanello",
+      "url": "https://www.milannews.it/news/top-news-23-dicembre-milan-molla-endrick-burgess-tresoldi-ultime-milanello-640598",
+      "source": "milannews.it",
+      "date": "2026-12-24T00:00:29+00:00",
+      "summary": "Antiviglia di Natale tra calciomercato, lavoro a Milanello e due esclusive targate MilanNews.it: una al collega di DAZN Tommaso Turci, l'altra alla leggenda dell'Union Saint-Gillois Burgess."
+    },
+    {
+      "id": "d7ad0f930814",
+      "title": "Pellegatti: \"Attenzione alla suggestione Romagnoli. Non mi azzardo a dire che arriva, ma colloqui ci sono stati\"",
+      "url": "https://www.milannews.it/calciomercato-milan/pellegatti-attenzione-suggestione-romagnoli-azzardo-arriva-colloqui-stati-640577",
+      "source": "milannews.it",
+      "date": "2026-12-23T23:48:00+00:00",
+      "summary": "Nel corso del consueto video aggiornamento sul suo canale YouTube, Carlo Pellegatti ha parlato della suggestione Alessio Romagnoli per la difesa del Milan, alla ricerca di un sostituto di Mario Gila, dato che l'ex capitano rossonero sarebbe inten ..."
+    },
+    {
+      "id": "82a78ff484ff",
+      "title": "Burgess: \"Tresoldi? Ho incontrato attaccanti più forti, ma ci sono delle somiglianze con Kane...\"",
+      "url": "https://www.milannews.it/news/burgess-tresoldi-incontrato-attaccanti-forti-somiglianze-kane-640568",
+      "source": "milannews.it",
+      "date": "2026-12-23T23:36:07+00:00",
+      "summary": "Intervistato in esclusiva da Alessandro Schiavone per MilanNews."
+    },
+    {
+      "id": "2ae07e683331",
+      "title": "Gol annullato a Ramos in Milan-Como, Cassano: \"Per me è regolare. L'errore è di Butez...\"",
+      "url": "https://www.milannews.it/news/gol-annullato-ramos-milan-como-cassano-per-regolare-errore-butez-640550",
+      "source": "milannews.it",
+      "date": "2026-12-23T23:24:18+00:00",
+      "summary": "Nel corso del consueto appuntamento con il programma Twitch 'Viva el Futbol', l'ex calciatore di Milan ed Inter, fra le altre, Antonio Cassano, ha detto la sua sul delicato momento che sta attraversando Gonçalo Ramos, che nono ..."
+    },
+    {
+      "id": "dc0b3cab0fa4",
+      "title": "De Siervo: \"Con telecamera Lotito calcio narrato come cinema\"",
+      "url": "https://www.milannews.it/news/de-siervo-lazio-telecamera-lotito-calcio-narrato-cinema-640538",
+      "source": "milannews.it",
+      "date": "2026-12-23T23:12:55+00:00",
+      "summary": "(ANSA) - ROMA, 23 DIC - Il calcio si fa narrazione cinematografica grazie a un 'regista' d'eccezione come Claudio Lotito."
+    },
+    {
+      "id": "d8f430c12a39",
+      "title": "Mercato: fate come con Kjaer 2021. Voti: Cardinale la rivelazione, 9 a Rabiot e Gila, 7 ad Amorim",
+      "url": "https://www.milannews.it/editoriale/milan-pagelle-2026-cardinale-rivelazione-rabiot-gila-amorim-mercato-kjaer-endrick-640539",
+      "source": "milannews.it",
+      "date": "2026-12-23T23:00:00+00:00",
+      "summary": "Partiamo dal mercato che è poi l’argomento del giorno."
+    },
+    {
+      "id": "e16fceb15021",
+      "title": "Pedullà: \"Endrick in stand-by. Al Milan piace molto Scamacca\"",
+      "url": "https://www.milannews.it/calciomercato-milan/pedulla-endrick-stand-by-milan-piace-scamacca-640594",
+      "source": "milannews.it",
+      "date": "2026-12-23T22:50:57+00:00",
+      "summary": "Intervenuto sui propri canali social, l'esperto di calciomercato Alfredo Pedullà ha parlato dell'attivissimo calciomercato degli attaccanti, inserendo nel calderone anche il centravanti dell'Atalanta Gianluca Scamacca, il quale pia ..."
+    },
+    {
+      "id": "5efd9f2a1fc7",
+      "title": "Pellegatti: \"Suggestione Scamacca, è stato proposto al Milan\"",
+      "url": "https://www.milannews.it/calciomercato-milan/pellegatti-suggestione-scamacca-proposto-milan-640576",
+      "source": "milannews.it",
+      "date": "2026-12-23T22:40:42+00:00",
+      "summary": "Nel corso del consueto appuntamento con il video aggiornamento sul suo canale YouTube, Carlo Pellegatti ha parlato del calciomercato in entrata del Milan, facendo anche il nome di Gianluca Scamacca come possibile suggestione per rinforzare l' ..."
+    },
+    {
+      "id": "efd610fd8291",
+      "title": "Nicolodi su Krösche: \"È un genio assoluto. A scoprire talenti è un fenomeno\"",
+      "url": "https://www.milannews.it/news/nicolodi-krosche-e-genio-assoluto-scoprire-talenti-fenomeno-640574",
+      "source": "milannews.it",
+      "date": "2026-12-23T22:30:13+00:00",
+      "summary": "Nel corso dell'ultima puntata del podcast \"Dritto&Sport\", l'esperto di Bundesliga Pietro Nicolodi ha parlato anche di Milan soffermandosi in modo particolare sull'analisi della figura di Markus Krösche, dallo scorso 1&d ..."
+    },
+    {
+      "id": "a60fa56a149c",
+      "title": "Capello promuove Amorim: \"Sta facendo molto bene, mi piace come gioca il Milan in questo momento\"",
+      "url": "https://www.milannews.it/gli-ex/capello-promuove-amorim-sta-bene-piace-gioca-milan-momento-640565",
+      "source": "milannews.it",
+      "date": "2026-12-23T22:20:15+00:00",
+      "summary": "Fabio Capello, ex tecnico rossonero, intervistato da Andersinho Marques per Sport TV, ha commentato così il lavoro di Ruben Amorim sulla panchina del Milan: \"Sta facendo molto bene, perché ha sempre qualità tecnica, e Amorim ..."
+    },
+    {
+      "id": "b8433b93b528",
+      "title": "Burgess: \"Tresoldi ha fatto molto bene qui in Belgio ed anche in Champions League. Quindi perché non dovrebbe farlo pure in Italia?\"",
+      "url": "https://www.milannews.it/news/burgess-tresoldi-belgio-champions-league-dovrebbe-farlo-italia-640567",
+      "source": "milannews.it",
+      "date": "2026-12-23T22:10:33+00:00",
+      "summary": "Intervistato in esclusiva da Alessandro Schiavone per MilanNews."
+    },
+    {
+      "id": "788dd87d4163",
+      "title": "Il Milan lascerà partire Camarda a gennaio solo ad una condizione",
+      "url": "https://www.milannews.it/calciomercato-milan/milan-lascera-partire-camarda-gennaio-condizione-640563",
+      "source": "milannews.it",
+      "date": "2026-12-23T22:00:00+00:00",
+      "summary": "Intervenuto sul canale YouTube di Fabrizo Romano, Matteo Moretto ha parlato così del futuro di Francesco Camarda che sembra destinato a lasciare il Milan a gennaio in prestito per andare a giocare con continuità: \"Camarda è  ..."
+    },
+    {
+      "id": "30e9d2ee2f92",
+      "title": "Turci intrigato dal colpo Endrick: \"Ha grandissimo potenziale. Mi stuzzica vederlo in Serie A, vuole consacrarsi\"",
+      "url": "https://www.milannews.it/news/turci-intrigato-colpo-endrick-ha-grandissimo-potenziale-stuzzica-vederlo-serie-a-vuole-consacrarsi-640554",
+      "source": "milannews.it",
+      "date": "2026-12-23T21:50:09+00:00",
+      "summary": "Intervenuto in esclusiva ai microfoni di MilanNews."
+    },
     {
       "id": "bbb6d9ba7daa",
       "title": "Galliani: \"Se non ci fosse stata la follia mia e del signor Berlusconi non avremmo mai fatto otto finali europee al Milan\"",
@@ -66,86 +170,6 @@
       "summary": "Nel corso del consueto appuntamento con il programma Twitch 'Viva el Futbol', l'ex attaccante di Inter e Bari, fra le altre, Nicola Ventola, ha detto la sua sul delicato momento che sta attraversando Gonçalo Ramos, che nonosta ..."
     },
     {
-      "id": "08b70e3bfb58",
-      "title": "Adani: \"Il popolo rossonero sembra abbia già abbandonato Ramos, perché la parte che non è pro è molto contro...\"",
-      "url": "https://www.milannews.it/news/adani-il-popolo-rossonero-abbandonato-ramos-pro-contro-640552",
-      "source": "milannews.it",
-      "date": "2026-12-23T20:30:27+00:00",
-      "summary": "Nel corso del consueto appuntamento con il programma Twitch 'Viva el Futbol', l'ex calciatore di Inter e Fiorentina, fra le altre, Daniele Adani, ha detto la sua sul delicato momento che sta attraversando Gonçalo Ramos, che no ..."
-    },
-    {
-      "id": "3a32bedeb63d",
-      "title": "Ceferin apre alla Russia adducendo il fatto che un atleta non possa dire a Putin di fermare la guerra",
-      "url": "https://www.milannews.it/news/ceferin-apre-russia-pensate-atleta-putin-fermare-guerra-640523",
-      "source": "milannews.it",
-      "date": "2026-12-23T20:20:29+00:00",
-      "summary": "(ANSA) - ROMA, 23 DIC - \"Secondo me tutto questo è molto sbagliato\": Aleksander Ceferin, dopo oltre quattro anni di bando per il calcio russo, e' convinto che e' ora di dire basta e riaprire le porte dell'Uefa al calcio d ..."
-    },
-    {
-      "id": "0bf47fb397d3",
-      "title": "Christian Burgess: \"Tresoldi? È forte anche se non è al livello di Kane e Lautaro. È da Milan ma lascerà Bruges in estate\"",
-      "url": "https://www.milannews.it/news/christian-burgess-tresoldi-forte-livello-kane-lautaro-milan-lascera-bruges-estate-640564",
-      "source": "milannews.it",
-      "date": "2026-12-23T20:10:12+00:00",
-      "summary": "Christian Burgess è una vera e propria bandiera dell'Union Saint-Gilloise, club con cui nel 2025 ha conquistato uno storico campionato belga, il primo dopo 90 anni di attesa per la società di Bruxelles."
-    },
-    {
-      "id": "b251e35c1ddf",
-      "title": "Amorim lo chiama al Milan: il rendimento di Araujo sotto la gestione del portoghese ai tempi dello Sporting",
-      "url": "https://www.milannews.it/calciomercato-milan/amorim-chiama-milan-rendimento-araujo-gestione-portoghese-tempi-sporting-640558",
-      "source": "milannews.it",
-      "date": "2026-12-23T20:00:50+00:00",
-      "summary": "Oltre al discorso difensore e prima punta, il Milan cercherà di regalare a Ruben Amorim anche un nuovo esterno di sinistra nel prossimo calciomercato invernale."
-    },
-    {
-      "id": "b6c5b56e2491",
-      "title": "Turci sul Milan: \"Con Amorim vedo un'identità precisa, ma il lavoro da fare è ancora tantissimo\"",
-      "url": "https://www.milannews.it/news/turci-milan-con-amorim-vedo-identita-precisa-lavoro-tantissimo-640530",
-      "source": "milannews.it",
-      "date": "2026-12-23T19:50:05+00:00",
-      "summary": "Nell'intervista rilasciata a Milannews."
-    },
-    {
-      "id": "96511ef0ea29",
-      "title": "Moretto: \"Non sarà facile sostituire Gila. ll Milan cerca un difensore di piede destro\"",
-      "url": "https://www.milannews.it/calciomercato-milan/moretto-non-facile-sostituire-gila-ll-milan-cerca-difensore-piede-destro-640562",
-      "source": "milannews.it",
-      "date": "2026-12-23T19:40:52+00:00",
-      "summary": "In un video pubblicato sul canale YouTube di Fabrizo Romano, Matteo Moretto ha parlato così del futuro di Francesco Camarda che sembra destinato a lasciare il Milan a gennaio in prestito per andare a giocare con continuità: \"Camard ..."
-    },
-    {
-      "id": "1e473ac6d73e",
-      "title": "Adani su Ramos: \"Non so dove arriverà, sta regredendo, però gli rinnovo la fiducia...\"",
-      "url": "https://www.milannews.it/news/adani-ramos-non-so-arrivera-regredendo-rinnovo-fiducia-640551",
-      "source": "milannews.it",
-      "date": "2026-12-23T19:30:02+00:00",
-      "summary": "Nel corso del consueto appuntamento con il programma Twitch 'Viva el Futbol', l'ex calciatore di Inter e Fiorentina, fra le altre, Daniele Adani, ha detto la sua sul delicato momento che sta attraversando Gonçalo Ramos, che no ..."
-    },
-    {
-      "id": "db8bf9fa7e99",
-      "title": "Cassano: \"Continuo ad avere grande stima di Ramos, ma a malincuore il Milan gioca uno in meno\"",
-      "url": "https://www.milannews.it/news/cassano-continuo-stima-ramos-malincuore-milan-gioca-meno-640548",
-      "source": "milannews.it",
-      "date": "2026-12-23T19:20:12+00:00",
-      "summary": "Nel corso del consueto appuntamento con il programma Twitch 'Viva el Futbol', l'ex calciatore di Milan ed Inter, fra le altre, Antonio Cassano, ha detto la sua sul delicato momento che sta attraversando Gonçalo Ramos, che nono ..."
-    },
-    {
-      "id": "935b811da853",
-      "title": "Coppa Italia Women, andata quarti di finale: Milan-Juventus il 19 gennaio alle 18",
-      "url": "https://www.milannews.it/milan-femminile/coppa-italia-women-andata-quarti-finale-milan-juventus-19-gennaio-18-640544",
-      "source": "milannews.it",
-      "date": "2026-12-23T19:10:29+00:00",
-      "summary": "Sarà la sfida tra Milan e Juventus, in programma martedì 19 gennaio alle 18, ad aprire l’andata dei quarti di finale di Coppa Italia Women."
-    },
-    {
-      "id": "da072e25d360",
-      "title": "Chi può essere un post-Modric valido? Per iniziare c'è una possibile occasione a parametro zero",
-      "url": "https://www.milannews.it/primo-piano/post-modric-valido-iniziare-possibile-occasione-parametro-zero-640504",
-      "source": "milannews.it",
-      "date": "2026-12-23T19:00:00+00:00",
-      "summary": "Nel mondo Milan tutti sperano ovviamente di dover vivere questo momento il più in la nel tempo possibile, ma bisogna anche iniziare a capire come si potrà sostituire Luka Modric una volta che sceglierà di smettere di giocare."
-    },
-    {
       "id": "2d047b64885c",
       "title": "Amorim’s ‘Milan rebuild’ underway: Squad value rockets after positive start",
       "url": "https://sempremilan.com/amorim-milan-rebuild-underway-squad-value-rockets",
@@ -154,36 +178,12 @@
       "summary": "When Ruben Amorim was appointed the new head coach of AC Milan, there were a few questions asked. However, those seem to be in the past now. Hiring Amorim—even if you liked the appointment—was going to be a risk. The Portuguese’s stock was low after disappointing with Sporting and Milan needed guara"
     },
     {
-      "id": "2e8d5c66ed5b",
-      "title": "Pulisic di nuovo decisivo. Turci: \"Giocatore di alto livello. In questo sistema di gioco si può esaltare sempre di più\"",
-      "url": "https://www.milannews.it/news/pulisic-decisivo-turci-giocatore-alto-livello-sistema-gioco-esaltare-piu-640531",
-      "source": "milannews.it",
-      "date": "2026-12-23T18:51:15+00:00",
-      "summary": "Nell'intervista rilasciata a Milannews."
-    },
-    {
       "id": "c8bbae60e6c8",
       "title": "Report Maxi Araujo back on Milan radar for under €40m",
       "url": "https://football-italia.net/report-maxi-araujo-back-on-milan-radar-40m/",
       "source": "football-italia.net",
       "date": "2026-12-23T18:41:41+00:00",
       "summary": "Milan hope that the presence of coach Ruben Amorim can help bring down the asking..."
-    },
-    {
-      "id": "d0fb7cf3a7cb",
-      "title": "Moretto sul Milan: \"Prima di lasciar partire Camarda vuole avere in pugno il sostituto\"",
-      "url": "https://www.milannews.it/calciomercato-milan/moretto-milan-prima-lasciar-partire-camarda-vuole-pugno-sostituto-640560",
-      "source": "milannews.it",
-      "date": "2026-12-23T18:40:33+00:00",
-      "summary": "Intervenuto sul canale YouTube di Fabrizo Romano, Matteo Moretto ha parlato così del futuro di Francesco Camarda che sembra destinato a lasciare il Milan a gennaio in prestito per andare a giocare con continuità: \"Camarda è  ..."
-    },
-    {
-      "id": "fda059ff3c1c",
-      "title": "Idea Wesley Fofana per la difesa del Milan, ma c'è l'ostacolo ingaggio",
-      "url": "https://www.milannews.it/calciomercato-milan/idea-wesley-fofana-difesa-milan-ostacolo-ingaggio-640561",
-      "source": "milannews.it",
-      "date": "2026-12-23T18:20:42+00:00",
-      "summary": "Stando a quanto riportato dai colleghi del Daily Mail, per sostituire Mario Gila il Milan starebbe seriamente valutando la candidatura di Wesley Fofana, anche se al momento non risultato contatti ufficiali tra il Diavolo e il Chelsea."
     },
     {
       "id": "b70ddc9c253c",
