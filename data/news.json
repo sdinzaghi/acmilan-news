@@ -1,13 +1,253 @@
 {
-  "lastUpdated": "2026-12-25T09:53:11.251970+00:00",
+  "lastUpdated": "2026-12-25T17:02:47.680873+00:00",
   "articles": [
     {
-      "id": "31a728ca525a",
-      "title": "Di Marzio: \"Per il ruolo di braccetto di destra ho visto un Palma di grandissima prospettiva futura. Ma non voglio essere io a dare consigli...\"",
-      "url": "https://www.milannews.it/calciomercato-milan/marzio-per-ruolo-braccetto-destra-palma-grandissima-prospettiva-futura-voglio-dare-consigli-640743",
+      "id": "04490c29bf69",
+      "title": "Twice the gamble, twice the payoff: Pulisic reaches 50-goal milestone with Milan",
+      "url": "https://sempremilan.com/twice-gamble-twice-payoff-pulisic-milan",
+      "source": "sempremilan.com",
+      "date": "2026-12-25T17:00:00+00:00",
+      "summary": "Christian Pulisic has reached 50 goals with AC Milan, repaying the faith shown by the club over the years and above all in two key moments.  Today, there is absolutely no doubt about Pulisic’s role in this Milan side and what he means for the club. He’s one of the very few world-class players that ["
+    },
+    {
+      "id": "5d2427b5713b",
+      "title": "Per sostituire Gila ci vuole un profilo straripante fisicamente e forte nei duelli: come se la cava Ganiou?",
+      "url": "https://www.milannews.it/news/sostituire-gila-vuole-profilo-straripante-fisicamente-forte-duelli-cava-ganiou-640747",
       "source": "milannews.it",
-      "date": "2026-12-25T09:44:27+00:00",
+      "date": "2026-12-25T16:52:28+00:00",
+      "summary": "Il brutto infortunio sofferto da Mario Gila costringe il Milan a rivedere i piani per il mercato di gennaio: è inevitabile che i rossoneri ora vadano a cercare un nuovo difensore centrale."
+    },
+    {
+      "id": "72d192e534e2",
+      "title": "Maignan duro post Milan-Como, Adani: \"Posso anche evitare di contraddirlo, ma purtroppo lo scontro fa parte del gioco del calcio\"",
+      "url": "https://www.milannews.it/news/maignan-duro-post-milan-como-adani-posso-evitare-contraddirlo-scontro-gioco-calcio-640581",
+      "source": "milannews.it",
+      "date": "2026-12-25T16:40:23+00:00",
+      "summary": "Nel corso del consueto appuntamento con il programma Twitch \"Viva El Futbol\", l'ex calciatore, oggi opinionista sportivo, Daniele Adani, ha detto la sua sulle forti dichiarazioni di Mike Maignan nel post partita di Milan-Como (CLICCA QU ..."
+    },
+    {
+      "id": "b36bb04e3782",
+      "title": "E menomale che doveva smettere… i numeri di Modric del 2026 dimostrano perché Luka è il faro dei rossoneri",
+      "url": "https://www.milannews.it/news/menomale-doveva-smettere-numeri-modric-2026-dimostrano-luka-faro-rossoneri-640652",
+      "source": "milannews.it",
+      "date": "2026-12-25T16:24:34+00:00",
+      "summary": "Luka Modric è uno di quei giocatori che non ha bisogno di presentazioni. Arrivato la scorsa stagione, ha da subito zittito gli scettici che lo definivano troppo “vecchio” per giocare a livello alto in Serie A."
+    },
+    {
+      "id": "74af6cc2cd40",
+      "title": "Di Stefano: \"Per la difesa, per esempio, servirebbe un Rudiger, gente di status\"",
+      "url": "https://www.milannews.it/calciomercato-milan/peppe-di-stefano-difesa-milan-rudiger-kjaer-infortunio-gila-mercato-gennaio-640710",
+      "source": "milannews.it",
+      "date": "2026-12-25T16:08:45+00:00",
+      "summary": "Peppe Di Stefano, giornalista, ha rilasciato una intervista esclusiva a MilanNews.it per approfondire alcuni temi legati all'attualità rossonera tra campo e calciomercato."
+    },
+    {
+      "id": "108d01505a81",
+      "title": "Musah carves out role as ‘midfield leader’ amid impressive growth under Amorim",
+      "url": "https://sempremilan.com/musah-carves-out-midfield-leader-growth",
+      "source": "sempremilan.com",
+      "date": "2026-12-25T16:00:00+00:00",
+      "summary": "Yunus Musah has gone from an outcast to a key player for AC Milan, having carved out his spot in the starting eleven in the first half of this season.  After an unsuccessful season on loan at Atalanta, playing a mere 825 minutes, Musah returned to Milan in the summer. He was initially linked with […"
+    },
+    {
+      "id": "8c7ab810f009",
+      "title": "È Gonçalo Inacio il difensore-regista che vorrebbe Amorim",
+      "url": "https://www.milannews.it/news/goncalo-inacio-difensore-regista-vorrebbe-amorim-640746",
+      "source": "milannews.it",
+      "date": "2026-12-25T15:52:40+00:00",
+      "summary": "Riproponiamo una dichiarazione di Amorim del 6 dicembre per far capire perché, nella visione del mister, avere un profilo con caratteristiche come quelle di Gonçalo Inacio può essere fondamentale per il gioco del Milan:\n\n\" ..."
+    },
+    {
+      "id": "482d3a598d2c",
+      "title": "Tassotti avverte Endrick: \"Sarebbe il benvenuto, ma anche al Milan dovrebbe guadagnarsi il posto\"",
+      "url": "https://www.milannews.it/gli-ex/endrick-vuole-milan-tassotti-avverte-anche-rossonero-dovrebbe-guadagnarsi-posto-640654",
+      "source": "milannews.it",
+      "date": "2026-12-25T15:36:14+00:00",
+      "summary": "In un'intervista rilasciata alla Gazzetta dello Sport, Mauro Tassotti, ex giocatore rossonero, ha parlato così degli obiettivi stagionali del Milan e del mercato di gennaio: \"Se concordo con Cardinale sulla possibilità di vince ..."
+    },
+    {
+      "id": "30102da33062",
+      "title": "Hutchinson e il paradosso del dribbling: il dato che sorprende",
+      "url": "https://www.milannews.it/news/hutchinson-paradosso-dribbling-dato-sorprende-640750",
+      "source": "milannews.it",
+      "date": "2026-12-25T15:20:36+00:00",
+      "summary": "Velocità, imprevedibilità e capacità di saltare l'uomo. Sono queste le caratteristiche che hanno portato il Milan a puntare su Omari Hutchinson nella scorsa estate di calciomercato."
+    },
+    {
+      "id": "7d7dbe06fae7",
+      "title": "Di Stefano su Paolo Maldini a San Siro: \"A Cardinale raccontata una narrativa non conforme. Se tornerà...\"",
+      "url": "https://www.milannews.it/news/peppe-di-stefano-paolo-maldini-san-siro-cardinale-narrativa-non-conforme-640709",
+      "source": "milannews.it",
+      "date": "2026-12-25T15:04:40+00:00",
+      "summary": "Peppe Di Stefano, giornalista, ha rilasciato una intervista esclusiva a MilanNews.it per approfondire alcuni temi legati all'attualità rossonera tra campo e calciomercato."
+    },
+    {
+      "id": "b0872f0ddbe6",
+      "title": "Di Stefano claims Cardinale wouldn’t sack Maldini or sell Tonali today: “Trusted the wrong people”",
+      "url": "https://sempremilan.com/di-stefano-cardinale-maldini-tonali-wrong-people",
+      "source": "sempremilan.com",
+      "date": "2026-12-25T15:00:00+00:00",
+      "summary": "Peppe Di Stefano says that if Gerry Cardinale could have decided on Paolo Maldini and Sandro Tonali today, he wouldn’t have parted ways with the duo.  In June 2023, right after Zlatan Ibrahimovic announced his retirement from football, Cardinale had a meeting with the technical director Paolo Maldin"
+    },
+    {
+      "id": "f4014b5ba7a4",
+      "title": "Caressa: \"Milan con e senza Rabiot sono due squadre molto diverse\"",
+      "url": "https://www.milannews.it/news/milan-fabio-caressa-adrien-rabiot-infortunio-recupero-monza-youtube-640696",
+      "source": "milannews.it",
+      "date": "2026-12-25T14:48:30+00:00",
+      "summary": "Il Milan spera che sotto l'albero di Natale, quest'anno, sia arrivato anche il recupero al 100% di Adrien Rabiot."
+    },
+    {
+      "id": "40a0ef240c02",
+      "title": "Milan, Jashari ha già giocato più minuti della scorsa stagione",
+      "url": "https://www.milannews.it/news/milan-jashari-giocato-minuti-scorsa-stagione-640629",
+      "source": "milannews.it",
+      "date": "2026-12-25T14:32:12+00:00",
+      "summary": "Non siamo ancora al giro di boa del campionato, ma Ardon Jashari ha già superato il numero di minuti giocati nella scorsa stagione: contando tutte le competizioni, il centrocampista svizzero ha infatti già collezionato finora 986 minuti ..."
+    },
+    {
+      "id": "a61ea4d1b6c7",
+      "title": "Di Stefano: \"Endrick promesso sposo del Milan. Potrebbe succedere come con Krosche\"",
+      "url": "https://www.milannews.it/calciomercato-milan/peppe-di-stefano-endrick-promesso-sposo-milan-krosche-cardinale-mourinho-640704",
+      "source": "milannews.it",
+      "date": "2026-12-25T14:16:23+00:00",
+      "summary": "Peppe Di Stefano, giornalista, ha rilasciato una intervista esclusiva a MilanNews.it per approfondire alcuni temi legati all'attualità rossonera tra campo e calciomercato."
+    },
+    {
+      "id": "912cd8a8c8b5",
+      "title": "Una poltrona per... quattro (e più): chi sceglie il Milan per l'ultimo slot da Extracomunitario?",
+      "url": "https://www.milannews.it/primo-piano/poltrona-per-e-piu-sceglie-milan-slot-extracomunitario-640745",
+      "source": "milannews.it",
+      "date": "2026-12-25T14:00:00+00:00",
+      "summary": "Endrick in cima alla lista, ma ora c'è la grana Gila. Lo spagnolo è stato davvero sfortunato, il problema è grave ed è stata necessaria l'operazione dopo la lacerazione del tendine rotuleo."
+    },
+    {
+      "id": "63e1aa2adc9f",
+      "title": "Di Marzio suggests Udinese youngster for Milan but price tag may be ‘significant’",
+      "url": "https://sempremilan.com/di-marzio-udinese-youngster-milan-significant",
+      "source": "sempremilan.com",
+      "date": "2026-12-25T14:00:00+00:00",
+      "summary": "Gianluca Di Marzio has suggested a young Udinese defender as AC Milan are looking to bolster their backline, following the injury of Mario Gila.  The year ended in the worst possible way for Milan, as they not only dropped points against Como but also lost Gila for the remainder of the season. After"
+    },
+    {
+      "id": "b025a0f6aa5c",
+      "title": "Capuano sottolinea: “Cardinale oggi parla di Maldini come se non lo avesse licenziato lui ma un suo parente. Questo cambio è affascinante”",
+      "url": "https://www.milannews.it/news/capuano-sottolinea-cardinale-parla-maldini-licenziato-parente-cambio-affascinante-640651",
+      "source": "milannews.it",
+      "date": "2026-12-25T13:44:35+00:00",
+      "summary": "Nel suo canale Youtube, il collega Giovanni Capuano è tornato a commentare le parole di Gerry Cardinale su Paolo Maldini e sul suo ingresso nella Hall of Fame rossonera. Queste le sue parole."
+    },
+    {
+      "id": "30d205ce26cf",
+      "title": "Dalla panchina di Bergamo al centro del progetto di Amorim: questo il 2026 di Musah",
+      "url": "https://www.milannews.it/news/panchina-bergamo-centro-progetto-amorim-2026-musah-640649",
+      "source": "milannews.it",
+      "date": "2026-12-25T13:28:55+00:00",
+      "summary": "Younus Musah vive una storia frastagliata con il Milan e i suoi tifosi, o almeno viveva."
+    },
+    {
+      "id": "4e5e1d73b3aa",
+      "title": "Di Stefano racconta: \"Vedo giocatori arrivare a Milanello alle 8 e uscire alle 16:30. Si sta bene ora\"",
+      "url": "https://www.milannews.it/news/peppe-di-stefano-milanello-amorim-milan-benfica-spogliatoio-640706",
+      "source": "milannews.it",
+      "date": "2026-12-25T13:12:34+00:00",
+      "summary": "Peppe Di Stefano, giornalista, ha rilasciato una intervista esclusiva a MilanNews.it per approfondire alcuni temi legati all'attualità rossonera tra campo e calciomercato."
+    },
+    {
+      "id": "f6bef1f26ea4",
+      "title": "Serie A top goalscorers of 2026 calendar year: Nobody comes close to Malen",
+      "url": "https://football-italia.net/serie-a-top-goalscorers-of-2026-calendar-year/",
+      "source": "football-italia.net",
+      "date": "2026-12-25T13:00:00+00:00",
+      "summary": "Donyell Malen has scored a staggering 28 goals from 33 appearances in Serie A over..."
+    },
+    {
+      "id": "6cb4234ad11d",
+      "title": "Di Stefano discusses Amorim’s success, the transformation of Cardinale and January moves",
+      "url": "https://sempremilan.com/di-stefano-amorims-cardinale-january-moves",
+      "source": "sempremilan.com",
+      "date": "2026-12-25T13:00:00+00:00",
+      "summary": "Peppe Di Stefano has shared his thoughts on all things AC Milan in his usual Christmas interview, discussing Ruben Amorim’s success, the new Gerry Cardinale and the mercato.  The Christmas break is well underway for Milan, who will be back in action after the New Year celebrations on January 2 (Monz"
+    },
+    {
+      "id": "d5b43c1339ea",
+      "title": "Sylla-Milan, si può fare già a gennaio? Lui intanto spiega perché tante big lo osservano",
+      "url": "https://www.milannews.it/news/sylla-milan-gennaio-spiega-tante-big-osservano-640741",
+      "source": "milannews.it",
+      "date": "2026-12-25T12:56:28+00:00",
+      "summary": "La nostra intervista esclusiva (CLICCA QUI) di qualche giorno fa a Massire Sylla ha riacceso le sirene di mercato sul difensore senegalese dell'Union Saint-Gilloise."
+    },
+    {
+      "id": "807c1c9a384c",
+      "title": "Pellegatti chiaro: \"Non mi interessa di ciò che dice Mourinho. Endrick sarà irrealizzabile solo quando lo dirà Cardinale\"",
+      "url": "https://www.milannews.it/calciomercato-milan/pellegatti-chiaro-non-interessa-mourinho-endrick-irrealizzabile-dira-cardinale-640580",
+      "source": "milannews.it",
+      "date": "2026-12-25T12:40:25+00:00",
+      "summary": "Sul proprio canale YouTube Carlo Pellegatti ha parlato del sempre molto chiacchierato nome di Endrick, obiettivo numero uno del Milan per il prossimo calciomercato invernale."
+    },
+    {
+      "id": "bb20f2629844",
+      "title": "Camarda è nella storia del Milan, ma in Serie A ha collezionato appena 49 minuti",
+      "url": "https://www.milannews.it/news/camarda-storia-milan-serie-collezionato-appena-49-minuti-640752",
+      "source": "milannews.it",
+      "date": "2026-12-25T12:24:13+00:00",
+      "summary": "Nonostante il poco spazio che gli è stato concesso da Ruben Amorim, Francesco Camarda in questa stagione si è tolto la soddisfazione di entrare nella storia del Milan diventando il terzo più giovane marcatore di sempre in una com ..."
+    },
+    {
+      "id": "def3516376d2",
+      "title": "Di Stefano: \"Se Cardinale potesse tornare indietro, non caccerebbe Paolo Maldini, non venderebbe Reijnders e Tonali\"",
+      "url": "https://www.milannews.it/calciomercato-milan/peppe-di-stefano-cardinale-maldini-reijnders-tonali-milan-640716",
+      "source": "milannews.it",
+      "date": "2026-12-25T12:08:12+00:00",
+      "summary": "Peppe Di Stefano, giornalista, ha rilasciato una intervista esclusiva a MilanNews.it per approfondire alcuni temi legati all'attualità rossonera tra campo e calciomercato."
+    },
+    {
+      "id": "fabdc124140c",
+      "title": "Understanding how bonuses work as Moreira deal sets new precedent for Milan",
+      "url": "https://sempremilan.com/understanding-bonuses-moreira-precedent-milan",
+      "source": "sempremilan.com",
+      "date": "2026-12-25T12:00:00+00:00",
+      "summary": "How do bonuses work, how do we identify them in the financial statements, and why are bonus-heavy deals bound to become more popular? My bonus article, originally published on SempreMilan Insider in October, takes a look at it below.  Plus bonuses. I wonder how many times I have written those two wo"
+    },
+    {
+      "id": "6fa84c13dd31",
+      "title": "Di Marzio: \"Amorim stravede per Jashari. Mi stupirei se dovesse lasciare il Milan a gennaio\"",
+      "url": "https://www.milannews.it/calciomercato-milan/marzio-amorim-stravede-jashari-stupirei-dovesse-lasciare-milan-gennaio-640744",
+      "source": "milannews.it",
+      "date": "2026-12-25T11:52:14+00:00",
       "summary": "Gianluca Di Marzio, intervenuto a Sky Sport 24, ha parlato delle possibili mosse del Milan nel mercato invernale."
+    },
+    {
+      "id": "fad1eacbefbb",
+      "title": "Top at Christmas: An encouraging sign for Lazio but not a guaranteed Scudetto",
+      "url": "https://football-italia.net/top-of-serie-a-christmas-encouraging-for-lazio/",
+      "source": "football-italia.net",
+      "date": "2026-12-25T11:00:00+00:00",
+      "summary": "Lazio are sitting pretty at the top of the Serie A table on Christmas day,..."
+    },
+    {
+      "id": "971a313fdd6f",
+      "title": "CorSport: Re-turfing of San Siro begins as hectic January schedule awaits",
+      "url": "https://sempremilan.com/re-turfing-san-siro-hectic-january-awaits",
+      "source": "sempremilan.com",
+      "date": "2026-12-25T11:00:00+00:00",
+      "summary": "Work has begun to re-turf the San Siro pitch ahead of the second half of the season, according to a report.  Due to the fact that both Milan and Inter play their home games at San Siro, along with a few national team games, the pitch is put under quite a lot of stress. Even […]\nThe post CorSport: Re"
+    },
+    {
+      "id": "9539878a5ebd",
+      "title": "The Christmas transfer gifts needed in Serie A’s title and European races",
+      "url": "https://football-italia.net/christmas-transfer-gifts-serie-a-title-race/",
+      "source": "football-italia.net",
+      "date": "2026-12-25T10:00:00+00:00",
+      "summary": "Italian football has delivered some spectacular football so far this season, but some sides will..."
+    },
+    {
+      "id": "955f2cfec10c",
+      "title": "MN: Rabiot, reinforcements and Ramos – the three Rs Amorim wants for Christmas",
+      "url": "https://sempremilan.com/rabiot-reinforcements-ramos-amorim-christmas",
+      "source": "sempremilan.com",
+      "date": "2026-12-25T10:00:00+00:00",
+      "summary": "What is Ruben Amorim hoping to find under the Christmas tree? The return of Adrien Rabiot, some reinforcements in January and better performances from his No.9.  16 games into the season, Milan have clinched 35 points and are sitting in third place. Only one defeat has been recorded, but they have d"
     },
     {
       "id": "e0938a6cd998",
@@ -16,158 +256,6 @@
       "source": "sempremilan.com",
       "date": "2026-12-25T09:30:00+00:00",
       "summary": "All of us at SempreMilan would like to wish you a Buon Natale, Merry Christmas and Happy Holidays!  Unlike last year, when Milan faced Hellas Verona on December 28, the players are getting some rest over Christmas. The next game is scheduled for Saturday next week (January 2) and training isn’t gett"
-    },
-    {
-      "id": "467fcd15aed8",
-      "title": "Pasotto: \"A Lecce stravedono per Tiago Gabriel. Si allena in modo impeccabile\"",
-      "url": "https://www.milannews.it/news/calciomercato-milan-tiago-gabriel-lecce-marco-pasotto-gazzetta-allenamenti-640694",
-      "source": "milannews.it",
-      "date": "2026-12-25T09:28:36+00:00",
-      "summary": "Tiago Gabriel è uno dei nomi più caldi in questo momento in ottica calciomercato Milan."
-    },
-    {
-      "id": "b64896dadf57",
-      "title": "Pavlovic è un muro: soltanto tre difensori meglio di lui in Serie A quest'anno",
-      "url": "https://www.milannews.it/news/pavlovic-muro-difensori-serie-640751",
-      "source": "milannews.it",
-      "date": "2026-12-25T09:12:00+00:00",
-      "summary": "Anche in questa stagione Stahinja Pavlovic si sta confermando uno dei riferimenti della retroguardia del Milan."
-    },
-    {
-      "id": "58b1a7ffee40",
-      "title": "Van Dijk \"smentisce\" Cannavaro, ma comunque non chiarisce il suo futuro",
-      "url": "https://www.milannews.it/news/van-dijk-smentisce-cannavaro-chiarisce-640739",
-      "source": "milannews.it",
-      "date": "2026-12-25T08:56:26+00:00",
-      "summary": "In una intervista riportata da Liverpool Echo, Virgil Van Dijk, capitano dei Reds più volte accostato al Milan, ha smentito le ultime dichiarazioni di Fabio Cannavaro, il quale, in una recente intervista a La Gazzetta dello Sport, aveva dichia ..."
-    },
-    {
-      "id": "30bc3c1309b3",
-      "title": "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\"",
-      "url": "https://www.milannews.it/news/adani-infortunio-gila-uno-grave-tocca-personalmente-ferma-gioia-640578",
-      "source": "milannews.it",
-      "date": "2026-12-25T08:40:11+00:00",
-      "summary": "Nel corso dell'ultima puntata del programma Twitch \"Viva El Futbol\", l'ex calciatore Daniele Adani, oggi opinionista sportivo, ha parlato del brutto infortunio da Mario Gila subito nel corso di Milan-Como."
-    },
-    {
-      "id": "3c736a066191",
-      "title": "Milan, Maignan sempre titolare in campionato: i suoi numeri",
-      "url": "https://www.milannews.it/news/milan-maignan-titolare-campionato-numeri-640626",
-      "source": "milannews.it",
-      "date": "2026-12-25T08:24:25+00:00",
-      "summary": "Mike Maignan, capitano del Milan, ha giocato sempre titolare in questa Serie A, mentre ha saltato una partita in Europa League contro il Ferencvaros in quanto squalificato dopo il rosso rimediato contro il Bournemouth."
-    },
-    {
-      "id": "63eb820b0a15",
-      "title": "Capuano sicuro: “Il milanista vive il licenziamento di Maldini come una profonda ingiustizia, se ci fosse la pace con Cardinale…”",
-      "url": "https://www.milannews.it/news/capuano-sicuro-il-milanista-vive-licenziamento-maldini-profonda-ingiustizia-pace-cardinale-640646",
-      "source": "milannews.it",
-      "date": "2026-12-25T08:08:55+00:00",
-      "summary": "Nel suo canale Youtube, il collega Giovanni Capuano è tornato a commentare le parole di Gerry Cardinale su Paolo Maldini e sul suo ingresso nella Hall of Fame rossonera. Queste le sue parole."
-    },
-    {
-      "id": "30eaba726e6d",
-      "title": "Bruno, ma che ci stai a fare a Manchester? Ogni giorno un attacco, anche Evra ce l'ha con il portoghese",
-      "url": "https://www.milannews.it/news/bruno-manchester-attacco-evra-ce-portoghese-640737",
-      "source": "milannews.it",
-      "date": "2026-12-25T07:52:56+00:00",
-      "summary": "Dopo il prolungamento (unilaterale) di contratto, il discorso Bruno Fernandes-Milan si è un po' raffreddato, ma solo perché tutto è stato eventualmente rimandato all'estate."
-    },
-    {
-      "id": "f1c87040caab",
-      "title": "Letizia: \"Mi fa salire ancora di più il nervoso pensare che noi con Allegri potevamo fare come la Lazio\"",
-      "url": "https://www.milannews.it/news/francesco-letizia-paragone-milan-allegri-lazio-gattuso-rimpianto-640494",
-      "source": "milannews.it",
-      "date": "2026-12-25T07:36:33+00:00",
-      "summary": "Francesco Letizia, giornalista, si è così espresso sul suo canale Youtube commentando la Lazio di Rino Gattuso e il paragone con il Milan di Massimiliano Allegri della passata stagione: \"La mia riflessione è che la Lazi ..."
-    },
-    {
-      "id": "793c61e777fb",
-      "title": "Per Amorim sarà un Buon Natale se... I tre regali sotto l'albero del Milan!",
-      "url": "https://www.milannews.it/primo-piano/milan-ruben-amorim-natale-2026-tre-regali-rabiot-calciomercato-gol-ramos-640718",
-      "source": "milannews.it",
-      "date": "2026-12-25T07:20:00+00:00",
-      "summary": "25 dicembre, Buon Natale a tutti i lettori di MilanNews."
-    },
-    {
-      "id": "d00a2a77b4a0",
-      "title": "Un monopattino, le racchette e Disney: cosa si sono regalati i calciatori del Milan per Natale",
-      "url": "https://www.milannews.it/news/regali-natale-calciatori-milan-secret-santa-milanello-gila-pavlovic-ramos-640540",
-      "source": "milannews.it",
-      "date": "2026-12-25T07:04:00+00:00",
-      "summary": "Oggi è il giorno di Natale, ma la squadra del Milan, essendo in vacanza, si è già scambiata i regali una settimana fa a Milanello."
-    },
-    {
-      "id": "73933e30381b",
-      "title": "Tutti più buoni per Natale? Mah, c'è anche chi ha perso valore di mercato. Gli aggiornamenti del Milan",
-      "url": "https://www.milannews.it/news/buoni-natale-mah-perso-valore-mercato-aggiornamenti-milan-640546",
-      "source": "milannews.it",
-      "date": "2026-12-25T06:48:52+00:00",
-      "summary": "Si riporta di seguito l’aggiornamento dei valori di mercato dei giocatori del Milan di Transfermakt: Diego Moreira sale a 60 milioni di euro (+15 mln), Alphadjo Cisse raddoppia fino a 40 milioni (+20 mln) e Sankhoun Diawara mette a segno u ..."
-    },
-    {
-      "id": "1fac90396638",
-      "title": "Natale è, ovviamente, di riposo: nessun allenamento oggi. Quando si riparte",
-      "url": "https://www.milannews.it/news/natale-e-ovviamente-riposo-allenamento-oggi-riparte-640545",
-      "source": "milannews.it",
-      "date": "2026-12-25T06:32:08+00:00",
-      "summary": "Come è ovvio che sia, non essendoci partite a strettissimo giro di posta, il Milan rispetterà al massimo il giorno di Natale non allenandosi: non è, dunque, prevista alcuna seduta a Milanello nella giornata di oggi."
-    },
-    {
-      "id": "6b74ae0a7233",
-      "title": "A Natale non ci sono partite, ma tra una settimana sì: il programma della 17ª di Serie A",
-      "url": "https://www.milannews.it/news/programma-17esima-giornata-serie-a-date-orari-tv-monza-milan-640542",
-      "source": "milannews.it",
-      "date": "2026-12-25T06:16:29+00:00",
-      "summary": "Si riporta di seguito il programma completo della 17esima giornata di Serie A: si giocherà nel primo weekend del 2027 con tante partite in appena due giorni, sabato 2 e domenica 3 gennaio."
-    },
-    {
-      "id": "b72bf0582889",
-      "title": "A Natale si può sognare? Con questa classifica, mai dire mai (cit)",
-      "url": "https://www.milannews.it/news/classifica-serie-a-aggiornata-16-giornata-milan-terzo-amorim-scudetto-640541",
-      "source": "milannews.it",
-      "date": "2026-12-25T06:00:38+00:00",
-      "summary": "A Natale si puo sognare? Con questa classifica, mai dire mai, proprio come ha detto lo stesso Ruben Amorim parlando della corsa scudetto."
-    },
-    {
-      "id": "32dd8c22bbd6",
-      "title": "Dal 25 maggio al 25 dicembre: mamma mia cosa è successo nel Milan",
-      "url": "https://www.milannews.it/news/dal-25-maggio-al-25-dicembre-rivoluzione-milan-cardinale-amorim-krosche-640557",
-      "source": "milannews.it",
-      "date": "2026-12-24T23:52:07+00:00",
-      "summary": "Sono passati esattamente sette mesi da quel 25 maggio 2026 e, nel Milan, tanto è cambiato."
-    },
-    {
-      "id": "746e0b2379f8",
-      "title": "Eranio stupisce sui tempi con Berlusconi: \"In realtà non era facile gestire lo spogliatoio a volte, c'erano tante gatte da pelare\"",
-      "url": "https://www.milannews.it/news/eranio-stupisce-tempi-berlusconi-in-realta-facile-gestire-spogliatoio-volte-tante-gatte-pelare-640570",
-      "source": "milannews.it",
-      "date": "2026-12-24T23:36:53+00:00",
-      "summary": "Stefano Eranio, ex centrocampista rossonero, ha rilasciato una intervista esclusiva a MilanNews.it."
-    },
-    {
-      "id": "5288f01c18fb",
-      "title": "Milan, Camarda è il terzo giocatore più giovane a trovare il gol con la maglia del Diavolo in Europa",
-      "url": "https://www.milannews.it/news/milan-camarda-giocatore-giovane-trovare-gol-maglia-diavolo-europa-640625",
-      "source": "milannews.it",
-      "date": "2026-12-24T23:20:04+00:00",
-      "summary": "Lo scorso 10 dicembre, nel match di Europa League contro il Sunderland a San Siro, Francesco Camarda ha finalmente realizzato uno dei suoi grandi sogni, cioè segnare un gol con la maglia del Milan sotto la curva milanista."
-    },
-    {
-      "id": "d16276d4fa24",
-      "title": "Buon Natale a tutti dalla redazione di MilanNews.it!",
-      "url": "https://www.milannews.it/news/buon-natale-redazione-milannews-it-640735",
-      "source": "milannews.it",
-      "date": "2026-12-24T23:04:58+00:00",
-      "summary": "Tanti auguri di buon Natale da parte di tutta la redazione di MilanNews.it a tutti i nostri lettori e i tantissimi tifosi rossoneri."
-    },
-    {
-      "id": "372affead0f4",
-      "title": "Leao: \"Futuro in Arabia? Nessuno sa cosa può succedere\"",
-      "url": "https://www.milannews.it/gli-ex/leao-futuro-arabia-sa-succedere-640720",
-      "source": "milannews.it",
-      "date": "2026-12-24T22:48:29+00:00",
-      "summary": "Rafa Leao è stato intervistato da Al-Kass, portale sportivo arabo."
     },
     {
       "id": "3b194a8d9c3f",
@@ -282,36 +370,12 @@
       "summary": "Adrien Rabiot has circled a specific date on his calendar in red: January 2nd, the day AC Milan will play their first match of 2027. As Tuttosport (via MilanNews) write, Milan will depart for their away match against Monza that day. The French midfielder is currently out with a muscle injury sustain"
     },
     {
-      "id": "f1eaa5d5479e",
-      "title": "Moretto: Galatasaray defender Singo another name Milan are ‘considering’ – the situation",
-      "url": "https://sempremilan.com/galatasaray-singo-milan-are-considering-situation",
-      "source": "sempremilan.com",
-      "date": "2026-12-24T09:30:00+00:00",
-      "summary": "New names are emerging all the time in AC Milan’s pursuit of a new defender, but some of them are quite familiar too. In a video posted on Fabrizio Romano’s YouTube channel, Matteo Moretto revealed that Milan are also looking to Turkey in their bid to find some cover for Mario Gila, who will be […]\n"
-    },
-    {
-      "id": "2f0b792be920",
-      "title": "GdS: ‘Rebuild the wall’ – why Lecce’s Gabriel has convinced Milan with €20m bid ready",
-      "url": "https://sempremilan.com/why-gabriel-convinced-milan-20m-ready",
-      "source": "sempremilan.com",
-      "date": "2026-12-24T09:00:00+00:00",
-      "summary": "AC Milan have made their first offer to Lecce for Tiago Gabriel in an attempt to get the deal done early in the window. La Gazzetta dello Sport (seen below) report that Gabriel is a top candidate to serve as cover for Mario Gila, who will miss up to one year after his horrible knee […]\nThe post GdS:"
-    },
-    {
       "id": "974c2962f3ea",
       "title": "Report Rrahmani keeps Besiktas waiting, hope for Milan and Inter offers",
       "url": "https://football-italia.net/report-rrahmani-besiktas-milan-inter-offers/",
       "source": "football-italia.net",
       "date": "2026-12-23T21:03:02+00:00",
       "summary": "Amir Rrahmani is pushing to leave Napoli in January, but while Besiktas were the favourites,..."
-    },
-    {
-      "id": "2d047b64885c",
-      "title": "Amorim’s ‘Milan rebuild’ underway: Squad value rockets after positive start",
-      "url": "https://sempremilan.com/amorim-milan-rebuild-underway-squad-value-rockets",
-      "source": "sempremilan.com",
-      "date": "2026-12-23T19:00:00+00:00",
-      "summary": "When Ruben Amorim was appointed the new head coach of AC Milan, there were a few questions asked. However, those seem to be in the past now. Hiring Amorim—even if you liked the appointment—was going to be a risk. The Portuguese’s stock was low after disappointing with Sporting and Milan needed guara"
     },
     {
       "id": "c8bbae60e6c8",
@@ -322,52 +386,12 @@
       "summary": "Milan hope that the presence of coach Ruben Amorim can help bring down the asking..."
     },
     {
-      "id": "b70ddc9c253c",
-      "title": "Pellegatti suggests Milan move for facilitator Romagnoli in January: “Management aren’t fools”",
-      "url": "https://sempremilan.com/pellegatti-suggests-milan-move-facilitator-romagnoli",
-      "source": "sempremilan.com",
-      "date": "2026-12-23T18:00:00+00:00",
-      "summary": "AC Milan are looking to sign a defender – maybe two – in January, and a new name has been suggested to the club’s management.  Ahead of the mercato’s opening, things may get a little strange. New names can be suggested and not all of them will be top-tier; not all of them will be […]\nThe post Pelleg"
-    },
-    {
-      "id": "29e2caaa6829",
-      "title": "GdS: Early 2027 or next summer – Milan could move for Hardung after Frankfurt exit",
-      "url": "https://sempremilan.com/milan-could-move-hardung-frankfurt-exit",
-      "source": "sempremilan.com",
-      "date": "2026-12-23T17:00:00+00:00",
-      "summary": "Talk about Timmo Hardung heading to AC Milan has been rife in recent months, and with him leaving Eintracht Frankfurt, the likelihood is growing.  In football, coincidences occur; of course they do. However, some feel a little too good to be ignored. For example, Markus Krösche leaving Frankfurt aft"
-    },
-    {
-      "id": "b2782f7e80f5",
-      "title": "Daily Mail: Milan considering move for out-of-favour Chelsea defender Fofana",
-      "url": "https://sempremilan.com/milan-considering-move-chelsea-defender-fofana",
-      "source": "sempremilan.com",
-      "date": "2026-12-23T16:25:10+00:00",
-      "summary": "A new name has arisen for AC Milan in their hunt for a central defender, and January could be spent looking at another Chelsea player. In recent years, Milan have not shied away from dealings with Chelsea. Look at Christopher Nkunku and Christian Pulisic, for example. However, they’ve also toyed wit"
-    },
-    {
-      "id": "a4df5303e86b",
-      "title": "Fussball News: Milan set to compete with Arsenal for Augsburg’s midfield star Rieder",
-      "url": "https://sempremilan.com/milan-compete-arsenal-augsburg-star-rieder",
-      "source": "sempremilan.com",
-      "date": "2026-12-23T16:00:00+00:00",
-      "summary": "AC Milan are keen to sign a midfielder next year to eventually replace Luka Modric and a new option from Germany is emerging. Given Markus Krösche’s arrival, it’s no surprise that Milan may look to use the German market a little more. In the past, Geoffrey Moncada often looked to France, and the new"
-    },
-    {
       "id": "b7933352ad61",
       "title": "Milan interest in Tiago Gabriel, Singo and Ghilardi to boost defence",
       "url": "https://football-italia.net/milan-interest-in-tiago-gabriel-singo-ghilardi/",
       "source": "football-italia.net",
       "date": "2026-12-23T15:55:38+00:00",
       "summary": "Milan are reportedly evaluating three names to bolster their defence, Lecce’s Tiago Gabriel, Daniele Ghilardi..."
-    },
-    {
-      "id": "7c810c3d1870",
-      "title": "Gattuso admits ‘revenge is his life’ after beating Inter: “Said I wasn’t Milan-worthy”",
-      "url": "https://sempremilan.com/gattuso-admits-revenge-is-life-beating-inter",
-      "source": "sempremilan.com",
-      "date": "2026-12-23T15:00:00+00:00",
-      "summary": "AC Milan legend Gennaro Gattuso is currently enjoying a fantastic season with Lazio and it continued with a major win last night.  Lazio have emerged as the Scudetto contender this season, which could change in January, gaining a massive lead at the top of Serie A and it’s something of a shock. Afte"
     },
     {
       "id": "9b19e27f0b66",
@@ -456,30 +480,6 @@
       "source": "football-italia.net",
       "date": "2026-12-21T08:39:15+00:00",
       "summary": "La Gazzetta dello Sport Hurricane De Laurentiis Call live on TV: ‘Allegri stays. Lang and..."
-    },
-    {
-      "id": "a91ae67113f2",
-      "title": "Milan eyeing Napoli’s Rrahmani and three other targets after Gila injury",
-      "url": "https://football-italia.net/milan-eyeing-napolis-rrahmani-and-three-others/",
-      "source": "football-italia.net",
-      "date": "2026-12-20T17:43:33+00:00",
-      "summary": "Sunday’s reports claim that Milan are considering a January move for Napoli centre-back Amir Rrahmani..."
-    },
-    {
-      "id": "322edfe20961",
-      "title": "Milan confirm successful Gila surgery as Inter send well wishes",
-      "url": "https://football-italia.net/milan-confirm-gila-surgery-inter-message/",
-      "source": "football-italia.net",
-      "date": "2026-12-20T16:44:51+00:00",
-      "summary": "Milan have confirmed that Mario Gila had successful surgery after a horror knee injury that..."
-    },
-    {
-      "id": "a2a39ee78e48",
-      "title": "Gila breaks silence after horror knee injury: ‘I will always be one of you’",
-      "url": "https://football-italia.net/gila-breaks-silence-after-horror-knee-injury/",
-      "source": "football-italia.net",
-      "date": "2026-12-20T16:29:19+00:00",
-      "summary": "Mario Gila has taken to social media to express his thanks to Milan, the wider..."
     }
   ]
 }
