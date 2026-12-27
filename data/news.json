@@ -1,13 +1,237 @@
 {
-  "lastUpdated": "2026-12-27T14:13:46.750683+00:00",
+  "lastUpdated": "2026-12-27T19:25:55.634828+00:00",
   "articles": [
     {
-      "id": "89da71e33f73",
-      "title": "Pauluzzi: \"Rabiot non ha fretta di allungare il contratto: non vuol dire che voglia andare via\"",
-      "url": "https://www.milannews.it/news/esclusiva-mn-milan-rinnovo-adrien-rabiot-valentin-pauluzzi-lequipe-contratto-640836",
+      "id": "d601bc0878d3",
+      "title": "Pellegatti sottolinea: “Il Milan non ha problemi economici, ma non sperpererà sul mercato”",
+      "url": "https://www.milannews.it/news/pellegatti-sottolinea-il-milan-problemi-economici-sperperera-mercato-640869",
       "source": "milannews.it",
-      "date": "2026-12-27T14:00:00+00:00",
-      "summary": "Nell'intervista concessa in esclusiva a MilanNews.it, il collega francese Valentin Pauluzzi, esperto de L'Equipe per il calcio italiano, ha affrontato diverse tematiche relative al Milan."
+      "date": "2026-12-27T19:12:57+00:00",
+      "summary": "Nel suo canale YouTube, Carlo Pellegatti ha commentato l’inizio del mercato invernale che aprirà ufficialmente domani. Queste le sue parole."
+    },
+    {
+      "id": "655b1621a824",
+      "title": "Difesa Milan, nuovo nome dalla Francia: occhi su Gonçalo Oliveira del Rennes",
+      "url": "https://www.milannews.it/primo-piano/milan-tracce-goncalo-oliveira-difensore-rennes-640860",
+      "source": "milannews.it",
+      "date": "2026-12-27T19:00:54+00:00",
+      "summary": "Dalla Francia arriva un nuovo nome per la difesa del Milan che avrebbe messo gli occhi su Gonçalo Oliveira, giocatore classe 2000 del Rennes."
+    },
+    {
+      "id": "eac8f483aa42",
+      "title": "Tuttosport: ‘Departure list is finalised’ as Milan prepare for four departures",
+      "url": "https://sempremilan.com/departure-list-confirmed-milan-prepare-departures",
+      "source": "sempremilan.com",
+      "date": "2026-12-27T19:00:00+00:00",
+      "summary": "AC Milan are beginning to finalise plans for the January mercato and their outgoing list for the January mercato has been sealed. Anything can happen in January and there could certainly be a few changes to lists between now and February. Yet, it seems that Milan have their ideal departure list set "
+    },
+    {
+      "id": "20fa8114e5f6",
+      "title": "Pauluzzi: \"Per Rabiot non avrebbe avuto senso seguire Allegri a Napoli\"",
+      "url": "https://www.milannews.it/news/esclusiva-mn-milan-adrien-rabiot-massimiliano-allegri-napoli-valentin-pauluzzi-lequipe-640837",
+      "source": "milannews.it",
+      "date": "2026-12-27T18:48:26+00:00",
+      "summary": "Adrien Rabiot in questa prima parte di stagione si è rivelato essere senza alcun dubbio il miglior giocatore del Milan, tanto che oggi la sua assenza si fa sentire parecchio nonostante i rossoneri siano riusciti comunque a destreggia ..."
+    },
+    {
+      "id": "7b2e54a1644b",
+      "title": "Chiellini backs Scaroni: ‘Time to stop looking at the past’",
+      "url": "https://football-italia.net/chiellini-backs-scaroni-time-to-stop-looking/",
+      "source": "football-italia.net",
+      "date": "2026-12-27T18:45:00+00:00",
+      "summary": "Giorgio Chiellini has backed Milan chairman Paolo Scaroni’s call for Italian football to stop looking..."
+    },
+    {
+      "id": "c926102a63e5",
+      "title": "27 dicembre 1988: Marco van Basten vince il suo primo Pallone d'Oro davanti ad altri due giocatori del Milan",
+      "url": "https://www.milannews.it/gli-ex/27-dicembre-1988-marco-van-basten-vince-pallone-oro-giocatori-milan-640858",
+      "source": "milannews.it",
+      "date": "2026-12-27T18:36:46+00:00",
+      "summary": "Il 27 dicembre 1988 Marco van Basten, grande ex attaccante rossonero, ha conquistato il primo dei suoi tre Palloni d'Oro che ha conquistato durante la sua carriera che purtroppo si è conclusa ad appena 29 anni a causa di un problema alla c ..."
+    },
+    {
+      "id": "b10df75c5e30",
+      "title": "Endrick non ha cambiato idea. Romano: \"Continua a pensare al Milan e continua a sperare nel Milan\"",
+      "url": "https://www.milannews.it/calciomercato-milan/endrick-cambiato-idea-romano-continua-pensare-milan-continua-sperare-milan-640855",
+      "source": "milannews.it",
+      "date": "2026-12-27T18:24:14+00:00",
+      "summary": "Fabrizio Romano, intervenuto sul suo canale YouTube, ha commentato così la situazione di Endrick che è tra Real Madrid e Milan: \"Io credo che il silenzio di Endrick e di chi gli sta vicino, emoji a parte perché Endrick quand ..."
+    },
+    {
+      "id": "16c4e30be6d7",
+      "title": "Ex Milan winger Leao hails impact of Pioli and Ibrahimović on his career",
+      "url": "https://football-italia.net/ex-milan-winger-leao-hails-impact-of-pioli/",
+      "source": "football-italia.net",
+      "date": "2026-12-27T18:20:00+00:00",
+      "summary": "Rafael Leao has credited Stefano Pioli and Zlatan Ibrahimović for the role they played in..."
+    },
+    {
+      "id": "38edf09d5bfb",
+      "title": "Milan Primavera, il punto sulla prima parte di stagione della squadra di Renna",
+      "url": "https://www.milannews.it/la-primavera/milan-primavera-punto-stagione-squadra-renna-640856",
+      "source": "milannews.it",
+      "date": "2026-12-27T18:12:46+00:00",
+      "summary": "Il sito ufficiale del Milan fa il punto sulla prima parte di stagione della Primavera maschile rossonera allenata da Giovanni Renna: \"Va in archivio la prima parte di stagione anche per la Primavera maschile di Mister Giovanni Renna."
+    },
+    {
+      "id": "4c661c2f06cc",
+      "title": "Diddi: \"Se non si può arrivare ad Endrick perché non chiedere Mastantuono al Real?\"",
+      "url": "https://www.milannews.it/news/diddi-se-arrivare-endrick-chiedere-mastantuono-real-640844",
+      "source": "milannews.it",
+      "date": "2026-12-27T18:00:24+00:00",
+      "summary": "Luca Diddi, in un video sul canale YouTube di Carlo Pellegatti, si fa una domanda: \"Perché non Mastantuono al Milan se Gerry Cardinale non potesse arrivare a Endrick?\". Questa l'idea dell'ex match analyst del Verona."
+    },
+    {
+      "id": "863c0d1e1353",
+      "title": "Sky: ‘A particularly interesting prospect’ – Milan begin to scout Udinese’s Palma",
+      "url": "https://sempremilan.com/milan-begin-scout-udinese-prospect-palma",
+      "source": "sempremilan.com",
+      "date": "2026-12-27T18:00:00+00:00",
+      "summary": "With Mario Gila’s injury, AC Milan need to find someone to help bridge the gap and they may look to Serie A again. Part of why Gila has been such a success is the fact that Milan knew he could play in Serie A before signing him. Indeed, the Spaniard had a track record of […]\nThe post Sky: ‘A particu"
+    },
+    {
+      "id": "c743dd3a50ed",
+      "title": "Pauluzzi: \"Moreira entusiasmante: trascina compagni e pubblico\"",
+      "url": "https://www.milannews.it/news/pauluzzi-moreira-entusiasmante-trascina-compagni-pubblico-640839",
+      "source": "milannews.it",
+      "date": "2026-12-27T17:48:14+00:00",
+      "summary": "L'impatto di Diego Moreira con il Milan è stato davvero molto positivo."
+    },
+    {
+      "id": "6d474dcd3196",
+      "title": "Tare sul suo futuro: \"Ecco che progetto cerco. Non devo sbagliare scelta\"",
+      "url": "https://www.milannews.it/gli-ex/tare-futuro-ecco-progetto-cerco-sbagliare-scelta-640864",
+      "source": "milannews.it",
+      "date": "2026-12-27T17:36:21+00:00",
+      "summary": "Igli Tare, ex ds del Milan, presenta a Dubai in occasione della cerimonia di premiazione dei Globe Soccer Awards, ha rilasciato queste parole a Sky sul suo momento e sul suo futuro: \"Se mi chiedi cosa preferisco ti direi il lavoro, perché ..."
+    },
+    {
+      "id": "1643e238606f",
+      "title": "Real Madrid o Milan: non ci sono altre opzioni per Endrick",
+      "url": "https://www.milannews.it/calciomercato-milan/real-madrid-milan-opzioni-endrick-640854",
+      "source": "milannews.it",
+      "date": "2026-12-27T17:24:11+00:00",
+      "summary": "Fabrizio Romano, intervenuto sul suo canale YouTube, ha commentato così la situazione di Endrick che è tra Real Madrid e Milan: \"Io credo che il silenzio di Endrick e di chi gli sta vicino, emoji a parte perché Endrick quand ..."
+    },
+    {
+      "id": "2d1682f02e29",
+      "title": "Tare takes swipe at Milan: ‘I want a project where you can really work’",
+      "url": "https://football-italia.net/tare-takes-swipe-at-milan-i-want-a-project/",
+      "source": "football-italia.net",
+      "date": "2026-12-27T17:15:00+00:00",
+      "summary": "Igli Tare appeared to take a swipe at Milan as he discussed his future, insisting..."
+    },
+    {
+      "id": "7d5be55bab8a",
+      "title": "Braida: \"Ramos è bravo ma lo vedo più al Como che al Milan. Su Amorim...\"",
+      "url": "https://www.milannews.it/news/milan-ariedo-braida-goncalo-ramos-como-ruben-amorim-inzaghi-gazzetta-640832",
+      "source": "milannews.it",
+      "date": "2026-12-27T17:12:00+00:00",
+      "summary": "Nella lunga intervista concessa alla Gazzetta dello Sport, l'ex dirigente milanista Ariedo Braida ha avuto modo di parlare ed esprimere la sua opinione anche sul lavoro di Ruben Amorim in questa prima metà di stagione: \"Sicu ..."
+    },
+    {
+      "id": "fd1b3cd75048",
+      "title": "CorSport: From crisis to contenders – how Cardinale revolutionised Milan in seven months",
+      "url": "https://sempremilan.com/how-cardinale-revolutionised-milan-seven-months",
+      "source": "sempremilan.com",
+      "date": "2026-12-27T17:00:00+00:00",
+      "summary": "AC Milan seemed to be on the verge of doom at the end of last season, but it may have actually helped the club. Failing to reach the Champions League last season was a failure that can’t be changed. However, what has happened since is proof that not all bad things are bad. Indeed, without […]\nThe po"
+    },
+    {
+      "id": "ef66783ff97d",
+      "title": "Chiellini: \"D'accordo con Scaroni, smettiamo di guardare al passato. Calcio guardi al futuro dimenticando personalismi\"",
+      "url": "https://www.milannews.it/news/chiellini-d-accordo-scaroni-smettiamo-guardare-passato-calcio-guardi-dimenticando-personalismi-640862",
+      "source": "milannews.it",
+      "date": "2026-12-27T16:59:02+00:00",
+      "summary": "TORINO, Dec 27 (ANSA) - \"Ringrazio il Presidente Scaroni per la stima e la fiducia nei miei confronti, che ricambio."
+    },
+    {
+      "id": "6c5672e5d0ec",
+      "title": "Pauluzzi. \"Sbagliato mandare via Athekame, anche solo in prestito\"",
+      "url": "https://www.milannews.it/news/esclusiva-mn-milan-zachary-athekame-lione-mahamadou-nagida-ligue-1-valentin-pauluzzi-lequipe-640841",
+      "source": "milannews.it",
+      "date": "2026-12-27T16:48:55+00:00",
+      "summary": "Il Milan ormai da diverso tempo, per il suo calciomercato, guarda spesso e volentieri nel giardino di casa del vicino, la Ligue 1. Sono sempre diversi gli obiettivi rossoneri che giocano nel campionato francese."
+    },
+    {
+      "id": "d2785d6ed520",
+      "title": "Romano spiega il silenzio di Endrick e di chi chi gli sta vicino: \"Hanno capito che andare allo scontro con il Real Madrid...\"",
+      "url": "https://www.milannews.it/calciomercato-milan/romano-spiega-silenzio-endrick-vicino-hanno-capito-andare-scontro-real-madrid-640853",
+      "source": "milannews.it",
+      "date": "2026-12-27T16:35:02+00:00",
+      "summary": "Fabrizio Romano, intervenuto sul suo canale YouTube, ha commentato così la situazione di Endrick che è tra Real Madrid e Milan: \"Io credo che il silenzio di Endrick e di chi gli sta vicino, emoji a parte perché Endrick quand ..."
+    },
+    {
+      "id": "8d7e11c41bd4",
+      "title": "Scaroni: \"Marotta? Fatta scelta guardando al futuro. È importante dare spazio a una nuova generazione di dirigenti\"",
+      "url": "https://www.milannews.it/primo-piano/scaroni-marotta-fatta-scelta-guardando-futuro-importante-dare-spazio-nuova-generazione-dirigenti-640861",
+      "source": "milannews.it",
+      "date": "2026-12-27T16:22:34+00:00",
+      "summary": "MILANO, Dec 27 (ANSA) - “Non vorrei che un voto diventasse più importante del futuro del calcio italiano”: lo dice, all’Ansa, il presidente del Milan Paolo Scaroni riguardo il voto dei consiglieri federali in quota alla Lega  ..."
+    },
+    {
+      "id": "4140ea514363",
+      "title": "Croatia coach backs Kovačić to leave Man City amid Milan rumours",
+      "url": "https://football-italia.net/croatia-coach-backs-kovacic-to-leave-man-city/",
+      "source": "football-italia.net",
+      "date": "2026-12-27T16:15:00+00:00",
+      "summary": "Croatia coach Slaven Bilić believes Mateo Kovačić will leave Manchester City, with Milan considering a..."
+    },
+    {
+      "id": "d21915cf294d",
+      "title": "Braida: \"Moreira uno dei pochi al mondo che salta l'uomo in quel modo\"",
+      "url": "https://www.milannews.it/news/milan-ariedo-braida-diego-moreira-dribbling-elogio-gazzetta-640833",
+      "source": "milannews.it",
+      "date": "2026-12-27T16:12:02+00:00",
+      "summary": "La prima parte di stagione di Diego Moreira con la maglia del Milan è stata davvero positiva."
+    },
+    {
+      "id": "230dabf3da8e",
+      "title": "Huntelaar torna a parlare dopo i problemi di salute e mostra segni di ripresa",
+      "url": "https://www.milannews.it/gli-ex/ex-milan-klaas-jan-huntelaar-salute-riabilitazione-ajax-gazzetta-640846",
+      "source": "milannews.it",
+      "date": "2026-12-27T16:00:00+00:00",
+      "summary": "A ottobre del 2023, poco più di tre anni fa, l'ex centravanti olandese Klaas-Jan Huntelaar, protagonista per una stagione anche con la maglia del Milan, ha comunicato di dover lasciare il ruolo di direttore tecnico dell' ..."
+    },
+    {
+      "id": "2d05c4e07137",
+      "title": "PM: ‘Just like Tresoldi’ – Milan eye Seys but Club Brugge likely to push back",
+      "url": "https://sempremilan.com/milan-eye-seys-brugge-push-back",
+      "source": "sempremilan.com",
+      "date": "2026-12-27T16:00:00+00:00",
+      "summary": "Joaquin Seys is a name on the radar for AC Milan, and the Belgian could well make the move to San Siro next year.  Signing a left-back to replace Pervis Estupiñán is seen as a must by Milan, and they will hope to do so in January, permitting other parts of the puzzle fall into […]\nThe post PM: ‘Just"
+    },
+    {
+      "id": "7546f2961191",
+      "title": "Pauluzzi: \"Tifosi PSG non sono stupiti dalle difficoltà di Ramos al Milan. Non era meglio tenere Nkunku?\"",
+      "url": "https://www.milannews.it/news/esclusiva-mn-milan-goncalo-ramos-psg-nkunku-camarda-valentin-pauluzzi-lequipe-640840",
+      "source": "milannews.it",
+      "date": "2026-12-27T15:48:04+00:00",
+      "summary": "Il primo scorcio di esperienza di Gonçalo Ramos con il Milan non è stato certo entusiasmante."
+    },
+    {
+      "id": "5d2b79fb16fd",
+      "title": "L'ex Milan Abraham è il sogno di mercato dell'Udinese",
+      "url": "https://www.milannews.it/news/calciomercato-ex-milan-tammy-abraham-udinese-aston-villa-galatasaray-valencia-640845",
+      "source": "milannews.it",
+      "date": "2026-12-27T15:36:00+00:00",
+      "summary": "Tammy Abraham, tornato all'Aston Villa praticamente un anno fa dopo un'esperienza di sei mesi al Besiktas, in questo momento si ritrova ai margini del club allenato da Unai Emery, nonostante il suo apporto importante nella seconda m ..."
+    },
+    {
+      "id": "85c28a43585e",
+      "title": "Futuro Endrick, Romano ribadisce: \"Il Milan e il giocatore ci sperano ancora, ma tutto passa dal Real Madrid\"",
+      "url": "https://www.milannews.it/calciomercato-milan/endrick-romano-ribadisce-il-milan-giocatore-sperano-ancora-passa-real-madrid-640852",
+      "source": "milannews.it",
+      "date": "2026-12-27T15:24:04+00:00",
+      "summary": "Fabrizio Romano, intervenuto sul suo canale YouTube, ha commentato così la situazione di Endrick che è tra Real Madrid e Milan: \"Io credo che il silenzio di Endrick e di chi gli sta vicino, emoji a parte perché Endrick quand ..."
+    },
+    {
+      "id": "2c2f6c6ae371",
+      "title": "GdS: Cardinale’s words for Maldini confirm ‘the ice is broken’ with peace on horizon",
+      "url": "https://sempremilan.com/cardinale-words-maldini-confirm-ice-broken",
+      "source": "sempremilan.com",
+      "date": "2026-12-27T15:00:00+00:00",
+      "summary": "AC Milan are back to looking to a future with Paolo Maldini, albeit off the pitch, at least for now. Indeed, the rift has been healed. In recent years, Maldini and Milan haven’t shared the relationship that everyone has dreamed they would. Instead, the Italian has become something of a figure to pus"
     },
     {
       "id": "f0050a8d0eb4",
@@ -18,92 +242,12 @@
       "summary": "Ardon Jashari has hardly been a key figure for AC Milan this season, and there is a possibility that he leaves the club in January.  Milan are a team that must be smart in January, even though they have a budget which could change the Scudetto race. Indeed, incomings and outgoings are likely, but so"
     },
     {
-      "id": "1b9e43cc67d5",
-      "title": "Rabiot e Gabbia già al lavoro a Milanello. Domani la ripresa della squadra",
-      "url": "https://www.milannews.it/news/rabiot-gabbia-lavoro-milanello-domani-ripresa-squadra-640848",
-      "source": "milannews.it",
-      "date": "2026-12-27T13:48:38+00:00",
-      "summary": "La ripresa post vacanze è programmata per domani, ma apprende la redazione di MilanNews."
-    },
-    {
-      "id": "0dc36dcb3ae9",
-      "title": "Cassano contro Maignan: \"Le dichiarazioni post Milan-Como non fanno altro che distruggere Caqueret. Le capisco ma non condivido\"",
-      "url": "https://www.milannews.it/news/cassano-maignan-le-dichiarazioni-post-milan-como-distruggere-caqueret-capisco-condivido-640584",
-      "source": "milannews.it",
-      "date": "2026-12-27T13:36:21+00:00",
-      "summary": "Nel corso del consueto appuntamento con il programma Twitch \"Viva El Futbol\", l'ex calciatore Antonio Cassano ha commentato le dure dichiarazioni di Mike Maignan nel post partita di Milan-Como (CLICCA QUI per rileggerle), rivolte in mod ..."
-    },
-    {
-      "id": "aa125ee16f7d",
-      "title": "L'Inter sogna Donnarumma per giugno: i nerazzurri preparano il grande colpo tra i pali",
-      "url": "https://www.milannews.it/gli-ex/inter-sogna-donnarumma-giugno-nerazzurri-preparano-colpo-pali-640824",
-      "source": "milannews.it",
-      "date": "2026-12-27T13:24:53+00:00",
-      "summary": "Secondo i colleghi de La Gazzetta delo Sport l'Inter starebbe studiando concretamente la possibilità di riportare in Serie A Gianluigi Donnarumma la prossima estate."
-    },
-    {
-      "id": "08f9f3435f17",
-      "title": "Braida: \"Cardinale ha fatto il primo passo per tornare sulla strada maestra del Milan\"",
-      "url": "https://www.milannews.it/news/milan-ariedo-braida-gerry-cardinale-gennaro-gattuso-lazio-berlusconi-gazzetta-640829",
-      "source": "milannews.it",
-      "date": "2026-12-27T13:12:20+00:00",
-      "summary": "L'ex dirigente rossonero Ariedo Braida è stato intervistato dalla Gazzetta dello Sport e ha parlato di diverse tematiche."
-    },
-    {
-      "id": "e143ce10a644",
-      "title": "Pauluzzi (L'Equipe): \"Finché il Milan sarà competitivo Rabiot resterà volentieri. Non era meglio tenere Nkunku che prendere Ramos?\"",
-      "url": "https://www.milannews.it/esclusive-mn/pauluzzi-l-equipe-finche-milan-competitivo-rabiot-restera-volentieri-tenere-nkunku-prendere-ramos-640787",
-      "source": "milannews.it",
-      "date": "2026-12-27T13:00:00+00:00",
-      "summary": "Dal rinnovo di Rabiot agli interessi del Milan per giovani calciatori francesi come Nagida del Rennes per la Francia a Ganiou del Lens per la difesa centrale."
-    },
-    {
       "id": "21e35a236508",
-      "title": "Bianchin confirms Ibrahimovic began Cardinale’s van Dijk obsession: “An idea from Zlatan”",
+      "title": "Bianchin confirms Ibrahimovic began Cardinale’s Van Dijk obsession: “An idea from Zlatan”",
       "url": "https://sempremilan.com/bianchin-confirms-ibrahimovic-van-dijk-hint",
       "source": "sempremilan.com",
       "date": "2026-12-27T13:00:00+00:00",
       "summary": "Zlatan Ibrahimovic is responsible for AC Milan’s desire to pursue Virgil van Dijk, it seems, after speaking to Gerry Cardinale earlier this year. Just a few months ago, the idea of Milan signing van Dijk emerged and it’s not gone away since. Indeed, the dream would be to see him arrive as a free age"
-    },
-    {
-      "id": "e384c9d0b3b8",
-      "title": "Fernandez chiude al Milan: \"Premier League? Perchè no\"",
-      "url": "https://www.milannews.it/news/calciomercato-milan-roberto-fernandez-espanyol-premier-league-manchester-united-as-640805",
-      "source": "milannews.it",
-      "date": "2026-12-27T12:48:28+00:00",
-      "summary": "Nei giorni antecedenti a Natale, il nome del centravanti spagnolo Roberto Fernandez ha incominciato la sua orbita attorno al Milan."
-    },
-    {
-      "id": "92b9e7ebbf2a",
-      "title": "Davide Bartesaghi ricarica le pile durante le vacanze di natale: il post social",
-      "url": "https://www.milannews.it/news/milan-davide-bartesaghi-vacanze-natale-montagna-post-instagram-milanello-640804",
-      "source": "milannews.it",
-      "date": "2026-12-27T12:36:19+00:00",
-      "summary": "La settimana di vacanze natalizie sta volgendo al termine per i giocatori del Milan, a cui è stato concesso del meritato riposo e un po' di tempo di qualità con le loro famiglie."
-    },
-    {
-      "id": "8c273d36c2d0",
-      "title": "Zambrotta: \"Credo che Ramos abbia le qualità per uscire da questo momento non facile\"",
-      "url": "https://www.milannews.it/news/zambrotta-credo-ramos-qualita-uscire-facile-640795",
-      "source": "milannews.it",
-      "date": "2026-12-27T12:24:16+00:00",
-      "summary": "In occasione della finale di Supercoppa Italiana dei giorni scorsi, poi vinta dalla Lazio di Gattuso, Andersinho Marques di Sport TV Portugal ha intervistato Gianluca Zambrotta e gli ha chiesto di Gonçalo Ramos."
-    },
-    {
-      "id": "3895daa9dae3",
-      "title": "Braida su Krosche: \"Se vuoi vincere non devi pensare alle plusvalenze\"",
-      "url": "https://www.milannews.it/news/milan-ariedo-braida-markus-krosche-plusvalenze-calciomercato-gennaio-gazzetta-640830",
-      "source": "milannews.it",
-      "date": "2026-12-27T12:12:41+00:00",
-      "summary": "Il calciomercato di gennaio comincerà domani, 28 dicembre, e sarà un primo banco di prova per il nuovo dirigente tedesco del Milan, il Ceo of Football Markus Krosche."
-    },
-    {
-      "id": "42987bb4b564",
-      "title": "Ordine sorpreso da Cardinale: \"Ha capovolto la narrazione, zittito la contestazione e smentito i catastrofisti. È una scoperta autentica\"",
-      "url": "https://www.milannews.it/news/ordine-sorpreso-cardinale-ha-capovolto-narrazione-zittito-contestazione-smentito-catastrofisti-scope-640592",
-      "source": "milannews.it",
-      "date": "2026-12-27T12:00:03+00:00",
-      "summary": "Nel corso del consueto appuntamento con il suo editoriale per MilanNews."
     },
     {
       "id": "64f89af2e195",
@@ -114,44 +258,12 @@
       "summary": "Matteo Moretto seems to have ruled out a return to AC Milan for Santiago Gimenez today, with the striker set to stay in Portugal. Leading up to the January mercato, there has been plenty said about what is in Gimenez’s future. There have been rumours of a return to Milan, but it seems this may […]\nT"
     },
     {
-      "id": "2c72b43b1100",
-      "title": "Diogo Costa: \"Sergio Conceiçao ha avuto un'enorme influenza su di me\"",
-      "url": "https://www.milannews.it/news/diogo-costa-sergio-conceicao-ex-milan-porto-intervista-o-jogo-640799",
-      "source": "milannews.it",
-      "date": "2026-12-27T11:48:31+00:00",
-      "summary": "Di questi tempi due anni fa il Milan accoglieva Sergio Conceiçao come nuovo allenatore."
-    },
-    {
-      "id": "1032d4c2e18f",
-      "title": "Il Tolosa ha dimenticato Odogu: a gennaio si cambia per non buttare l'anno",
-      "url": "https://www.milannews.it/news/milan-david-odogu-prestito-tolosa-zero-presenze-interruzione-gennaio-2027-640731",
-      "source": "milannews.it",
-      "date": "2026-12-27T11:36:00+00:00",
-      "summary": "Il report della negativa esperienza di David Odogu con il Tolosa in prestito, 0 presenze con la prima squadra e 0 convocazioni da metà ottobre in avanti. A gennaio si cambia per non buttare un anno intero."
-    },
-    {
       "id": "08f41c4cf10c",
       "title": "Leao discusses Pioli’s impact, making Milan ‘special’ and stardom: “I was very proud”",
       "url": "https://sempremilan.com/leao-discusses-pioli-impact-special-milan",
       "source": "sempremilan.com",
       "date": "2026-12-27T11:30:36+00:00",
       "summary": "Former AC Milan star Rafael Leao has looked back on his time at San Siro and recalled his favourite moment from his time in Italy. At his peak, Leao was one of the best players in Serie A – and maybe Europe – but him playing at that level became rarer as he matured. Instead […]\nThe post Leao discuss"
-    },
-    {
-      "id": "fe0b9ece056f",
-      "title": "Maresca: \"Concediamo gol stupidi: stiamo pensando di lasciare fuori Donnarumma\"",
-      "url": "https://www.milannews.it/news/manchester-city-newcastle-enzo-maresca-gianluigi-donnarumma-errore-premier-league-640803",
-      "source": "milannews.it",
-      "date": "2026-12-27T11:24:13+00:00",
-      "summary": "Altro passaggio a vuoto stagionale per Gianluigi Donnarumma, portiere del Manchester City e capitano della Nazionale Italiana di Calcio."
-    },
-    {
-      "id": "fa2c7106f606",
-      "title": "Braida: \"Milan, cambio di rotta evidente. Il segnale più importante per me è...\"",
-      "url": "https://www.milannews.it/news/milan-ariedo-braida-cambio-di-rotta-gerry-cardinale-storia-gennaro-gattuso-640828",
-      "source": "milannews.it",
-      "date": "2026-12-27T11:12:00+00:00",
-      "summary": "Il Milan domani riprende gli allenamenti in vista di un mese di gennaio di fuoco, quando i rossoneri scenderanno in campo per ben nove volte nell'arco di un mese e in tutte le competizioni possibili: campionato, Coppa Italia ed Eur ..."
     },
     {
       "id": "43327bd50d80",
@@ -162,14 +274,6 @@
       "summary": "Endrick’s latest Instagram story appears to confirm his desire to move to Milan, with Gazzetta..."
     },
     {
-      "id": "41e2937beda1",
-      "title": "Domani scatta il calciomercato: (almeno) due regali per Amorim per sognare in grande",
-      "url": "https://www.milannews.it/primo-piano/domani-scatta-calciomercato-almeno-regali-amorim-sognare-640827",
-      "source": "milannews.it",
-      "date": "2026-12-27T11:00:00+00:00",
-      "summary": "Il countdown è ufficialmente partito. No, non quello per il 2027, ma quello per l'inizio della prossima sessione di calciomercato, che partirà ufficialmente domani, lunedì 28 dicembre."
-    },
-    {
       "id": "99d8455324c5",
       "title": "GdS: Ganiou ‘flattered’ by Milan interest as Gabriel and Sylla lose ground",
       "url": "https://sempremilan.com/ganiou-flattered-milan-interest-others-lose-ground",
@@ -178,44 +282,12 @@
       "summary": "AC Milan will add a new central defender in January, but they will be strict with themselves on how they act in the mercato. Adding a new defender has been a major aim for Milan for months. Then, Mario Gila’s injury brought the need for one even higher up the list, even changing the January […]\nThe "
     },
     {
-      "id": "110228166f3c",
-      "title": "Calciomercato, si parte prima del previsto: la sessione invernale parte domani",
-      "url": "https://www.milannews.it/calciomercato-milan/calciomercato-previsto-sessione-invernale-domani-640826",
-      "source": "milannews.it",
-      "date": "2026-12-27T10:48:53+00:00",
-      "summary": "Il calciomercato invernale in Serie A anticipa i tempi rispetto alla tradizionale apertura di gennaio."
-    },
-    {
-      "id": "c780d6c1e752",
-      "title": "Difesa orfana di Gila: il Milan valuta quattro profili per sostituirlo",
-      "url": "https://www.milannews.it/calciomercato-milan/difesa-orfana-gila-milan-valuta-profili-sostituirlo-640823",
-      "source": "milannews.it",
-      "date": "2026-12-27T10:36:06+00:00",
-      "summary": "La difesa del Milan è rimasta orfana del suo calciatore più importante: Mario Gila."
-    },
-    {
       "id": "4b739ac59dbd",
       "title": "Marotta claims to ‘not have strong understanding’ of Scaroni after vote: “Completely disregarded”",
       "url": "https://sempremilan.com/marotta-claims-not-understanding-scaroni",
       "source": "sempremilan.com",
       "date": "2026-12-27T10:30:00+00:00",
       "summary": "Beppe Marotta and Paolo Scaroni’s relationship may change moving forward, with the Inter president accusing his AC Milan counterpart of going against his word. In recent years, the relationship between Marotta and Scaroni has been quite positive. It’s hardly been overly complimentary, but the shared"
-    },
-    {
-      "id": "e75cb96d495a",
-      "title": "La rinascita di Musah conquista tutti: da esubero a pupillo di Amorim, ora il rinnovo",
-      "url": "https://www.milannews.it/calciomercato-milan/rinascita-musah-conquista-tutti-esubero-pupillo-amorim-rinnovo-640821",
-      "source": "milannews.it",
-      "date": "2026-12-27T10:24:01+00:00",
-      "summary": "Yunus Musah è senza ombra di dubbio una delle sorprese più piacevoli di questa prima parte di stagione."
-    },
-    {
-      "id": "7d89c2c6c0cd",
-      "title": "Leao: \"Vincere lo Scudetto con il Milan è stato sicuramente uno dei momenti più belli della mia carriera\"",
-      "url": "https://www.milannews.it/gli-ex/leao-vincere-scudetto-milan-sicuramente-momenti-belli-carriera-640825",
-      "source": "milannews.it",
-      "date": "2026-12-27T10:12:25+00:00",
-      "summary": "Intervistato dai colleghi di Al Kaas TV, l'ex Milan Rafael Leao ha ripercorso alcuni dei momenti più importanti della sua carriera, ricordando anche la vittoria dello Scudetto con il Diavolo nel 2022."
     },
     {
       "id": "235aa840c691",
@@ -298,14 +370,6 @@
       "summary": "AC Milan didn’t appreciate the arguments brought forward by Ardon Jashari’s agent during a recent meeting at Casa Milan, as pointed out by Daniele Longo.  It was last week that rumours first emerged about Manchester United’s interest in Jashari. A day or so later, the midfielder’s agent arrived at C"
     },
     {
-      "id": "2d18744b10a9",
-      "title": "Di Stefano says Milan have rediscovered atmosphere not seen since ‘the Scudetto with Maldini’",
-      "url": "https://sempremilan.com/milan-rediscovered-not-seen-since-maldini",
-      "source": "sempremilan.com",
-      "date": "2026-12-26T12:00:00+00:00",
-      "summary": "Peppe Di Stefano, who follows AC Milan closely as the correspondent of Sky Italia, has said that the Rossoneri have discovered an atmosphere that hasn’t been there since Paolo Maldini left.  Despite making massive changes in the summer, both on the management and player fronts, it has been a positiv"
-    },
-    {
       "id": "c5a4206ea980",
       "title": "Five standout Italy internationals of 2026: Esposito leads the way",
       "url": "https://football-italia.net/five-standout-italy-internationals-of-2026/",
@@ -314,36 +378,12 @@
       "summary": "As the 2026 calendar year draws to a close, here is a look at five..."
     },
     {
-      "id": "d781e01bc9bb",
-      "title": "Moretto: Milan yet to approach Tomori for a renewal despite January decision",
-      "url": "https://sempremilan.com/milan-yet-approach-tomori-renewal-january",
-      "source": "sempremilan.com",
-      "date": "2026-12-26T11:00:00+00:00",
-      "summary": "Fikayo Tomori will absolutely remain at AC Milan until the end of the season, but beyond that, there have been no talks between the parties.  After being relegated to the Bomb Squad in the summer, Tomori decided to stick around and take his chances. Sure enough, as Matteo Gabbia got injured after ju"
-    },
-    {
-      "id": "9ad19986b791",
-      "title": "Schira: Milan ready to open talks with Musah over contract renewal – the situation",
-      "url": "https://sempremilan.com/milan-open-talks-musah-renewal-situation",
-      "source": "sempremilan.com",
-      "date": "2026-12-26T10:00:00+00:00",
-      "summary": "Yunus Musah has been an important player for AC Milan this season and that hasn’t gone unnoticed, with a contract renewal on the cards for the American.  After Musah returned from his one-year loan at Atalanta, few expected Milan to keep him for the current season. However, since he wasn’t called up"
-    },
-    {
       "id": "ef292b7fcc1c",
       "title": "Serie A standings for the 2026 calendar year: Juventus and Milan out of top 4",
       "url": "https://football-italia.net/serie-a-standings-for-the-2026-calendar-year-juventus-and-milan-out-of-top-4/",
       "source": "football-italia.net",
       "date": "2026-12-26T09:00:00+00:00",
       "summary": "Inter lost just two Serie A games in 2026, and although both defeats came against..."
-    },
-    {
-      "id": "95af7337fde9",
-      "title": "Stay or leave? Outlining all options as Milan starlet Camarda favours loan move abroad",
-      "url": "https://sempremilan.com/all-options-milan-camarda-loan-abroad",
-      "source": "sempremilan.com",
-      "date": "2026-12-26T09:00:00+00:00",
-      "summary": "Francesco Camarda’s future remains uncertain, currently halfway between staying at AC Milan and heading out on loan, but where could he go if the latter happens?  It’s been a rather disappointing season for Camarda so far. Yes, he finally got his first goal for Milan with the tap-in against Sunderla"
     },
     {
       "id": "fc8fcb415d9c",
@@ -360,14 +400,6 @@
       "source": "football-italia.net",
       "date": "2026-12-25T18:00:00+00:00",
       "summary": "With Serie A on its Christmas break, there is plenty of time for festive films..."
-    },
-    {
-      "id": "04490c29bf69",
-      "title": "Twice the gamble, twice the payoff: Pulisic reaches 50-goal milestone with Milan",
-      "url": "https://sempremilan.com/twice-gamble-twice-payoff-pulisic-milan",
-      "source": "sempremilan.com",
-      "date": "2026-12-25T17:00:00+00:00",
-      "summary": "Christian Pulisic has reached 50 goals with AC Milan, repaying the faith shown by the club over the years and above all in two key moments.  Today, there is absolutely no doubt about Pulisic’s role in this Milan side and what he means for the club. He’s one of the very few world-class players that ["
     },
     {
       "id": "f6bef1f26ea4",
@@ -448,38 +480,6 @@
       "source": "football-italia.net",
       "date": "2026-12-23T11:04:25+00:00",
       "summary": "Lazio claimed victory over Inter to win the Supercoppa Italiana in San Siro on Tuesday..."
-    },
-    {
-      "id": "db7e4ca8eca1",
-      "title": "Today’s Papers: Super Lazio, Inter disappoint, Gattuso masterpiece",
-      "url": "https://football-italia.net/todays-papers-super-lazio-gattuso-masterpiece/",
-      "source": "football-italia.net",
-      "date": "2026-12-23T08:52:39+00:00",
-      "summary": "La Gazzetta dello Sport  StarLazio  San Siro cleared out: It’s their sixth Supercoppa  Inter disappointment,..."
-    },
-    {
-      "id": "3e2cd41d5300",
-      "title": "Video: Milan target Endrick storms off pitch, fuelling Real Madrid exit speculation",
-      "url": "https://football-italia.net/video-milan-endrick-off-pitch-real-madrid-exit/",
-      "source": "football-italia.net",
-      "date": "2026-12-22T09:42:21+00:00",
-      "summary": "Milan target Endrick stormed off the pitch following Real Madrid’s 3-0 win over Deportivo La..."
-    },
-    {
-      "id": "8f4d884e4266",
-      "title": "Report Kovacic offered to Milan, but only interested in Manchester City veteran as free agent",
-      "url": "https://football-italia.net/report-kovacic-offered-to-milan-free-agent/",
-      "source": "football-italia.net",
-      "date": "2026-12-21T20:23:49+00:00",
-      "summary": "Manchester City midfielder Mateo Kovacic has been proposed to Milan, claims transfer pundit Matteo Moretto,..."
-    },
-    {
-      "id": "f3ff5a97131e",
-      "title": "Football Italia Show: De Laurentiis unleashed, Gila controversy, Supercoppa preview",
-      "url": "https://football-italia.net/football-italia-de-laurentiis-gila-supercoppa/",
-      "source": "football-italia.net",
-      "date": "2026-12-21T18:47:15+00:00",
-      "summary": "Lorenzo Bettoni and Giancarlo Rinaldi return with a new episode of the Football Italia Show,..."
     }
   ]
 }
