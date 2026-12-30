@@ -1,9 +1,97 @@
 {
-  "lastUpdated": "2026-12-29T21:43:50.729918+00:00",
+  "lastUpdated": "2026-12-30T02:25:34.808853+00:00",
   "articles": [
     {
+      "id": "8a412578d9c1",
+      "title": "TOP NEW del 29 dicembre: le parole di Moreira, Rabiot e Maignan, Comotto verso il Genoa e l’apprezzamento di Krosche per Palma",
+      "url": "https://www.milannews.it/news/top-new-29-dicembre-parole-moreira-rabiot-maignan-comotto-genoa-l-apprezzamento-krosche-palma-641074",
+      "source": "milannews.it",
+      "date": "2026-12-29T23:48:41+00:00",
+      "summary": "Di seguito le 5 notizie più importanti della giornata di oggi, martedi 29 dicembre.\n\nMoreira: \"Cardinale tiene davvero al Milan, Endrick mi piace molto."
+    },
+    {
+      "id": "fa4245ba1a72",
+      "title": "Nuovo anno, nuove valutazioni: a chi si è abbassato di più il prezzo del cartellino? La top 10 della Serie A",
+      "url": "https://www.milannews.it/news/anno-nuove-valutazioni-abbassato-prezzo-cartellino-top-10-641073",
+      "source": "milannews.it",
+      "date": "2026-12-29T23:36:31+00:00",
+      "summary": "Transfermarkt, sito noto tra le altre cose per i valori di mercato attribuiti a tutti i giocatori professionisti del mondo, ha stilato la classifica dei giocatori che in Serie A, dall'1 gennaio 2026 ad oggi, hanno perso più valore."
+    },
+    {
+      "id": "70499c17776b",
+      "title": "Palladini sottolinea: “La Lazio gioca meglio di tutte, ha ridicolizzato l’Inter in Supercoppa”",
+      "url": "https://www.milannews.it/news/palladini-sottolinea-la-lazio-gioca-tutte-ridicolizzato-l-inter-supercoppa-641075",
+      "source": "milannews.it",
+      "date": "2026-12-29T23:24:37+00:00",
+      "summary": "Intervenuto in diretta a Maracana, trasmissione radio di TMW, Enzo Palladini ha rivelato quale squadra secondo lui sarà campionessa d’inverno. Queste le sue parole."
+    },
+    {
+      "id": "f63ca380e918",
+      "title": "Chi ha dribblato di più nel 2026? Ecco la top 10. E c’è un rossonero in classifica",
+      "url": "https://www.milannews.it/news/dribblato-2026-top-10-c-e-rossonero-classifica-641072",
+      "source": "milannews.it",
+      "date": "2026-12-29T23:12:38+00:00",
+      "summary": "A pochi giorni dall'inizio del 2027 calcistico, questa è la top 10 dei giocatori che hanno completato più dribbling in tutto il 2026, anno solare."
+    },
+    {
+      "id": "4d81174b4009",
+      "title": "I voti del 2026! Allegri, Amorim, Furlani, Cardinale, Leao, Modric e Tare",
+      "url": "https://www.milannews.it/editoriale/editoriale-inserire-641055",
+      "source": "milannews.it",
+      "date": "2026-12-29T23:00:01+00:00",
+      "summary": "Buon Anno!\n\nE’ tempo di bilanci, di voti, di promesse, di propositi."
+    },
+    {
+      "id": "dec5b456ccdf",
+      "title": "Pacchioni non vede il Milan: “Campioni d’inverno? Lazio favorita ma mi aspetto le reazioni di Inter e Roma”",
+      "url": "https://www.milannews.it/news/pacchioni-vede-milan-campioni-d-inverno-lazio-favorita-aspetto-reazioni-inter-roma-641064",
+      "source": "milannews.it",
+      "date": "2026-12-29T22:48:42+00:00",
+      "summary": "Intervenuto in diretta a Maracana, trasmissione radio di TMW, Paolo Pacchioni ha rivelato quale squadra secondo lui sarà campionessa d’inverno. Queste le sue parole."
+    },
+    {
+      "id": "7efa48b34d3a",
+      "title": "Mariani (Sky) evidenzia: “Il Real ad oggi non apre per Endrick, ma con un rilancio…. Le volontà del Milan e del giocatore sono ben chiare”",
+      "url": "https://www.milannews.it/calciomercato-milan/mariani-sky-evidenzia-il-real-apre-endrick-rilancio-volonta-milan-giocatore-chiare-641061",
+      "source": "milannews.it",
+      "date": "2026-12-29T22:36:57+00:00",
+      "summary": "Nel canale YouTube di Pellegatti, l'ospite Valentina Mariani, giornalista di Sky Sport, ha parlato del mercato del Milan tra l'infortunio di Gila e il desiderio chiamato Endrick. Queste le sue parole."
+    },
+    {
+      "id": "97df10bca0b1",
+      "title": "Premier: la scelta di Maresca, Donnarumma fuori dopo gli ultimi errori",
+      "url": "https://www.milannews.it/news/premier-scelta-maresca-donnarumma-ultimi-errori-641066",
+      "source": "milannews.it",
+      "date": "2026-12-29T22:24:18+00:00",
+      "summary": "(ANSA) - ROMA, 29 DIC - Gianluigi Donnarumma guarderà dalla panchina la partita di Premier League tra Everton e Manchester City."
+    },
+    {
+      "id": "c8f2b77084cf",
+      "title": "Amoruso non ha dubbi: “Lazio e Como giocano meglio di tutte, sono le due squadre più in fiducia”",
+      "url": "https://www.milannews.it/news/amoruso-dubbi-lazio-como-giocano-tutte-squadre-fiducia-641065",
+      "source": "milannews.it",
+      "date": "2026-12-29T22:12:38+00:00",
+      "summary": "Intervenuto in diretta a Maracana, trasmissione radio di TMW, Lorenzo Amoruso ha rivelato quale squadra secondo lui sarà campionessa d’inverno. Queste le sue parole."
+    },
+    {
+      "id": "11bc75b6d330",
+      "title": "Le proposte di Del Piero per un calcio migliore: “Ridurre il numero di giocatori in campo da 11 a 10 e aumentare le sostituzioni”",
+      "url": "https://www.milannews.it/news/proposte-piero-calcio-migliore-ridurre-numero-giocatori-campo-11-10-aumentare-sostituzioni-641063",
+      "source": "milannews.it",
+      "date": "2026-12-29T22:00:36+00:00",
+      "summary": "Come riporta Sportmediaset, Alex Del Piero, intervenuto al World Sports Summit (WSS 2026) di Dubai, ha suggerito alcuni cambiamenti che secondo lui potrebbero giovare al calcio attuale."
+    },
+    {
+      "id": "be5041bce263",
+      "title": "Vieri promuove Gonçalo Ramos: “È forte, è un grande giocatore e farà tanti gol”",
+      "url": "https://www.milannews.it/news/vieri-promuove-goncalo-ramos-e-forte-giocatore-tanti-gol-641062",
+      "source": "milannews.it",
+      "date": "2026-12-29T21:48:19+00:00",
+      "summary": "Interpellati da Andersinho Marques per Sport TV Portugal, Christian Vieri e Fabio Galante hanno parlato di Gonçalo Ramos."
+    },
+    {
       "id": "f71b48bced9f",
-      "title": "Mariani (Sky) sottolinea: “Il mercato del Milan ha un grande obiettivo: Endrick. Sul difensore Krosche non vuole sbagliare”",
+      "title": "Mariani: “Il mercato del Milan ha un grande obiettivo: Endrick. Sul difensore Krosche non vuole sbagliare”",
       "url": "https://www.milannews.it/calciomercato-milan/mariani-sky-sottolinea-il-mercato-milan-obiettivo-endrick-difensore-krosche-vuole-sbagliare-641060",
       "source": "milannews.it",
       "date": "2026-12-29T21:36:31+00:00",
@@ -74,46 +162,6 @@
       "summary": "L'AIA ha comunicato le designazioni arbitrali per la 17^ giornata di Serie A 2026/27. \n\nSERIE A, LE DESIGNAZIONI ARBITRALI DELLA 17^ GIORNATA\n\nCAGLIARI – GENOA (sabato 2/01, ore 12."
     },
     {
-      "id": "e51d074dc53a",
-      "title": "Milan, l'ultima conferenza di Amorim alla vigilia di un match Serie A risale a più di un mese fa",
-      "url": "https://www.milannews.it/news/milan-ultima-conferenza-amorim-vigilia-match-serie-risale-mese-641051",
-      "source": "milannews.it",
-      "date": "2026-12-29T19:48:24+00:00",
-      "summary": "Tra pochi giorni il Milan torna a giocare e lo farà andando in casa del Monza, in una delle trasferte più \"vicine\" di tutto il campionato."
-    },
-    {
-      "id": "b0e9b2a29ecb",
-      "title": "Come seguire MilanNews nella Ricerca Google e in Discover con i Preferiti",
-      "url": "https://www.milannews.it/news/seguire-milannews-ricerca-google-discover-preferiti-641049",
-      "source": "milannews.it",
-      "date": "2026-12-29T19:35:27+00:00",
-      "summary": "Google ha riunito le Fonti preferite della Ricerca e la funzione Segui di Discover nei Preferiti. Aggiungendo MilanNews."
-    },
-    {
-      "id": "063f6ce99161",
-      "title": "Pellegatti pronostica: “Al giro di boa la classifica sarà Lazio, Inter e Milan. Sulla Roma bisogna capire…”",
-      "url": "https://www.milannews.it/news/pellegatti-pronostica-al-giro-boa-classifica-lazio-inter-milan-roma-bisogna-capire-641056",
-      "source": "milannews.it",
-      "date": "2026-12-29T19:24:01+00:00",
-      "summary": "Intervenuto in diretta a Maracana, trasmissione radio di TMW, Carlo Pellegatti ha rivelato quale squadra secondo lui sarà campionessa d’inverno. Queste le sue parole."
-    },
-    {
-      "id": "d09ca04ad31d",
-      "title": "Napoli, ecco André per Allegri: al Milan non lo voleva, ora se lo ritrova in azzurro",
-      "url": "https://www.milannews.it/calciomercato-milan/napoli-andre-allegri-milan-voleva-ritrova-azzurro-641050",
-      "source": "milannews.it",
-      "date": "2026-12-29T19:12:06+00:00",
-      "summary": "Il Napoli piazza il primo colpo del mercato invernale. Massimliano Allegri è pronto ad accogliere in Italia André, centrocampista classe 2006 del Corinthias che un anno fa venne seguito anche dal Milan."
-    },
-    {
-      "id": "a2a070c6d8d5",
-      "title": "Natale in scadenza: Tomori necessario, Loftus ai margini",
-      "url": "https://www.milannews.it/primo-piano/natale-scadenza-tomori-necessario-loftus-margini-641046",
-      "source": "milannews.it",
-      "date": "2026-12-29T19:00:00+00:00",
-      "summary": "Tra i giocatori in scadenza in casa Milan ci sono Pietro Terracciano, Fikayo Tomori e Ruben Loftus-Cheek, oltre che Luka Modric."
-    },
-    {
       "id": "f7b04608eb8b",
       "title": "Cultivating a dream: What Milan must do in January to aid Amorim’s multi-front mission",
       "url": "https://sempremilan.com/what-milan-must-do-january-aid-amorim",
@@ -122,60 +170,12 @@
       "summary": "We’re about to enter the January mercato and there are a million reports about who AC Milan could sign, but who should they sign? After months of January links, we’re finally at the mercato—or almost there. Indeed, in just a few days, moves can start being made and Milan may start to cultivate their"
     },
     {
-      "id": "08b6d0a40d99",
-      "title": "Levski Sofia-Milan, ancora in corso la vendita per il Settore Ospiti",
-      "url": "https://www.milannews.it/news/levski-sofia-milan-corso-vendita-settore-ospiti-641052",
-      "source": "milannews.it",
-      "date": "2026-12-29T18:48:23+00:00",
-      "summary": "AC Milan comunica che i biglietti per il Settore Ospiti di Levski Sofia-Milan, valevole per la 7ª giornata di Europa League 2026/27 e in programma giovedì 21 gennaio 2027 alle ore 21."
-    },
-    {
-      "id": "17f71705a841",
-      "title": "Pellegatti: \"Endrick è un pallino di Cardinale, se il Real apre lo prende in cinque minuti\"",
-      "url": "https://www.milannews.it/news/pellegatti-endrick-pallino-cardinale-real-apre-prende-minuti-641044",
-      "source": "milannews.it",
-      "date": "2026-12-29T18:36:54+00:00",
-      "summary": "Intervenuto sulle frequenze di TMW Radio nel corso del consueto appuntamento con il programma 'Maracanà', il collega Carlo Pellegatti ha parlato di Milan soffermandosi in modo particolare sul calciomercato in entrata del Milan e sul no ..."
-    },
-    {
-      "id": "ca7bf4c2889e",
-      "title": "Monza-Milan, arbitra Guida: bilancio favorevole per i rossoneri",
-      "url": "https://www.milannews.it/l-arbitro/monza-milan-arbitra-guida-bilancio-favorevole-rossoneri-641038",
-      "source": "milannews.it",
-      "date": "2026-12-29T18:24:14+00:00",
-      "summary": "Sarà l'arbitro Marco Guida della sezione di Torre Annunziata a dirigere la sfida in programma sabato sera tra Monza e Milan, la prima dopo la sosta natalizia e valida per la diciassettesima giornata di Serie A Enilive."
-    },
-    {
-      "id": "f1d629533328",
-      "title": "Vieri sprona Amorim: \"Non deve mollare e continuare così, perché può fare grandi cose\"",
-      "url": "https://www.milannews.it/news/vieri-sprona-amorim-non-mollare-continuare-cosi-grandi-cose-641042",
-      "source": "milannews.it",
-      "date": "2026-12-29T18:12:36+00:00",
-      "summary": "Intervenuto ai microfoni dei colleghi di Sport TV Portugal, l'ex attaccante di Inter e Milan, fra le altre, Christian Vieri, ha parlato del lavoro svolto fino a questo momento in rossonero da Ruben Amorim, promuovendolo a pieni voti, ammettendo p ..."
-    },
-    {
-      "id": "b1867b95e6e2",
-      "title": "Moretto: \"Krosche è un grande estimatore di Palma, nome da tenere in considerazione\"",
-      "url": "https://www.milannews.it/calciomercato-milan/moretto-krosche-estimatore-palma-tenere-considerazione-641033",
-      "source": "milannews.it",
-      "date": "2026-12-29T18:00:46+00:00",
-      "summary": "Per la difesa ieri vi abbiamo parlato dei costi molto elevati per Ganiou (CLICCA QUI) e di come nella scala di gradimento il nome di Sylla sia parecchio in alto - anche se il senegalese condizionerebbe altre operazioni perché extracomunitario."
-    },
-    {
       "id": "b782c01f746a",
       "title": "“They’re against us” – Maignan and Rabiot discuss tempers, the media and leadership",
       "url": "https://sempremilan.com/maignan-rabiot-discuss-tempers-media-leadership",
       "source": "sempremilan.com",
       "date": "2026-12-29T18:00:00+00:00",
       "summary": "AC Milan duo Mike Maignan and Adrien Rabiot spoke about tempers flaring, their relationship with journalists and being leaders within the dressing room. It doesn’t take a genius to see how Rabiot and Maignan are leaders for Milan. On the pitch, they show it, both with the way they lead the squad and"
-    },
-    {
-      "id": "ccf2dc84cf31",
-      "title": "Serie A: a Pairetto Fiorentina-Lazio, Fabbri arbitra Roma-Frosinone",
-      "url": "https://www.milannews.it/news/serie-a-pairetto-fiorentina-lazio-fabbri-arbitra-roma-frosinone-641040",
-      "source": "milannews.it",
-      "date": "2026-12-29T17:49:39+00:00",
-      "summary": "(ANSA) - ROMA, 29 DIC - Ufficiali le designazioni arbitrali della 17esima giornata di Serie A. Sarà Pairetto a dirigere la capolista in Fiorentina-Lazio, sabato 2 gennaio alle ore 15."
     },
     {
       "id": "98a35ab1bf79",
