@@ -1,53 +1,189 @@
 {
-  "lastUpdated": "2026-12-31T15:58:31.151275+00:00",
+  "lastUpdated": "2026-12-31T21:46:33.624984+00:00",
   "articles": [
     {
-      "id": "819890530ce9",
-      "title": "Modric: \"Valdebebas è più grande ed è più nuovo, mentre Milanello è un po’ più vecchio, ma ha tante cose belle. Da questo punto di vista si somigliano molto”",
-      "url": "https://www.milannews.it/news/modric-valdebebas-nuovo-milanello-po-vecchio-tante-cose-belle-punto-vista-somigliano-molto-641296",
+      "id": "c397668a0ec3",
+      "title": "Milan, Rabiot punta alla doppia cifra: sarebbe la terza volta in carriera",
+      "url": "https://www.milannews.it/news/milan-rabiot-punta-doppia-cifra-terza-carriera-641154",
       "source": "milannews.it",
-      "date": "2026-12-31T15:48:47+00:00",
-      "summary": "Per l’ultimo dell’anno Sky Sport ha realizzato una lunga intervista a Luka Modric, campione croato del Milan."
+      "date": "2026-12-31T21:28:14+00:00",
+      "summary": "Adrien Rabiot è stato uno dei giocatori più decisivi in questa prima parte di stagione del Milan."
     },
     {
-      "id": "141d73a74fa9",
-      "title": "Su 13 errori difensivi commessi, 3 sono diventati gol: Milan, ecco dove migliorare nel 2027",
-      "url": "https://www.milannews.it/news/statistiche-difesa-milan-serie-a-13-errori-3-gol-subiti-clean-sheet-641277",
+      "id": "5d0e6b6e9c6e",
+      "title": "Mussa: \"Il Milan invece è in crescita e me l'aspetto da contendente nel nuovo anno, anche se deve crescere dal punto di vista realizzativo\"",
+      "url": "https://www.milannews.it/news/mussa-il-milan-crescita-aspetto-contendente-anno-crescere-punto-vista-realizzativo-641315",
       "source": "milannews.it",
-      "date": "2026-12-31T15:36:06+00:00",
-      "summary": "Cinque clean sheet e una media di un gol subito a partita rappresentano una fase difensiva nel complesso solida del Milan, ma con alcune crepe da non sottovalutare e da sistemare nel corso del 2027: i rossoneri, ad esempio, riescono ad essere abbasta ..."
+      "date": "2026-12-31T21:12:26+00:00",
+      "summary": "Mister Giovanni Mussa, nel suo intervento a TMW Radio, ha fatto una disamina generale su questa stagione di Serie A, che presenta diverse pretendenti al titolo."
+    },
+    {
+      "id": "86fa7474aed6",
+      "title": "Milan, difesa sotto esame: il bilancio dei gol subiti nell'anno solare 2026",
+      "url": "https://www.milannews.it/news/milan-difesa-esame-bilancio-gol-subiti-solare-641181",
+      "source": "milannews.it",
+      "date": "2026-12-31T20:56:00+00:00",
+      "summary": "E' un 2026 che si appresta a finire per tutto il mondo Milan."
+    },
+    {
+      "id": "2cda5c32f1f2",
+      "title": "Ricci non ha mai giocato una gara intera con il Como in questa stagione",
+      "url": "https://www.milannews.it/news/milan-samuele-ricci-como-cesc-fabregas-minuti-giocati-calciomercato-prestito-641210",
+      "source": "milannews.it",
+      "date": "2026-12-31T20:40:52+00:00",
+      "summary": "Non si può dire che l'esperienza al Como di Samuele Ricci sia particolarmente soddisfacente, almeno dal punto di vista dei minuti trascorsi in campo dal centrocampista italiano di proprietà del Milan."
+    },
+    {
+      "id": "7886be44f46d",
+      "title": "Quando Luka Modric potrà diventare il marcatore più anziano della storia del Milan?",
+      "url": "https://www.milannews.it/news/luka-modric-potra-marcatore-anziano-storia-milan-641153",
+      "source": "milannews.it",
+      "date": "2026-12-31T20:24:21+00:00",
+      "summary": "Luka Modric è al momento il terzo marcatore più anziano della storia del Milan alle spalle di Zlatan Ibrahimovic e Alessandro Costacurta."
+    },
+    {
+      "id": "1a77d2145db8",
+      "title": "Endrick, diamante fragile: la cronaca infortuni del brasiliano",
+      "url": "https://www.milannews.it/news/endrick-diamante-fragile-cronaca-infortuni-brasiliano-641313",
+      "source": "milannews.it",
+      "date": "2026-12-31T20:08:13+00:00",
+      "summary": "Prima il lancio del Corriere dello Sport, poi il comunicato del Real Madrid: Endrick si è fatto male nuovamente ed è saltato il suo probabile passaggio al Milan a gennaio."
+    },
+    {
+      "id": "58a5b59ba4b1",
+      "title": "5 mesi di Ruben Amorim: curiosità, dati e statistiche. E c’è una particolarità impressionante",
+      "url": "https://www.milannews.it/news/5-ruben-amorim-curiosita-dati-statistiche-c-e-particolarita-impressionante-641149",
+      "source": "milannews.it",
+      "date": "2026-12-31T19:52:26+00:00",
+      "summary": "Ruben Amorim è subentrato quest'estate al posto di Massimiliano Allegri come nuovo allenatore del Milan."
+    },
+    {
+      "id": "5faae2248226",
+      "title": "Quote risultato esatto Monza Milan",
+      "url": "https://www.milannews.it/scommesse/pronostici/quote-risultato-esatto-monza-milan-641018",
+      "source": "milannews.it",
+      "date": "2026-12-31T19:45:02+00:00",
+      "summary": "Il 2027 del Milan si apre non lontano da casa. I rossoneri si rituffano sul campionato andando a giocare a Monza."
+    },
+    {
+      "id": "d9b7ca8f1fb4",
+      "title": "El Bebote non segna più: solo 2 gol in un anno per Gimenez, 0 su azione",
+      "url": "https://www.milannews.it/news/santiago-gimenez-crisi-gol-2026-milan-porto-prestito-zero-reti-azione-641209",
+      "source": "milannews.it",
+      "date": "2026-12-31T19:36:22+00:00",
+      "summary": "La parabola di Santiago Gimenez in fase realizzativa è veramente incredibile: l'attaccante messicano era sbarcato al Milan nel gennaio 2025 con un curriculum di grandissimo rispetto da bomber davvero promettente."
+    },
+    {
+      "id": "17224ee18476",
+      "title": "Fofana: \"Credo sia stata la miglior decisione per me, sono felice di essere qui al Siviglia”",
+      "url": "https://www.milannews.it/news/fofana-credo-miglior-decisione-me-felice-siviglia-641312",
+      "source": "milannews.it",
+      "date": "2026-12-31T19:16:42+00:00",
+      "summary": "Youssouf Fofana è al Siviglia ed è felice di esserci. Il francese in estate è stato messo fuori rosa da Amorim ed è passato in prestito agli spagnoli negli ultimi minuti della sessione di mercato."
+    },
+    {
+      "id": "ba2dfdf5e245",
+      "title": "Real Madrid, arriva il comunicato sull'Infortunio di Endrick: le sue condizioni",
+      "url": "https://www.milannews.it/news/infortunio-endrick-arriva-comunicato-real-madrid-641311",
+      "source": "milannews.it",
+      "date": "2026-12-31T19:00:00+00:00",
+      "summary": "I piani di mercato del Milan in questa sessione invernale cambieranno, inevitabilmente dopo il recente e grave infortunio di Endrick, obiettivo numero uno per rinforzare la rosa di mister Amorim."
+    },
+    {
+      "id": "f30c2b65fa44",
+      "title": "Allegri, il 2026 in rossonero ha rovinato quanto di bello fatto i mesi prima: i dati sono eloquenti",
+      "url": "https://www.milannews.it/news/allegri-2026-rossonero-rovinato-bello-prima-dati-eloquenti-641150",
+      "source": "milannews.it",
+      "date": "2026-12-31T18:48:05+00:00",
+      "summary": "Massimiliano Allegri è stato l'allenatore del Milan la scorsa stagione."
+    },
+    {
+      "id": "dd7f085478e1",
+      "title": "Athekame, un 2026 indimenticabile tra Milan, Lione e Svizzera",
+      "url": "https://www.milannews.it/news/zachary-athekame-bilancio-2026-milan-lione-prestito-svizzera-numeri-gol-assist-641208",
+      "source": "milannews.it",
+      "date": "2026-12-31T18:32:13+00:00",
+      "summary": "L'anno 2026 di Zachary Athekame è assolutamente da incorniciare. La prima metà è stata vissuta con la maglia del Milan che lo aveva acquistato nell'estate 2025 dallo Young Boys."
+    },
+    {
+      "id": "9e821c0a9cab",
+      "title": "Gozzini: \"Nessuno, escluso Amorim, si aspettava che la prima parte della stagione portasse la firma di Cisse\"",
+      "url": "https://www.milannews.it/news/alphadjo-cisse-milan-exploit-gol-amorim-rinnovo-contratto-2027-641283",
+      "source": "milannews.it",
+      "date": "2026-12-31T18:12:47+00:00",
+      "summary": "Alessandra Gozzini, giornalista, si è così espressa su La Gazzetta dello Sport sul rendimento di Alphadjo Cisse, attaccante del Milan: \"Il 2026 è stato l’anno dell’exploit, il 2027 dovrà essere quello dell ..."
     },
     {
       "id": "5d7638610943",
       "title": "Il 2026 del Milan: toccare il fondo per risalire. Addio, Capitano. I premi per miglior gol, miglior giocatore, miglior acquisto",
       "url": "https://www.milannews.it/primo-piano/2026-milan-toccare-fondo-risale-addio-capitano-premi-miglior-gol-miglior-giocatore-miglior-acquisto-641305",
       "source": "milannews.it",
-      "date": "2026-12-31T15:30:00+00:00",
+      "date": "2026-12-31T18:00:00+00:00",
       "summary": "Al termine dell'anno si è soliti fare un resoconto di quanto successo, per capire cosa è andato, cosa non è andato e cosa ci piacerebbe che andasse nel prossimo anno."
     },
     {
-      "id": "bc3d68f37c4b",
-      "title": "La confessione di Huntelaar: \"Ero esausto e passavo intere giornate a letto\"",
-      "url": "https://www.milannews.it/gli-ex/confessione-huntelaar-ero-esausto-passavo-intere-giornate-letto-641160",
-      "source": "milannews.it",
-      "date": "2026-12-31T15:24:00+00:00",
-      "summary": "Le forti parole Klaas-Jan Huntelaar, ex attaccante del Milan, torna a vedere la luce dopo un periodo complesso. L'attaccante ex Milan a ottobre 2023 si era dimesso dall’incarico di direttore tecnico dell'Ajax a causa di un burnout."
+      "id": "7d16feccfbc8",
+      "title": "Targets, trophies, stability and Maldini: SempreMilan’s wishes for 2027",
+      "url": "https://sempremilan.com/sempremilan-wishes-for-ac-milan-2027",
+      "source": "sempremilan.com",
+      "date": "2026-12-31T18:00:00+00:00",
+      "summary": "The year 2026 is about to enter the rear-view mirror, which means that it’s time to look ahead to what the next 12 months could bring. There’s no doubting that it has been a rollercoaster year for Milan, who went into it in a Scudetto fight and then suffered a near-vertical collapse in the last […]\n"
     },
     {
-      "id": "2ea21b89b73c",
-      "title": "Pellegatti: \"Ci sono stati dei contatti con Scamacca, ma l'Atalanta pare chieda 40 milioni\"",
-      "url": "https://www.milannews.it/calciomercato-milan/carlo-pellegatti-milan-scamacca-atalanta-40-milioni-matteo-palma-udinese-641290",
+      "id": "ac91468e8e04",
+      "title": "Modric: \"Quando arrivi al Milan ti rendi conto della sua grandezza. Il coro dei tifosi mi emoziona. È un club speciale\"",
+      "url": "https://www.milannews.it/news/modric-quando-arrivi-milan-rendi-conto-grandezza-coro-tifosi-emoziona-club-speciale-641298",
       "source": "milannews.it",
-      "date": "2026-12-31T15:12:25+00:00",
-      "summary": "Carlo Pellegatti, giornalista, si è così espresso sul suo canale Youtube commentando le voci sul calciomercato del Milan per Gianluca Scamacca dell'Atalanta e Matteo Palma dell'Udinese: \"Il titolo è strano: sono impa ..."
+      "date": "2026-12-31T17:48:50+00:00",
+      "summary": "Per l’ultimo dell’anno Sky Sport ha realizzato una lunga intervista a Luka Modric, campione croato del Milan."
     },
     {
-      "id": "f83242a26ef1",
-      "title": "Il Nottingham Forest accelera per Araujo: il Milan apprezza l'uruguaiano ma la priorità è un'altra",
-      "url": "https://www.milannews.it/calciomercato-milan/nottingham-forest-accelera-arauajo-milan-apprezza-uruguaiano-priorita-altra-641250",
+      "id": "f68cf4a6e72e",
+      "title": "Ausilio, nuovo ds del Tottenham, vuole regalare a De Zerbi Varela del Monza",
+      "url": "https://www.milannews.it/news/pellegatti-avvisa-ausilio-vuole-regalare-de-zerbi-varela-inglesi-mettono-2-minuti-prenderlo-641276",
       "source": "milannews.it",
-      "date": "2026-12-31T15:00:54+00:00",
-      "summary": "Maxi Araujo è uno di quei profili che il Milan starebbe valutando in vista del futuro, ma per il momento la pista che porta l'uruguaino in rossonero è tutt'altro che spianata."
+      "date": "2026-12-31T17:36:41+00:00",
+      "summary": "Nel suo canale YouTube, Carlo Pellegatti ha riportato un'indiscrezione di mercato che accosta l'attaccante del Monza Gustavo Varela al Tottenham. Queste le sue parole."
+    },
+    {
+      "id": "0f11756fdd6e",
+      "title": "Mariani: \"Attenzione: se dovesse arrivare un rilancio del Milan per Endrick, il Real...\"",
+      "url": "https://www.milannews.it/calciomercato-milan/valentina-mariani-milan-rilancio-endrick-real-madrid-difensore-ganiou-palma-tiago-gabriel-641289",
+      "source": "milannews.it",
+      "date": "2026-12-31T17:35:53+00:00",
+      "summary": "Valentina Mariani, giornalista di SkySport, si è così espressa sul canale Youtube di Carlo Pellegatti sul calciomercato del Milan a gennaio: \"Prima dell'infortunio di Gila, il mercato del Milan aveva un grande obiettivo e una g ..."
+    },
+    {
+      "id": "440bf807fc60",
+      "title": "Infortunio Endrick, Moretto: \"Il Milan vira su altri obiettivi, un colpo davanti lo vuole fare. Il brasiliano rimarrà un obiettivo per l'estate\"",
+      "url": "https://www.milannews.it/calciomercato-milan/infortunio-endrick-moretto-il-milan-vira-obiettivi-colpo-vuole-fare-brasiliano-rimarra-obiettivo-est-641310",
+      "source": "milannews.it",
+      "date": "2026-12-31T17:25:11+00:00",
+      "summary": "Ulteriori conferme sull'infortunio di Endrick che fa saltare l'operazione col Milan."
+    },
+    {
+      "id": "6e543ea72191",
+      "title": "Mercato Milan, sfumato Endrick l'obiettivo in attacco è Amad Diallo",
+      "url": "https://www.milannews.it/calciomercato-milan/mercato-milan-sfumato-endrick-obiettivo-attacco-diallo-641308",
+      "source": "milannews.it",
+      "date": "2026-12-31T17:11:00+00:00",
+      "summary": "Il sogno Endrick sembra essere sfumato. La notizia è di pochissimi minuti fa."
+    },
+    {
+      "id": "7acd88c65dfb",
+      "title": "GdS: Milan begin ‘initial contact’ over Fiorentina loanee Kouadio – the details",
+      "url": "https://sempremilan.com/milan-initial-contact-fiorentina-monza-kouadio",
+      "source": "sempremilan.com",
+      "date": "2026-12-31T17:00:00+00:00",
+      "summary": "New candidates to become AC Milan’s centre-back signing are arising all the time, and the latest plays for Saturday’s opponents Monza. La Gazzetta dello Sport announce that Eddy Kouadio has attracted the interest of Milan, who are considering him to strengthen their squad following Mario Gila’s inju"
+    },
+    {
+      "id": "8eb10ae01dc1",
+      "title": "Modric discusses life at Milanello, Cardinale’s presence, Scudetto talk and surprising team-mates",
+      "url": "https://sempremilan.com/modric-milanello-cardinale-scudetto-teammates",
+      "source": "sempremilan.com",
+      "date": "2026-12-31T16:00:00+00:00",
+      "summary": "Luka Modric has shed some light on life in Italy, what it means to play for AC Milan and some of his team-mates. When Modric arrived from Real Madrid on a free transfer in the 2025 summer window, many believed it would just be a one-season fairytale given that he turned 40 years of age. […]\nThe post"
     },
     {
       "id": "3f1acc9ad38e",
@@ -58,46 +194,6 @@
       "summary": "AC Milan’s CEO of Football Markus Krösche is a big admirer of Matteo Palma, with new contacts possible in the coming days. Milan’s pursuit of a new central defender is no secret, after the serious injury sustained by Mario Gila during the final game of the year against Como. With Matteo Gabbia also "
     },
     {
-      "id": "912aa30a788d",
-      "title": "Modric: \"Arrivare al Milan emozionante. Ma come abbiamo perso la qualificazione in Champions è stato doloroso\"",
-      "url": "https://www.milannews.it/news/modric-arrivare-milan-emozionante-perso-qualificazione-champions-doloroso-641295",
-      "source": "milannews.it",
-      "date": "2026-12-31T14:48:22+00:00",
-      "summary": "Per l’ultimo dell’anno Sky Sport ha realizzato una lunga intervista a Luka Modric, campione croato del Milan."
-    },
-    {
-      "id": "324a5360c36d",
-      "title": "Milan, la media di 2 gol a partita è buona. Ma le grandi occasioni sono più di tre",
-      "url": "https://www.milannews.it/news/milan-media-2-gol-partita-buona-grandi-occasioni-641275",
-      "source": "milannews.it",
-      "date": "2026-12-31T14:36:36+00:00",
-      "summary": "Due gol a partita, 21 contropiedi e una varietà di soluzioni che spazia dal mancino (16 reti) al destro (12), fino ai calci piazzati: i numeri offensivi - riportati da SofaScore - del Milan nelle prime 17 giornate di Serie A raccontano una squ ..."
-    },
-    {
-      "id": "f4906218f0fc",
-      "title": "Pasotto annuncia: \"Tiago Gabriel viene considerato dal Milan il profilo giusto per svariati motivi\"",
-      "url": "https://www.milannews.it/calciomercato-milan/tiago-gabriel-milan-lecce-sostituto-gila-caratteristiche-calciomercato-gennaio-641285",
-      "source": "milannews.it",
-      "date": "2026-12-31T14:24:34+00:00",
-      "summary": "Marco Pasotto, giornalista, si è così espresso su La Gazzetta dello Sport su Tiago Gabriel, difensore che piace al Milan: \"In queste ore il club rossonero sta approfondendo il discorso relativo a Tiago Gabriel, che viene considerat ..."
-    },
-    {
-      "id": "bf99f53cff7d",
-      "title": "Serena esalta Cisse: \"Ero a conosce dei suoi colpi. Ha una rapidità d'esecuzione incredibile\"",
-      "url": "https://www.milannews.it/news/serena-esalta-cisse-ero-conosce-colpi-rapidita-esecuzione-incredibile-641252",
-      "source": "milannews.it",
-      "date": "2026-12-31T14:12:23+00:00",
-      "summary": "Alphadjo Cisse è senza ombra di dubbio la sorpresa più piacevole di questo avvio di stagione nel Milan."
-    },
-    {
-      "id": "b1f57ac08351",
-      "title": "Bianchin: \"Endrick vorrebbe giocare punta e il Milan, per 70-80 milioni, può accontentarlo\"",
-      "url": "https://www.milannews.it/calciomercato-milan/endrick-milan-70-80-milioni-punta-goncalo-ramos-tattica-camarda-641284",
-      "source": "milannews.it",
-      "date": "2026-12-31T14:00:15+00:00",
-      "summary": "Luca Bianchin, giornalista, si è così espresso su La Gazzetta dello Sport sulla necessità di Goncalo Ramos di giocare con un'altra punta accanto, esplicitata nell'intervista a Repubblica: \"Partiamo dalla domanda."
-    },
-    {
       "id": "7c3243ba7565",
       "title": "“I love you! I love you!” – Journalist reveals funny Amorim anecdote from Ramos interview",
       "url": "https://sempremilan.com/funny-amorim-anecdote-ramos-interview",
@@ -106,76 +202,12 @@
       "summary": "The journalist who conducted the recent interview with Goncalo Ramos has shared some heart-warming behind-the-scenes details. It has been a strange first season at Milan for Ramos so far. He has scored five goals across all competitions, which is perhaps less than was expected from a man who cost ov"
     },
     {
-      "id": "19442a261f6c",
-      "title": "Modric: \"Moreira mi ha sorpreso molto, può diventare un giocatore incredibile. Cisse lo stesso. Contento di poter giocare con Rabiot\"",
-      "url": "https://www.milannews.it/news/modric-moreira-sorpreso-molto-giocatore-incredibile-cisse-stesso-contento-poter-giocare-rabiot-641294",
-      "source": "milannews.it",
-      "date": "2026-12-31T13:46:17+00:00",
-      "summary": "Per l’ultimo dell’anno Sky Sport ha realizzato una lunga intervista a Luka Modric, campione croato del Milan."
-    },
-    {
-      "id": "8a6bf8b42edc",
-      "title": "Milan, se non fosse arrivato quella sconfitta col Bologna... Il trend a San Siro resta buono",
-      "url": "https://www.milannews.it/news/milan-arrivato-sconfitta-bologna-trend-san-siro-resta-641273",
-      "source": "milannews.it",
-      "date": "2026-12-31T13:36:31+00:00",
-      "summary": "Si riporta di seguito la classifica del campionato di Serie A considerando solo le partite giocate in casa:\n\n[1] INTER — 22 punti (8 partite giocate, 26 gol segnati, 10 gol subiti, +16 differenza reti)\n\n[2] LAZIO — 20 punti (8 partite ..."
-    },
-    {
-      "id": "4b808bae6af2",
-      "title": "La Fiorentina ritiene Kouadio incedibile. Sondaggio Milan per Comuzzo",
-      "url": "https://www.milannews.it/calciomercato-milan/fiorentina-ritiene-kouadio-incedibile-sondaggio-milan-comuzzo-641300",
-      "source": "milannews.it",
-      "date": "2026-12-31T13:23:19+00:00",
-      "summary": "La redazione di Sky Sport, a cura di Valentina Mariani, ha confermato quanto scritto poco fa dalla Gazzetta dello Sport: il Milan ha effettuato un sondaggio con la Fiorentina per Eddy Kouadio, difensore centrale classe 2006 attualmente in presti ..."
-    },
-    {
-      "id": "01257a048c72",
-      "title": "La prima del 2027 sarà a Monza: in trasferta il Milan è imbattuto. Ma due a sorpresa fanno meglio",
-      "url": "https://www.milannews.it/news/classifica-serie-a-in-trasferta-milan-imbattuto-lazio-bologna-monza-641274",
-      "source": "milannews.it",
-      "date": "2026-12-31T13:12:38+00:00",
-      "summary": "Si riporta di seguito la classifica del campionato di Serie A considerando le partite giocate in trasferta:\n\n[1] LAZIO — 22 punti (8 partite giocate, 23 gol segnati, 7 gol subiti, +16 differenza reti)\n\n[2] BOLOGNA — 16 punti (9 partit ..."
-    },
-    {
-      "id": "9cb033564142",
-      "title": "Milan interessato a Kouadio del Monza, centrale difensivo classe 2006",
-      "url": "https://www.milannews.it/calciomercato-milan/bianchin-rivela-milan-interessato-kouadio-monza-centrale-difensivo-classe-2006-641291",
-      "source": "milannews.it",
-      "date": "2026-12-31T13:00:26+00:00",
-      "summary": "Nel suo profilo X, il giornalista della Gazzetta dello Sport ha rivelato un'indiscrezione di mercato che riguarda il calciomercato in entrata dei rossoneri."
-    },
-    {
       "id": "40d8ed1c36e2",
       "title": "Moretto: Milan target Araujo has ‘agreed to join Nottingham Forest’ – only final step missing",
       "url": "https://sempremilan.com/sporting-araujo-agreed-join-nottingham-forest",
       "source": "sempremilan.com",
       "date": "2026-12-31T13:00:00+00:00",
       "summary": "AC Milan might have to look elsewhere if they are to sign a new left-back, with Maxi Araujo potentially heading for England. In the past couple of weeks, there has been speculation from reliable sources that Araujo is a target for Milan. He is not getting along with new Sporting CP head coach Paulo "
-    },
-    {
-      "id": "0ef9aee4898b",
-      "title": "Anche oggi Rabiot si allena a parte: sempre più probabile il forfait col Monza",
-      "url": "https://www.milannews.it/news/rabiot-allena-parte-probabile-forfait-monza-641301",
-      "source": "milannews.it",
-      "date": "2026-12-31T12:56:45+00:00",
-      "summary": "Dopo il giorno di riposo di ieri, oggi la squadra è tornata ad allenarsi a Milanello in vista della trasferta di Monza di sabato 2 gennaio 2027. Apprende la redazione di MilanNews."
-    },
-    {
-      "id": "f171a5f07ff7",
-      "title": "Modric: \"Quest’anno Cardinale è più coinvolto: per noi giocatori significa molto. Ho vissuto 13 anni con Florentino Perez, so quanto conta\"",
-      "url": "https://www.milannews.it/news/modric-quest-anno-cardinale-coinvolto-giocatori-significa-molto-vissuto-13-florentino-perez-so-conta-641293",
-      "source": "milannews.it",
-      "date": "2026-12-31T12:47:41+00:00",
-      "summary": "Per l’ultimo dell’anno Sky Sport ha realizzato una lunga intervista a Luka Modric, campione croato del Milan."
-    },
-    {
-      "id": "a6cc5fb108b4",
-      "title": "Clamoroso Donnarumma: per l'Inter sarebbe addirittura disposto a ridursi l'ingaggio",
-      "url": "https://www.milannews.it/news/donnarumma-inter-riduzione-ingaggio-manchester-city-gazzetta-641280",
-      "source": "milannews.it",
-      "date": "2026-12-31T12:36:31+00:00",
-      "summary": "Filippo Conticello, gioralista, si è così espresso su La Gazzetta dello Sport sul futuro di Gigio Donnarumma: \"Quando oggi a Manchester partiranno i fuochi da St Peter’s Square e nei pub ci si prenderà per mano intonan ..."
     },
     {
       "id": "74439566b262",
@@ -192,14 +224,6 @@
       "source": "sempremilan.com",
       "date": "2026-12-31T12:30:00+00:00",
       "summary": "It’s going to be a busy January transfer window for AC Milan, with the focus not only being on potential signings. Milan are willing to listen to offers for Ruben Loftus-Cheek. Between injuries and disappointing performances, the Englishman has fallen down the pecking order for Ruben Amorim, and his"
-    },
-    {
-      "id": "e6be47d7ba31",
-      "title": "Le pagelle di Letizia: \"Non aspettatevi i voti a Furlani. 6 a Scaroni e Ibra, 7 a Cardinale\"",
-      "url": "https://www.milannews.it/news/pagelle-milan-2026-francesco-letizia-scaroni-ibrahimovic-cardinale-pulisic-641287",
-      "source": "milannews.it",
-      "date": "2026-12-31T12:24:05+00:00",
-      "summary": "Francesco Letizia, giornalista, si è così espresso nel suo editoriale di Sportitalia facendo le pagelle del 2026 del Milan: \"L’editoriale che esce l’ultimo giorno dell’anno è un assist troppo ghiotto per no ..."
     },
     {
       "id": "f68c93fd529f",
@@ -330,36 +354,12 @@
       "summary": "Mario Götze is one of the most iconic players of the 2010s for his World Cup-winning goal, and he could’ve also become iconic for AC Milan. Götze won’t retire as a great of the game, but he’ll retire as someone who football has fond memories of. The German midfielder looked a top prospect in the […]"
     },
     {
-      "id": "74267e4ac052",
-      "title": "Tare questions if Milan know how to use record-signing Ramos: “His qualities are beyond question”",
-      "url": "https://sempremilan.com/tare-questions-milan-know-how-use-ramos",
-      "source": "sempremilan.com",
-      "date": "2026-12-30T14:30:00+00:00",
-      "summary": "Goncalo Ramos’ struggles have been heavily discussed so far this season and AC Milan can’t ignore that. Now, Igli Tare has offered his view. When Milan signed Ramos, there were a few questions about the deal. Yet most were more surprised that the Rossoneri had finally signed a top striker. Scoring i"
-    },
-    {
-      "id": "2ff8cb08cb7b",
-      "title": "GdS: Sylla to Ganiou and Udogie – Milan’s Endrick stance changes plans for defence",
-      "url": "https://sempremilan.com/milan-endrick-stance-changes-plans-defence",
-      "source": "sempremilan.com",
-      "date": "2026-12-30T14:00:00+00:00",
-      "summary": "One of the big enigmas of AC Milan’s winter transfer window remains who will arrive to provide cover at centre-back. La Gazzetta dello Sport have given an update on the pursuit of a new central defender, and they have done so by stating an important premise straight off the bat: the signing of Endri"
-    },
-    {
       "id": "24fee3e20e10",
       "title": "Nottingham Forest push for Milan target Araújo and Atalanta’s Éderson",
       "url": "https://football-italia.net/nottingham-forest-push-for-araujo-ederson/",
       "source": "football-italia.net",
       "date": "2026-12-30T13:33:52+00:00",
       "summary": "Nottingham Forest are pressing ahead with a move for Milan target Maximiliano Araújo and have..."
-    },
-    {
-      "id": "0063e6ec1552",
-      "title": "Raimondo: Krösche’s Milan powers revealed through ‘very specific spending limit’",
-      "url": "https://sempremilan.com/krosche-powers-very-specific-spending-limit",
-      "source": "sempremilan.com",
-      "date": "2026-12-30T13:30:00+00:00",
-      "summary": "AC Milan’s new CEO of Football Markus Krösche has taken office, but what powers will he have in the newly-named role? It has been known for some time that Krösche was set to finally join Milan after leaving Eintracht Frankfurt in October. He officially began his role on December 15 with the Rossoner"
     },
     {
       "id": "de600a394520",
